@@ -381,7 +381,7 @@ def init_db() -> None:
             );
             """
         )
-        columns = {c["name"] for c in inspect(engine).get_columns("players")}
+        columns = {c["name"] for c in inspect(conn.conn).get_columns("players")}
         for column, ddl in (
             ("stamina", "ALTER TABLE players ADD COLUMN stamina INTEGER NOT NULL DEFAULT 120"),
             ("device_id", "ALTER TABLE players ADD COLUMN device_id TEXT"),
