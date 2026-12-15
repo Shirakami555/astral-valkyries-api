@@ -1,0 +1,606 @@
+{
+  "version": "2.0.0",
+  "maxFloor": 50,
+  "floors": [
+    {
+      "floor": 1,
+      "enemyPower": 8000,
+      "enemyLevel": 7,
+      "element": "fire",
+      "milestone": null,
+      "rewards": {
+        "gold": 1250,
+        "characterExp": 1000,
+        "starGem": 0
+      }
+    },
+    {
+      "floor": 2,
+      "enemyPower": 8600,
+      "enemyLevel": 9,
+      "element": "water",
+      "milestone": null,
+      "rewards": {
+        "gold": 1500,
+        "characterExp": 1200,
+        "starGem": 0
+      }
+    },
+    {
+      "floor": 3,
+      "enemyPower": 9245,
+      "enemyLevel": 11,
+      "element": "wind",
+      "milestone": null,
+      "rewards": {
+        "gold": 1750,
+        "characterExp": 1400,
+        "starGem": 0
+      }
+    },
+    {
+      "floor": 4,
+      "enemyPower": 9938,
+      "enemyLevel": 13,
+      "element": "light",
+      "milestone": null,
+      "rewards": {
+        "gold": 2000,
+        "characterExp": 1600,
+        "starGem": 0
+      }
+    },
+    {
+      "floor": 5,
+      "enemyPower": 10684,
+      "enemyLevel": 15,
+      "element": "dark",
+      "milestone": "minor",
+      "rewards": {
+        "gold": 4500,
+        "characterExp": 1800,
+        "starGem": 110
+      }
+    },
+    {
+      "floor": 6,
+      "enemyPower": 11485,
+      "enemyLevel": 17,
+      "element": "fire",
+      "milestone": null,
+      "rewards": {
+        "gold": 2500,
+        "characterExp": 2000,
+        "starGem": 0
+      }
+    },
+    {
+      "floor": 7,
+      "enemyPower": 12346,
+      "enemyLevel": 19,
+      "element": "water",
+      "milestone": null,
+      "rewards": {
+        "gold": 2750,
+        "characterExp": 2200,
+        "starGem": 0
+      }
+    },
+    {
+      "floor": 8,
+      "enemyPower": 13272,
+      "enemyLevel": 21,
+      "element": "wind",
+      "milestone": null,
+      "rewards": {
+        "gold": 3000,
+        "characterExp": 2400,
+        "starGem": 0
+      }
+    },
+    {
+      "floor": 9,
+      "enemyPower": 14268,
+      "enemyLevel": 23,
+      "element": "light",
+      "milestone": null,
+      "rewards": {
+        "gold": 3250,
+        "characterExp": 2600,
+        "starGem": 0
+      }
+    },
+    {
+      "floor": 10,
+      "enemyPower": 15338,
+      "enemyLevel": 25,
+      "element": "dark",
+      "milestone": "major",
+      "rewards": {
+        "gold": 10500,
+        "characterExp": 2800,
+        "starGem": 350
+      }
+    },
+    {
+      "floor": 11,
+      "enemyPower": 16488,
+      "enemyLevel": 27,
+      "element": "fire",
+      "milestone": null,
+      "rewards": {
+        "gold": 3750,
+        "characterExp": 3000,
+        "starGem": 0
+      }
+    },
+    {
+      "floor": 12,
+      "enemyPower": 17725,
+      "enemyLevel": 29,
+      "element": "water",
+      "milestone": null,
+      "rewards": {
+        "gold": 4000,
+        "characterExp": 3200,
+        "starGem": 0
+      }
+    },
+    {
+      "floor": 13,
+      "enemyPower": 19054,
+      "enemyLevel": 31,
+      "element": "wind",
+      "milestone": null,
+      "rewards": {
+        "gold": 4250,
+        "characterExp": 3400,
+        "starGem": 0
+      }
+    },
+    {
+      "floor": 14,
+      "enemyPower": 20483,
+      "enemyLevel": 33,
+      "element": "light",
+      "milestone": null,
+      "rewards": {
+        "gold": 4500,
+        "characterExp": 3600,
+        "starGem": 0
+      }
+    },
+    {
+      "floor": 15,
+      "enemyPower": 22020,
+      "enemyLevel": 35,
+      "element": "dark",
+      "milestone": "minor",
+      "rewards": {
+        "gold": 9500,
+        "characterExp": 3800,
+        "starGem": 130
+      }
+    },
+    {
+      "floor": 16,
+      "enemyPower": 23671,
+      "enemyLevel": 37,
+      "element": "fire",
+      "milestone": null,
+      "rewards": {
+        "gold": 5000,
+        "characterExp": 4000,
+        "starGem": 0
+      }
+    },
+    {
+      "floor": 17,
+      "enemyPower": 25446,
+      "enemyLevel": 39,
+      "element": "water",
+      "milestone": null,
+      "rewards": {
+        "gold": 5250,
+        "characterExp": 4200,
+        "starGem": 0
+      }
+    },
+    {
+      "floor": 18,
+      "enemyPower": 27355,
+      "enemyLevel": 41,
+      "element": "wind",
+      "milestone": null,
+      "rewards": {
+        "gold": 5500,
+        "characterExp": 4400,
+        "starGem": 0
+      }
+    },
+    {
+      "floor": 19,
+      "enemyPower": 29406,
+      "enemyLevel": 43,
+      "element": "light",
+      "milestone": null,
+      "rewards": {
+        "gold": 5750,
+        "characterExp": 4600,
+        "starGem": 0
+      }
+    },
+    {
+      "floor": 20,
+      "enemyPower": 31612,
+      "enemyLevel": 45,
+      "element": "dark",
+      "milestone": "major",
+      "rewards": {
+        "gold": 18000,
+        "characterExp": 4800,
+        "starGem": 400
+      }
+    },
+    {
+      "floor": 21,
+      "enemyPower": 33983,
+      "enemyLevel": 47,
+      "element": "fire",
+      "milestone": null,
+      "rewards": {
+        "gold": 6250,
+        "characterExp": 5000,
+        "starGem": 0
+      }
+    },
+    {
+      "floor": 22,
+      "enemyPower": 36532,
+      "enemyLevel": 49,
+      "element": "water",
+      "milestone": null,
+      "rewards": {
+        "gold": 6500,
+        "characterExp": 5200,
+        "starGem": 0
+      }
+    },
+    {
+      "floor": 23,
+      "enemyPower": 39271,
+      "enemyLevel": 51,
+      "element": "wind",
+      "milestone": null,
+      "rewards": {
+        "gold": 6750,
+        "characterExp": 5400,
+        "starGem": 0
+      }
+    },
+    {
+      "floor": 24,
+      "enemyPower": 42217,
+      "enemyLevel": 53,
+      "element": "light",
+      "milestone": null,
+      "rewards": {
+        "gold": 7000,
+        "characterExp": 5600,
+        "starGem": 0
+      }
+    },
+    {
+      "floor": 25,
+      "enemyPower": 45383,
+      "enemyLevel": 55,
+      "element": "dark",
+      "milestone": "minor",
+      "rewards": {
+        "gold": 14500,
+        "characterExp": 5800,
+        "starGem": 150
+      }
+    },
+    {
+      "floor": 26,
+      "enemyPower": 48787,
+      "enemyLevel": 57,
+      "element": "fire",
+      "milestone": null,
+      "rewards": {
+        "gold": 7500,
+        "characterExp": 6000,
+        "starGem": 0
+      }
+    },
+    {
+      "floor": 27,
+      "enemyPower": 52446,
+      "enemyLevel": 59,
+      "element": "water",
+      "milestone": null,
+      "rewards": {
+        "gold": 7750,
+        "characterExp": 6200,
+        "starGem": 0
+      }
+    },
+    {
+      "floor": 28,
+      "enemyPower": 56379,
+      "enemyLevel": 61,
+      "element": "wind",
+      "milestone": null,
+      "rewards": {
+        "gold": 8000,
+        "characterExp": 6400,
+        "starGem": 0
+      }
+    },
+    {
+      "floor": 29,
+      "enemyPower": 60608,
+      "enemyLevel": 63,
+      "element": "light",
+      "milestone": null,
+      "rewards": {
+        "gold": 8250,
+        "characterExp": 6600,
+        "starGem": 0
+      }
+    },
+    {
+      "floor": 30,
+      "enemyPower": 65153,
+      "enemyLevel": 65,
+      "element": "dark",
+      "milestone": "major",
+      "rewards": {
+        "gold": 25500,
+        "characterExp": 6800,
+        "starGem": 450
+      }
+    },
+    {
+      "floor": 31,
+      "enemyPower": 70040,
+      "enemyLevel": 67,
+      "element": "fire",
+      "milestone": null,
+      "rewards": {
+        "gold": 8750,
+        "characterExp": 7000,
+        "starGem": 0
+      }
+    },
+    {
+      "floor": 32,
+      "enemyPower": 75293,
+      "enemyLevel": 69,
+      "element": "water",
+      "milestone": null,
+      "rewards": {
+        "gold": 9000,
+        "characterExp": 7200,
+        "starGem": 0
+      }
+    },
+    {
+      "floor": 33,
+      "enemyPower": 80940,
+      "enemyLevel": 71,
+      "element": "wind",
+      "milestone": null,
+      "rewards": {
+        "gold": 9250,
+        "characterExp": 7400,
+        "starGem": 0
+      }
+    },
+    {
+      "floor": 34,
+      "enemyPower": 87010,
+      "enemyLevel": 73,
+      "element": "light",
+      "milestone": null,
+      "rewards": {
+        "gold": 9500,
+        "characterExp": 7600,
+        "starGem": 0
+      }
+    },
+    {
+      "floor": 35,
+      "enemyPower": 93536,
+      "enemyLevel": 75,
+      "element": "dark",
+      "milestone": "minor",
+      "rewards": {
+        "gold": 19500,
+        "characterExp": 7800,
+        "starGem": 170
+      }
+    },
+    {
+      "floor": 36,
+      "enemyPower": 100551,
+      "enemyLevel": 77,
+      "element": "fire",
+      "milestone": null,
+      "rewards": {
+        "gold": 10000,
+        "characterExp": 8000,
+        "starGem": 0
+      }
+    },
+    {
+      "floor": 37,
+      "enemyPower": 108092,
+      "enemyLevel": 79,
+      "element": "water",
+      "milestone": null,
+      "rewards": {
+        "gold": 10250,
+        "characterExp": 8200,
+        "starGem": 0
+      }
+    },
+    {
+      "floor": 38,
+      "enemyPower": 116199,
+      "enemyLevel": 81,
+      "element": "wind",
+      "milestone": null,
+      "rewards": {
+        "gold": 10500,
+        "characterExp": 8400,
+        "starGem": 0
+      }
+    },
+    {
+      "floor": 39,
+      "enemyPower": 124914,
+      "enemyLevel": 83,
+      "element": "light",
+      "milestone": null,
+      "rewards": {
+        "gold": 10750,
+        "characterExp": 8600,
+        "starGem": 0
+      }
+    },
+    {
+      "floor": 40,
+      "enemyPower": 134283,
+      "enemyLevel": 85,
+      "element": "dark",
+      "milestone": "major",
+      "rewards": {
+        "gold": 33000,
+        "characterExp": 8800,
+        "starGem": 500
+      }
+    },
+    {
+      "floor": 41,
+      "enemyPower": 144354,
+      "enemyLevel": 87,
+      "element": "fire",
+      "milestone": null,
+      "rewards": {
+        "gold": 11250,
+        "characterExp": 9000,
+        "starGem": 0
+      }
+    },
+    {
+      "floor": 42,
+      "enemyPower": 155180,
+      "enemyLevel": 89,
+      "element": "water",
+      "milestone": null,
+      "rewards": {
+        "gold": 11500,
+        "characterExp": 9200,
+        "starGem": 0
+      }
+    },
+    {
+      "floor": 43,
+      "enemyPower": 166819,
+      "enemyLevel": 91,
+      "element": "wind",
+      "milestone": null,
+      "rewards": {
+        "gold": 11750,
+        "characterExp": 9400,
+        "starGem": 0
+      }
+    },
+    {
+      "floor": 44,
+      "enemyPower": 179330,
+      "enemyLevel": 93,
+      "element": "light",
+      "milestone": null,
+      "rewards": {
+        "gold": 12000,
+        "characterExp": 9600,
+        "starGem": 0
+      }
+    },
+    {
+      "floor": 45,
+      "enemyPower": 192780,
+      "enemyLevel": 95,
+      "element": "dark",
+      "milestone": "minor",
+      "rewards": {
+        "gold": 24500,
+        "characterExp": 9800,
+        "starGem": 190
+      }
+    },
+    {
+      "floor": 46,
+      "enemyPower": 207239,
+      "enemyLevel": 97,
+      "element": "fire",
+      "milestone": null,
+      "rewards": {
+        "gold": 12500,
+        "characterExp": 10000,
+        "starGem": 0
+      }
+    },
+    {
+      "floor": 47,
+      "enemyPower": 222782,
+      "enemyLevel": 99,
+      "element": "water",
+      "milestone": null,
+      "rewards": {
+        "gold": 12750,
+        "characterExp": 10200,
+        "starGem": 0
+      }
+    },
+    {
+      "floor": 48,
+      "enemyPower": 239490,
+      "enemyLevel": 101,
+      "element": "wind",
+      "milestone": null,
+      "rewards": {
+        "gold": 13000,
+        "characterExp": 10400,
+        "starGem": 0
+      }
+    },
+    {
+      "floor": 49,
+      "enemyPower": 257452,
+      "enemyLevel": 103,
+      "element": "light",
+      "milestone": null,
+      "rewards": {
+        "gold": 13250,
+        "characterExp": 10600,
+        "starGem": 0
+      }
+    },
+    {
+      "floor": 50,
+      "enemyPower": 276761,
+      "enemyLevel": 105,
+      "element": "dark",
+      "milestone": "major",
+      "rewards": {
+        "gold": 40500,
+        "characterExp": 10800,
+        "starGem": 550
+      }
+    }
+  ]
+}

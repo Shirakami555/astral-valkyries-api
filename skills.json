@@ -1,0 +1,1636 @@
+{
+  "version": "2.0.0",
+  "skills": [
+    {
+      "id": "AV001_normal",
+      "characterId": "AV001",
+      "type": "normal",
+      "name": "โล่เพลิงกระแทก",
+      "target": "front_row",
+      "damageMultiplier": 1.0,
+      "energyGain": 20,
+      "effects": [
+        {
+          "type": "damage",
+          "multiplier": 1.0
+        },
+        {
+          "type": "taunt",
+          "duration": 1
+        }
+      ]
+    },
+    {
+      "id": "AV001_ultimate",
+      "characterId": "AV001",
+      "type": "ultimate",
+      "name": "เตาหลอมสุริยะปะทุ",
+      "target": "all_enemies",
+      "damageMultiplier": 2.2,
+      "energyCost": 100,
+      "effects": [
+        {
+          "type": "damage",
+          "multiplier": 2.2
+        },
+        {
+          "type": "burn",
+          "chance": 0.7,
+          "duration": 2,
+          "multiplier": 0.35
+        }
+      ]
+    },
+    {
+      "id": "AV001_passive1",
+      "characterId": "AV001",
+      "type": "passive",
+      "name": "เกราะทนความร้อน",
+      "target": "self",
+      "damageMultiplier": 0,
+      "description": "ลดดาเมจไฟที่ได้รับ 25% และเพิ่ม DEF 10%",
+      "effects": {
+        "damageReductionFire": 0.25,
+        "defPercent": 0.1
+      }
+    },
+    {
+      "id": "AV001_passive2",
+      "characterId": "AV001",
+      "type": "passive",
+      "name": "แนวหน้าไม่ถอย",
+      "target": "self",
+      "damageMultiplier": 0,
+      "description": "เมื่อ HP ต่ำกว่า 40% ได้รับโล่ 20% ของ HP สูงสุดหนึ่งครั้งต่อไฟต์",
+      "effects": {
+        "shieldHpPercent": 0.2,
+        "triggerHpBelow": 0.4
+      }
+    },
+    {
+      "id": "AV002_normal",
+      "characterId": "AV002",
+      "type": "normal",
+      "name": "หอกแสงอรุณ",
+      "target": "front_row",
+      "damageMultiplier": 1.1,
+      "energyGain": 20,
+      "effects": [
+        {
+          "type": "damage",
+          "multiplier": 1.1
+        }
+      ]
+    },
+    {
+      "id": "AV002_ultimate",
+      "characterId": "AV002",
+      "type": "ultimate",
+      "name": "รุ่งอรุณทะลวงฟ้า",
+      "target": "lowest_hp_enemy",
+      "damageMultiplier": 3.4,
+      "energyCost": 100,
+      "effects": [
+        {
+          "type": "damage",
+          "multiplier": 3.4
+        },
+        {
+          "type": "defense_ignore",
+          "percent": 0.3
+        }
+      ]
+    },
+    {
+      "id": "AV002_passive1",
+      "characterId": "AV002",
+      "type": "passive",
+      "name": "ผู้นำแสงแรก",
+      "target": "self",
+      "damageMultiplier": 0,
+      "description": "เพื่อนร่วมทีมธาตุ Light ได้รับ ATK +8%",
+      "effects": {
+        "allyLightAtkPercent": 0.08
+      }
+    },
+    {
+      "id": "AV003_normal",
+      "characterId": "AV003",
+      "type": "normal",
+      "name": "กระสุนเงา",
+      "target": "lowest_hp_enemy",
+      "damageMultiplier": 1.15,
+      "energyGain": 20,
+      "effects": [
+        {
+          "type": "damage",
+          "multiplier": 1.15
+        }
+      ]
+    },
+    {
+      "id": "AV003_ultimate",
+      "characterId": "AV003",
+      "type": "ultimate",
+      "name": "สุริยุปราคาไร้เงา",
+      "target": "back_row",
+      "damageMultiplier": 2.6,
+      "energyCost": 100,
+      "effects": [
+        {
+          "type": "damage",
+          "multiplier": 2.6
+        },
+        {
+          "type": "silence",
+          "chance": 0.55,
+          "duration": 1
+        }
+      ]
+    },
+    {
+      "id": "AV003_passive1",
+      "characterId": "AV003",
+      "type": "passive",
+      "name": "นักล่าจุดอ่อน",
+      "target": "self",
+      "damageMultiplier": 0,
+      "description": "ดาเมจต่อศัตรู HP ต่ำกว่า 50% เพิ่ม 20%",
+      "effects": {
+        "damageVsLowHpPercent": 0.2
+      }
+    },
+    {
+      "id": "AV004_normal",
+      "characterId": "AV004",
+      "type": "normal",
+      "name": "คลื่นลึกกระแทก",
+      "target": "front_row",
+      "damageMultiplier": 1.05,
+      "energyGain": 20,
+      "effects": [
+        {
+          "type": "damage",
+          "multiplier": 1.05
+        },
+        {
+          "type": "speed_down",
+          "chance": 0.5,
+          "duration": 2,
+          "amount": 10
+        }
+      ]
+    },
+    {
+      "id": "AV004_ultimate",
+      "characterId": "AV004",
+      "type": "ultimate",
+      "name": "มหาสมุทรกลืนดาว",
+      "target": "all_enemies",
+      "damageMultiplier": 2.4,
+      "energyCost": 100,
+      "effects": [
+        {
+          "type": "damage",
+          "multiplier": 2.4
+        },
+        {
+          "type": "freeze",
+          "chance": 0.35,
+          "duration": 1
+        }
+      ]
+    },
+    {
+      "id": "AV004_passive1",
+      "characterId": "AV004",
+      "type": "passive",
+      "name": "กระแสน้ำเยือกเย็น",
+      "target": "self",
+      "damageMultiplier": 0,
+      "description": "ศัตรูที่ถูกแช่แข็งได้รับดาเมจ Water เพิ่ม 15%",
+      "effects": {
+        "waterDamageVsFrozenPercent": 0.15
+      }
+    },
+    {
+      "id": "AV005_normal",
+      "characterId": "AV005",
+      "type": "normal",
+      "name": "ใบมีดวายุ",
+      "target": "random_enemy",
+      "damageMultiplier": 1.2,
+      "energyGain": 20,
+      "effects": [
+        {
+          "type": "damage",
+          "multiplier": 0.6,
+          "hits": 2
+        }
+      ]
+    },
+    {
+      "id": "AV005_ultimate",
+      "characterId": "AV005",
+      "type": "ultimate",
+      "name": "พายุโดรนเก้าทิศ",
+      "target": "all_enemies",
+      "damageMultiplier": 2.3,
+      "energyCost": 100,
+      "effects": [
+        {
+          "type": "damage",
+          "multiplier": 2.3
+        },
+        {
+          "type": "crit_rate_bonus",
+          "percent": 0.2
+        }
+      ]
+    },
+    {
+      "id": "AV005_passive1",
+      "characterId": "AV005",
+      "type": "passive",
+      "name": "จังหวะเหนือเมฆา",
+      "target": "self",
+      "damageMultiplier": 0,
+      "description": "ทุกครั้งที่คริติคอล ได้รับ Energy +10",
+      "effects": {
+        "energyOnCrit": 10
+      }
+    },
+    {
+      "id": "AV006_normal",
+      "characterId": "AV006",
+      "type": "normal",
+      "name": "แสงซ่อมแซม",
+      "target": "lowest_hp_ally",
+      "damageMultiplier": 0,
+      "energyGain": 20,
+      "effects": [
+        {
+          "type": "heal",
+          "multiplier": 1.2
+        }
+      ]
+    },
+    {
+      "id": "AV006_ultimate",
+      "characterId": "AV006",
+      "type": "ultimate",
+      "name": "วงแหวนฟื้นคืนชีพ",
+      "target": "all_allies",
+      "damageMultiplier": 0,
+      "energyCost": 100,
+      "effects": [
+        {
+          "type": "heal",
+          "multiplier": 2.2
+        },
+        {
+          "type": "cleanse",
+          "count": 1
+        },
+        {
+          "type": "energy",
+          "amount": 20
+        }
+      ]
+    },
+    {
+      "id": "AV006_passive1",
+      "characterId": "AV006",
+      "type": "passive",
+      "name": "หัวใจผู้เยียวยา",
+      "target": "self",
+      "damageMultiplier": 0,
+      "description": "Healing Bonus +20%",
+      "effects": {
+        "healingBonus": 0.2
+      }
+    },
+    {
+      "id": "AV006_passive2",
+      "characterId": "AV006",
+      "type": "passive",
+      "name": "แสงคุ้มกัน",
+      "target": "self",
+      "damageMultiplier": 0,
+      "description": "เมื่อเพื่อนร่วมทีม HP ต่ำกว่า 30% มอบโล่ตาม ATK ของ Aurelia",
+      "effects": {
+        "allyShieldAtkPercent": 0.15
+      }
+    },
+    {
+      "id": "AV007_normal",
+      "characterId": "AV007",
+      "type": "normal",
+      "name": "ค้อนไฮดรอลิก",
+      "target": "front_row",
+      "damageMultiplier": 1.0,
+      "energyGain": 20,
+      "effects": [
+        {
+          "type": "damage",
+          "multiplier": 1.0
+        },
+        {
+          "type": "defense_down",
+          "chance": 0.5,
+          "duration": 2,
+          "percent": 0.15
+        }
+      ]
+    },
+    {
+      "id": "AV007_ultimate",
+      "characterId": "AV007",
+      "type": "ultimate",
+      "name": "ประตูยานไม่แตก",
+      "target": "all_allies",
+      "damageMultiplier": 0,
+      "energyCost": 100,
+      "effects": [
+        {
+          "type": "shield",
+          "multiplier": 2.0
+        },
+        {
+          "type": "taunt",
+          "duration": 2
+        }
+      ]
+    },
+    {
+      "id": "AV007_passive1",
+      "characterId": "AV007",
+      "type": "passive",
+      "name": "ช่างเกราะ",
+      "target": "self",
+      "damageMultiplier": 0,
+      "description": "DEF +12%",
+      "effects": {
+        "defPercent": 0.12
+      }
+    },
+    {
+      "id": "AV008_normal",
+      "characterId": "AV008",
+      "type": "normal",
+      "name": "กำแพงน้ำแข็ง",
+      "target": "front_row",
+      "damageMultiplier": 0.95,
+      "energyGain": 20,
+      "effects": [
+        {
+          "type": "damage",
+          "multiplier": 0.95
+        },
+        {
+          "type": "speed_down",
+          "chance": 0.6,
+          "duration": 2,
+          "amount": 12
+        }
+      ]
+    },
+    {
+      "id": "AV008_ultimate",
+      "characterId": "AV008",
+      "type": "ultimate",
+      "name": "ฤดูหนาววงโคจร",
+      "target": "all_enemies",
+      "damageMultiplier": 1.9,
+      "energyCost": 100,
+      "effects": [
+        {
+          "type": "damage",
+          "multiplier": 1.9
+        },
+        {
+          "type": "freeze",
+          "chance": 0.45,
+          "duration": 1
+        }
+      ]
+    },
+    {
+      "id": "AV008_passive1",
+      "characterId": "AV008",
+      "type": "passive",
+      "name": "เลือดเย็น",
+      "target": "self",
+      "damageMultiplier": 0,
+      "description": "เมื่อถูกโจมตี มีโอกาส 30% ชะลอผู้โจมตี",
+      "effects": {
+        "slowOnHitChance": 0.3,
+        "speedDown": 10
+      }
+    },
+    {
+      "id": "AV009_normal",
+      "characterId": "AV009",
+      "type": "normal",
+      "name": "ดาบคู่พายุทราย",
+      "target": "front_row",
+      "damageMultiplier": 1.1,
+      "energyGain": 20,
+      "effects": [
+        {
+          "type": "damage",
+          "multiplier": 0.55,
+          "hits": 2
+        }
+      ]
+    },
+    {
+      "id": "AV009_ultimate",
+      "characterId": "AV009",
+      "type": "ultimate",
+      "name": "วงล้อวายุทะเลทราย",
+      "target": "front_row",
+      "damageMultiplier": 3.0,
+      "energyCost": 100,
+      "effects": [
+        {
+          "type": "damage",
+          "multiplier": 3.0
+        }
+      ]
+    },
+    {
+      "id": "AV009_passive1",
+      "characterId": "AV009",
+      "type": "passive",
+      "name": "เท้าเบา",
+      "target": "self",
+      "damageMultiplier": 0,
+      "description": "Speed +8 และ Evasion +8%",
+      "effects": {
+        "spdFlat": 8,
+        "evasion": 0.08
+      }
+    },
+    {
+      "id": "AV010_normal",
+      "characterId": "AV010",
+      "type": "normal",
+      "name": "หลุมแรงโน้มถ่วงเล็ก",
+      "target": "back_row",
+      "damageMultiplier": 1.05,
+      "energyGain": 20,
+      "effects": [
+        {
+          "type": "damage",
+          "multiplier": 1.05
+        }
+      ]
+    },
+    {
+      "id": "AV010_ultimate",
+      "characterId": "AV010",
+      "type": "ultimate",
+      "name": "การพังทลายของพื้นที่",
+      "target": "all_enemies",
+      "damageMultiplier": 2.5,
+      "energyCost": 100,
+      "effects": [
+        {
+          "type": "damage",
+          "multiplier": 2.5
+        },
+        {
+          "type": "attack_down",
+          "chance": 0.6,
+          "duration": 2,
+          "percent": 0.2
+        }
+      ]
+    },
+    {
+      "id": "AV010_passive1",
+      "characterId": "AV010",
+      "type": "passive",
+      "name": "ม่านสสารมืด",
+      "target": "self",
+      "damageMultiplier": 0,
+      "description": "ลดโอกาสถูกคริติคอล 15%",
+      "effects": {
+        "critResist": 0.15
+      }
+    },
+    {
+      "id": "AV011_normal",
+      "characterId": "AV011",
+      "type": "normal",
+      "name": "เปลวกระตุ้นชีพ",
+      "target": "lowest_hp_ally",
+      "damageMultiplier": 0,
+      "energyGain": 20,
+      "effects": [
+        {
+          "type": "heal",
+          "multiplier": 1.1
+        },
+        {
+          "type": "energy",
+          "amount": 15
+        }
+      ]
+    },
+    {
+      "id": "AV011_ultimate",
+      "characterId": "AV011",
+      "type": "ultimate",
+      "name": "เถ้าถ่านคืนชีพ",
+      "target": "all_allies",
+      "damageMultiplier": 0,
+      "energyCost": 100,
+      "effects": [
+        {
+          "type": "heal",
+          "multiplier": 1.8
+        },
+        {
+          "type": "attack_up",
+          "duration": 2,
+          "percent": 0.15
+        }
+      ]
+    },
+    {
+      "id": "AV011_passive1",
+      "characterId": "AV011",
+      "type": "passive",
+      "name": "มืออุ่น",
+      "target": "self",
+      "damageMultiplier": 0,
+      "description": "เพื่อนที่ได้รับการฮีลจาก Corvina ได้รับ Energy +5",
+      "effects": {
+        "healEnergyBonus": 5
+      }
+    },
+    {
+      "id": "AV012_normal",
+      "characterId": "AV012",
+      "type": "normal",
+      "name": "ธนูฝนเข็ม",
+      "target": "back_row",
+      "damageMultiplier": 1.0,
+      "energyGain": 20,
+      "effects": [
+        {
+          "type": "damage",
+          "multiplier": 1.0
+        }
+      ]
+    },
+    {
+      "id": "AV012_ultimate",
+      "characterId": "AV012",
+      "type": "ultimate",
+      "name": "ฝนดาวน้ำแข็ง",
+      "target": "all_enemies",
+      "damageMultiplier": 2.0,
+      "energyCost": 100,
+      "effects": [
+        {
+          "type": "damage",
+          "multiplier": 2.0
+        },
+        {
+          "type": "speed_down",
+          "chance": 0.5,
+          "duration": 2,
+          "amount": 8
+        }
+      ]
+    },
+    {
+      "id": "AV012_passive1",
+      "characterId": "AV012",
+      "type": "passive",
+      "name": "สายตาประมง",
+      "target": "self",
+      "damageMultiplier": 0,
+      "description": "Accuracy +15%",
+      "effects": {
+        "accuracy": 0.15
+      }
+    },
+    {
+      "id": "AV013_normal",
+      "characterId": "AV013",
+      "type": "normal",
+      "name": "เครื่องมือแสง",
+      "target": "lowest_hp_ally",
+      "damageMultiplier": 0,
+      "energyGain": 20,
+      "effects": [
+        {
+          "type": "heal",
+          "multiplier": 0.95
+        },
+        {
+          "type": "energy",
+          "amount": 10
+        }
+      ]
+    },
+    {
+      "id": "AV013_ultimate",
+      "characterId": "AV013",
+      "type": "ultimate",
+      "name": "สัญญาณฟื้นระบบ",
+      "target": "all_allies",
+      "damageMultiplier": 0,
+      "energyCost": 100,
+      "effects": [
+        {
+          "type": "heal",
+          "multiplier": 1.5
+        },
+        {
+          "type": "energy",
+          "amount": 25
+        }
+      ]
+    },
+    {
+      "id": "AV013_passive1",
+      "characterId": "AV013",
+      "type": "passive",
+      "name": "ช่างภาคสนาม",
+      "target": "self",
+      "damageMultiplier": 0,
+      "description": "เมื่อเริ่มไฟต์ เพื่อนร่วมทีมได้รับ Energy +10",
+      "effects": {
+        "startingTeamEnergy": 10
+      }
+    },
+    {
+      "id": "AV014_normal",
+      "characterId": "AV014",
+      "type": "normal",
+      "name": "ดาบเงาเงียบ",
+      "target": "lowest_hp_enemy",
+      "damageMultiplier": 1.15,
+      "energyGain": 20,
+      "effects": [
+        {
+          "type": "damage",
+          "multiplier": 1.15
+        }
+      ]
+    },
+    {
+      "id": "AV014_ultimate",
+      "characterId": "AV014",
+      "type": "ultimate",
+      "name": "ตัดเส้นชีวิต",
+      "target": "lowest_hp_enemy",
+      "damageMultiplier": 3.2,
+      "energyCost": 100,
+      "effects": [
+        {
+          "type": "damage",
+          "multiplier": 3.2
+        },
+        {
+          "type": "execute",
+          "bonusPercent": 0.3,
+          "hpBelow": 0.35
+        }
+      ]
+    },
+    {
+      "id": "AV014_passive1",
+      "characterId": "AV014",
+      "type": "passive",
+      "name": "ไร้ร่องรอย",
+      "target": "self",
+      "damageMultiplier": 0,
+      "description": "Evasion +12% ในสองเทิร์นแรก",
+      "effects": {
+        "earlyEvasion": 0.12,
+        "turns": 2
+      }
+    },
+    {
+      "id": "AV015_normal",
+      "characterId": "AV015",
+      "type": "normal",
+      "name": "พายุใบไม้แม่เหล็ก",
+      "target": "front_row",
+      "damageMultiplier": 1.0,
+      "energyGain": 20,
+      "effects": [
+        {
+          "type": "damage",
+          "multiplier": 1.0
+        },
+        {
+          "type": "poison",
+          "chance": 0.45,
+          "duration": 2,
+          "multiplier": 0.25
+        }
+      ]
+    },
+    {
+      "id": "AV015_ultimate",
+      "characterId": "AV015",
+      "type": "ultimate",
+      "name": "สวนลอยฟ้าพิโรธ",
+      "target": "all_enemies",
+      "damageMultiplier": 2.1,
+      "energyCost": 100,
+      "effects": [
+        {
+          "type": "damage",
+          "multiplier": 2.1
+        },
+        {
+          "type": "poison",
+          "chance": 0.65,
+          "duration": 2,
+          "multiplier": 0.3
+        }
+      ]
+    },
+    {
+      "id": "AV015_passive1",
+      "characterId": "AV015",
+      "type": "passive",
+      "name": "เมล็ดแห่งลม",
+      "target": "self",
+      "damageMultiplier": 0,
+      "description": "ดาเมจต่อเนื่องของ Elowen แรงขึ้น 20%",
+      "effects": {
+        "dotDamagePercent": 0.2
+      }
+    },
+    {
+      "id": "AV016_normal",
+      "characterId": "AV016",
+      "type": "normal",
+      "name": "โจมตีประจำตัว Astraea Prime",
+      "target": "front_row",
+      "damageMultiplier": 1.5,
+      "energyGain": 20,
+      "effects": [
+        {
+          "type": "damage",
+          "multiplier": 1.5
+        }
+      ]
+    },
+    {
+      "id": "AV016_ultimate",
+      "characterId": "AV016",
+      "type": "ultimate",
+      "name": "ท่าไม้ตาย Astraea Prime",
+      "target": "all_enemies",
+      "damageMultiplier": 3.4,
+      "energyCost": 100,
+      "effects": [
+        {
+          "type": "damage",
+          "multiplier": 3.4
+        },
+        {
+          "type": "bonus_vs_status",
+          "status": "burn",
+          "percent": 0.5
+        },
+        {
+          "type": "bonus_vs_status",
+          "status": "freeze",
+          "percent": 0.5
+        }
+      ]
+    },
+    {
+      "id": "AV016_passive1",
+      "characterId": "AV016",
+      "type": "passive",
+      "name": "พรแห่งดาว Astraea Prime",
+      "target": "self",
+      "damageMultiplier": 0,
+      "description": "เพิ่มค่าพลังพื้นฐานตามระดับความหายาก",
+      "effects": {
+        "atkPercent": 0.08
+      }
+    },
+    {
+      "id": "AV017_normal",
+      "characterId": "AV017",
+      "type": "normal",
+      "name": "โจมตีประจำตัว Ignivarra",
+      "target": "front_row",
+      "damageMultiplier": 1.0,
+      "energyGain": 20,
+      "effects": [
+        {
+          "type": "damage",
+          "multiplier": 1.0
+        },
+        {
+          "type": "burn",
+          "chance": 0.6,
+          "duration": 2,
+          "multiplier": 0.21
+        }
+      ]
+    },
+    {
+      "id": "AV017_ultimate",
+      "characterId": "AV017",
+      "type": "ultimate",
+      "name": "ท่าไม้ตาย Ignivarra",
+      "target": "all_enemies",
+      "damageMultiplier": 2.2,
+      "energyCost": 100,
+      "effects": [
+        {
+          "type": "damage",
+          "multiplier": 2.2
+        },
+        {
+          "type": "burn",
+          "chance": 0.9,
+          "duration": 3,
+          "multiplier": 0.315
+        }
+      ]
+    },
+    {
+      "id": "AV017_passive1",
+      "characterId": "AV017",
+      "type": "passive",
+      "name": "พรแห่งดาว Ignivarra",
+      "target": "self",
+      "damageMultiplier": 0,
+      "description": "เพิ่มค่าพลังพื้นฐานตามระดับความหายาก",
+      "effects": {
+        "atkPercent": 0.08
+      }
+    },
+    {
+      "id": "AV018_normal",
+      "characterId": "AV018",
+      "type": "normal",
+      "name": "โจมตีประจำตัว Glaciana",
+      "target": "front_row",
+      "damageMultiplier": 0.9,
+      "energyGain": 20,
+      "effects": [
+        {
+          "type": "damage",
+          "multiplier": 0.9
+        },
+        {
+          "type": "freeze",
+          "chance": 0.35,
+          "duration": 1
+        }
+      ]
+    },
+    {
+      "id": "AV018_ultimate",
+      "characterId": "AV018",
+      "type": "ultimate",
+      "name": "ท่าไม้ตาย Glaciana",
+      "target": "all_enemies",
+      "damageMultiplier": 1.8,
+      "energyCost": 100,
+      "effects": [
+        {
+          "type": "damage",
+          "multiplier": 1.8
+        },
+        {
+          "type": "freeze",
+          "chance": 0.7,
+          "duration": 1
+        },
+        {
+          "type": "shield",
+          "multiplier": 1.2
+        }
+      ]
+    },
+    {
+      "id": "AV018_passive1",
+      "characterId": "AV018",
+      "type": "passive",
+      "name": "พรแห่งดาว Glaciana",
+      "target": "self",
+      "damageMultiplier": 0,
+      "description": "เพิ่มค่าพลังพื้นฐานตามระดับความหายาก",
+      "effects": {
+        "atkPercent": 0.08
+      }
+    },
+    {
+      "id": "AV019_normal",
+      "characterId": "AV019",
+      "type": "normal",
+      "name": "โจมตีประจำตัว Noctivane",
+      "target": "lowest_hp_enemy",
+      "damageMultiplier": 1.2,
+      "energyGain": 20,
+      "effects": [
+        {
+          "type": "damage",
+          "multiplier": 1.2
+        },
+        {
+          "type": "bonus_vs_status",
+          "status": "poison",
+          "percent": 0.4
+        }
+      ]
+    },
+    {
+      "id": "AV019_ultimate",
+      "characterId": "AV019",
+      "type": "ultimate",
+      "name": "ท่าไม้ตาย Noctivane",
+      "target": "lowest_hp_enemy",
+      "damageMultiplier": 2.8,
+      "energyCost": 100,
+      "effects": [
+        {
+          "type": "damage",
+          "multiplier": 2.8
+        },
+        {
+          "type": "bonus_vs_status",
+          "status": "poison",
+          "percent": 0.7
+        }
+      ]
+    },
+    {
+      "id": "AV019_passive1",
+      "characterId": "AV019",
+      "type": "passive",
+      "name": "พรแห่งดาว Noctivane",
+      "target": "self",
+      "damageMultiplier": 0,
+      "description": "เพิ่มค่าพลังพื้นฐานตามระดับความหายาก",
+      "effects": {
+        "atkPercent": 0.08
+      }
+    },
+    {
+      "id": "AV020_normal",
+      "characterId": "AV020",
+      "type": "normal",
+      "name": "โจมตีประจำตัว Pyrelle",
+      "target": "lowest_hp_enemy",
+      "damageMultiplier": 1.1,
+      "energyGain": 20,
+      "effects": [
+        {
+          "type": "damage",
+          "multiplier": 1.1
+        },
+        {
+          "type": "bonus_vs_status",
+          "status": "burn",
+          "percent": 0.5
+        }
+      ]
+    },
+    {
+      "id": "AV020_ultimate",
+      "characterId": "AV020",
+      "type": "ultimate",
+      "name": "ท่าไม้ตาย Pyrelle",
+      "target": "all_enemies",
+      "damageMultiplier": 2.4,
+      "energyCost": 100,
+      "effects": [
+        {
+          "type": "damage",
+          "multiplier": 2.4
+        },
+        {
+          "type": "bonus_vs_status",
+          "status": "burn",
+          "percent": 0.8
+        }
+      ]
+    },
+    {
+      "id": "AV020_passive1",
+      "characterId": "AV020",
+      "type": "passive",
+      "name": "พรแห่งดาว Pyrelle",
+      "target": "self",
+      "damageMultiplier": 0,
+      "description": "เพิ่มค่าพลังพื้นฐานตามระดับความหายาก",
+      "effects": {
+        "atkPercent": 0.08
+      }
+    },
+    {
+      "id": "AV021_normal",
+      "characterId": "AV021",
+      "type": "normal",
+      "name": "โจมตีประจำตัว Frostlyn",
+      "target": "front_row",
+      "damageMultiplier": 1.15,
+      "energyGain": 20,
+      "effects": [
+        {
+          "type": "damage",
+          "multiplier": 1.15
+        },
+        {
+          "type": "bonus_vs_status",
+          "status": "freeze",
+          "percent": 0.6
+        }
+      ]
+    },
+    {
+      "id": "AV021_ultimate",
+      "characterId": "AV021",
+      "type": "ultimate",
+      "name": "ท่าไม้ตาย Frostlyn",
+      "target": "front_row",
+      "damageMultiplier": 2.6,
+      "energyCost": 100,
+      "effects": [
+        {
+          "type": "damage",
+          "multiplier": 2.6
+        },
+        {
+          "type": "bonus_vs_status",
+          "status": "freeze",
+          "percent": 1.0
+        }
+      ]
+    },
+    {
+      "id": "AV021_passive1",
+      "characterId": "AV021",
+      "type": "passive",
+      "name": "พรแห่งดาว Frostlyn",
+      "target": "self",
+      "damageMultiplier": 0,
+      "description": "เพิ่มค่าพลังพื้นฐานตามระดับความหายาก",
+      "effects": {
+        "atkPercent": 0.08
+      }
+    },
+    {
+      "id": "AV022_normal",
+      "characterId": "AV022",
+      "type": "normal",
+      "name": "โจมตีประจำตัว Tempestia",
+      "target": "front_row",
+      "damageMultiplier": 1.1,
+      "energyGain": 20,
+      "effects": [
+        {
+          "type": "damage",
+          "multiplier": 1.1
+        }
+      ]
+    },
+    {
+      "id": "AV022_ultimate",
+      "characterId": "AV022",
+      "type": "ultimate",
+      "name": "ท่าไม้ตาย Tempestia",
+      "target": "all_enemies",
+      "damageMultiplier": 2.0,
+      "energyCost": 100,
+      "effects": [
+        {
+          "type": "damage",
+          "multiplier": 2.0
+        },
+        {
+          "type": "attack_up",
+          "duration": 2,
+          "percent": 0.2
+        }
+      ]
+    },
+    {
+      "id": "AV022_passive1",
+      "characterId": "AV022",
+      "type": "passive",
+      "name": "พรแห่งดาว Tempestia",
+      "target": "self",
+      "damageMultiplier": 0,
+      "description": "เพิ่มค่าพลังพื้นฐานตามระดับความหายาก",
+      "effects": {
+        "atkPercent": 0.08
+      }
+    },
+    {
+      "id": "AV023_normal",
+      "characterId": "AV023",
+      "type": "normal",
+      "name": "โจมตีประจำตัว Luminara",
+      "target": "lowest_hp_ally",
+      "damageMultiplier": 1.2,
+      "energyGain": 20,
+      "effects": [
+        {
+          "type": "heal",
+          "multiplier": 1.2
+        }
+      ]
+    },
+    {
+      "id": "AV023_ultimate",
+      "characterId": "AV023",
+      "type": "ultimate",
+      "name": "ท่าไม้ตาย Luminara",
+      "target": "all_allies",
+      "damageMultiplier": 2.4,
+      "energyCost": 100,
+      "effects": [
+        {
+          "type": "heal",
+          "multiplier": 2.4
+        },
+        {
+          "type": "cleanse",
+          "count": 2
+        }
+      ]
+    },
+    {
+      "id": "AV023_passive1",
+      "characterId": "AV023",
+      "type": "passive",
+      "name": "พรแห่งดาว Luminara",
+      "target": "self",
+      "damageMultiplier": 0,
+      "description": "เพิ่มค่าพลังพื้นฐานตามระดับความหายาก",
+      "effects": {
+        "atkPercent": 0.08
+      }
+    },
+    {
+      "id": "AV024_normal",
+      "characterId": "AV024",
+      "type": "normal",
+      "name": "โจมตีประจำตัว Umbrael",
+      "target": "front_row",
+      "damageMultiplier": 1.0,
+      "energyGain": 20,
+      "effects": [
+        {
+          "type": "damage",
+          "multiplier": 1.0
+        },
+        {
+          "type": "taunt",
+          "duration": 1
+        }
+      ]
+    },
+    {
+      "id": "AV024_ultimate",
+      "characterId": "AV024",
+      "type": "ultimate",
+      "name": "ท่าไม้ตาย Umbrael",
+      "target": "self",
+      "damageMultiplier": 2.0,
+      "energyCost": 100,
+      "effects": [
+        {
+          "type": "shield",
+          "multiplier": 2.0
+        },
+        {
+          "type": "taunt",
+          "duration": 2
+        }
+      ]
+    },
+    {
+      "id": "AV024_passive1",
+      "characterId": "AV024",
+      "type": "passive",
+      "name": "พรแห่งดาว Umbrael",
+      "target": "self",
+      "damageMultiplier": 0,
+      "description": "เพิ่มค่าพลังพื้นฐานตามระดับความหายาก",
+      "effects": {
+        "atkPercent": 0.08
+      }
+    },
+    {
+      "id": "AV025_normal",
+      "characterId": "AV025",
+      "type": "normal",
+      "name": "โจมตีประจำตัว Sylvaris",
+      "target": "back_row",
+      "damageMultiplier": 0.95,
+      "energyGain": 20,
+      "effects": [
+        {
+          "type": "damage",
+          "multiplier": 0.95
+        },
+        {
+          "type": "poison",
+          "chance": 0.6,
+          "duration": 2,
+          "multiplier": 0.28
+        }
+      ]
+    },
+    {
+      "id": "AV025_ultimate",
+      "characterId": "AV025",
+      "type": "ultimate",
+      "name": "ท่าไม้ตาย Sylvaris",
+      "target": "all_enemies",
+      "damageMultiplier": 1.6,
+      "energyCost": 100,
+      "effects": [
+        {
+          "type": "damage",
+          "multiplier": 1.6
+        },
+        {
+          "type": "poison",
+          "chance": 0.9,
+          "duration": 3,
+          "multiplier": 0.4
+        }
+      ]
+    },
+    {
+      "id": "AV025_passive1",
+      "characterId": "AV025",
+      "type": "passive",
+      "name": "พรแห่งดาว Sylvaris",
+      "target": "self",
+      "damageMultiplier": 0,
+      "description": "เพิ่มค่าพลังพื้นฐานตามระดับความหายาก",
+      "effects": {
+        "atkPercent": 0.08
+      }
+    },
+    {
+      "id": "AV026_normal",
+      "characterId": "AV026",
+      "type": "normal",
+      "name": "โจมตีประจำตัว Emberlyn",
+      "target": "front_row",
+      "damageMultiplier": 1.0,
+      "energyGain": 20,
+      "effects": [
+        {
+          "type": "damage",
+          "multiplier": 1.0
+        },
+        {
+          "type": "burn",
+          "chance": 0.6,
+          "duration": 2,
+          "multiplier": 0.3
+        }
+      ]
+    },
+    {
+      "id": "AV026_ultimate",
+      "characterId": "AV026",
+      "type": "ultimate",
+      "name": "ท่าไม้ตาย Emberlyn",
+      "target": "all_enemies",
+      "damageMultiplier": 2.2,
+      "energyCost": 100,
+      "effects": [
+        {
+          "type": "damage",
+          "multiplier": 2.2
+        },
+        {
+          "type": "burn",
+          "chance": 0.9,
+          "duration": 3,
+          "multiplier": 0.45
+        }
+      ]
+    },
+    {
+      "id": "AV026_passive1",
+      "characterId": "AV026",
+      "type": "passive",
+      "name": "พรแห่งดาว Emberlyn",
+      "target": "self",
+      "damageMultiplier": 0,
+      "description": "เพิ่มค่าพลังพื้นฐานตามระดับความหายาก",
+      "effects": {
+        "atkPercent": 0.05
+      }
+    },
+    {
+      "id": "AV027_normal",
+      "characterId": "AV027",
+      "type": "normal",
+      "name": "โจมตีประจำตัว Marina",
+      "target": "front_row",
+      "damageMultiplier": 0.9,
+      "energyGain": 20,
+      "effects": [
+        {
+          "type": "damage",
+          "multiplier": 0.9
+        },
+        {
+          "type": "freeze",
+          "chance": 0.35,
+          "duration": 1
+        }
+      ]
+    },
+    {
+      "id": "AV027_ultimate",
+      "characterId": "AV027",
+      "type": "ultimate",
+      "name": "ท่าไม้ตาย Marina",
+      "target": "all_enemies",
+      "damageMultiplier": 1.8,
+      "energyCost": 100,
+      "effects": [
+        {
+          "type": "damage",
+          "multiplier": 1.8
+        },
+        {
+          "type": "freeze",
+          "chance": 0.7,
+          "duration": 1
+        },
+        {
+          "type": "shield",
+          "multiplier": 1.2
+        }
+      ]
+    },
+    {
+      "id": "AV027_passive1",
+      "characterId": "AV027",
+      "type": "passive",
+      "name": "พรแห่งดาว Marina",
+      "target": "self",
+      "damageMultiplier": 0,
+      "description": "เพิ่มค่าพลังพื้นฐานตามระดับความหายาก",
+      "effects": {
+        "atkPercent": 0.05
+      }
+    },
+    {
+      "id": "AV028_normal",
+      "characterId": "AV028",
+      "type": "normal",
+      "name": "โจมตีประจำตัว Zephyrelle",
+      "target": "front_row",
+      "damageMultiplier": 1.05,
+      "energyGain": 20,
+      "effects": [
+        {
+          "type": "damage",
+          "multiplier": 1.05
+        },
+        {
+          "type": "speed_down",
+          "chance": 0.5,
+          "duration": 1,
+          "amount": 15
+        }
+      ]
+    },
+    {
+      "id": "AV028_ultimate",
+      "characterId": "AV028",
+      "type": "ultimate",
+      "name": "ท่าไม้ตาย Zephyrelle",
+      "target": "all_enemies",
+      "damageMultiplier": 2.0,
+      "energyCost": 100,
+      "effects": [
+        {
+          "type": "damage",
+          "multiplier": 2.0
+        },
+        {
+          "type": "speed_down",
+          "chance": 0.8,
+          "duration": 2,
+          "amount": 25
+        }
+      ]
+    },
+    {
+      "id": "AV028_passive1",
+      "characterId": "AV028",
+      "type": "passive",
+      "name": "พรแห่งดาว Zephyrelle",
+      "target": "self",
+      "damageMultiplier": 0,
+      "description": "เพิ่มค่าพลังพื้นฐานตามระดับความหายาก",
+      "effects": {
+        "atkPercent": 0.05
+      }
+    },
+    {
+      "id": "AV029_normal",
+      "characterId": "AV029",
+      "type": "normal",
+      "name": "โจมตีประจำตัว Solenne",
+      "target": "front_row",
+      "damageMultiplier": 1.0,
+      "energyGain": 20,
+      "effects": [
+        {
+          "type": "damage",
+          "multiplier": 1.0
+        }
+      ]
+    },
+    {
+      "id": "AV029_ultimate",
+      "characterId": "AV029",
+      "type": "ultimate",
+      "name": "ท่าไม้ตาย Solenne",
+      "target": "all_allies",
+      "damageMultiplier": 1.8,
+      "energyCost": 100,
+      "effects": [
+        {
+          "type": "shield",
+          "multiplier": 1.8
+        }
+      ]
+    },
+    {
+      "id": "AV029_passive1",
+      "characterId": "AV029",
+      "type": "passive",
+      "name": "พรแห่งดาว Solenne",
+      "target": "self",
+      "damageMultiplier": 0,
+      "description": "เพิ่มค่าพลังพื้นฐานตามระดับความหายาก",
+      "effects": {
+        "atkPercent": 0.05
+      }
+    },
+    {
+      "id": "AV030_normal",
+      "characterId": "AV030",
+      "type": "normal",
+      "name": "โจมตีประจำตัว Vantora",
+      "target": "front_row",
+      "damageMultiplier": 1.0,
+      "energyGain": 20,
+      "effects": [
+        {
+          "type": "damage",
+          "multiplier": 1.0
+        },
+        {
+          "type": "silence",
+          "chance": 0.3,
+          "duration": 1
+        }
+      ]
+    },
+    {
+      "id": "AV030_ultimate",
+      "characterId": "AV030",
+      "type": "ultimate",
+      "name": "ท่าไม้ตาย Vantora",
+      "target": "all_enemies",
+      "damageMultiplier": 2.0,
+      "energyCost": 100,
+      "effects": [
+        {
+          "type": "damage",
+          "multiplier": 2.0
+        },
+        {
+          "type": "silence",
+          "chance": 0.7,
+          "duration": 2
+        }
+      ]
+    },
+    {
+      "id": "AV030_passive1",
+      "characterId": "AV030",
+      "type": "passive",
+      "name": "พรแห่งดาว Vantora",
+      "target": "self",
+      "damageMultiplier": 0,
+      "description": "เพิ่มค่าพลังพื้นฐานตามระดับความหายาก",
+      "effects": {
+        "atkPercent": 0.05
+      }
+    },
+    {
+      "id": "AV031_normal",
+      "characterId": "AV031",
+      "type": "normal",
+      "name": "โจมตีประจำตัว Flintia",
+      "target": "front_row",
+      "damageMultiplier": 1.1,
+      "energyGain": 20,
+      "effects": [
+        {
+          "type": "damage",
+          "multiplier": 1.1
+        }
+      ]
+    },
+    {
+      "id": "AV031_ultimate",
+      "characterId": "AV031",
+      "type": "ultimate",
+      "name": "ท่าไม้ตาย Flintia",
+      "target": "all_enemies",
+      "damageMultiplier": 2.2,
+      "energyCost": 100,
+      "effects": [
+        {
+          "type": "damage",
+          "multiplier": 2.2
+        }
+      ]
+    },
+    {
+      "id": "AV031_passive1",
+      "characterId": "AV031",
+      "type": "passive",
+      "name": "พรแห่งดาว Flintia",
+      "target": "self",
+      "damageMultiplier": 0,
+      "description": "เพิ่มค่าพลังพื้นฐานตามระดับความหายาก",
+      "effects": {
+        "atkPercent": 0.05
+      }
+    },
+    {
+      "id": "AV032_normal",
+      "characterId": "AV032",
+      "type": "normal",
+      "name": "โจมตีประจำตัว Aqualis",
+      "target": "lowest_hp_ally",
+      "damageMultiplier": 1.2,
+      "energyGain": 20,
+      "effects": [
+        {
+          "type": "heal",
+          "multiplier": 1.2
+        }
+      ]
+    },
+    {
+      "id": "AV032_ultimate",
+      "characterId": "AV032",
+      "type": "ultimate",
+      "name": "ท่าไม้ตาย Aqualis",
+      "target": "all_allies",
+      "damageMultiplier": 2.4,
+      "energyCost": 100,
+      "effects": [
+        {
+          "type": "heal",
+          "multiplier": 2.4
+        },
+        {
+          "type": "cleanse",
+          "count": 2
+        }
+      ]
+    },
+    {
+      "id": "AV032_passive1",
+      "characterId": "AV032",
+      "type": "passive",
+      "name": "พรแห่งดาว Aqualis",
+      "target": "self",
+      "damageMultiplier": 0,
+      "description": "เพิ่มค่าพลังพื้นฐานตามระดับความหายาก",
+      "effects": {
+        "atkPercent": 0.05
+      }
+    }
+  ]
+}

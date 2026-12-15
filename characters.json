@@ -1,0 +1,1523 @@
+{
+ "version": "3.0.0",
+ "characters": [
+  {
+   "id": "AV001",
+   "name": "Kaelith Vorn",
+   "rarity": "SSR",
+   "element": "fire",
+   "role": "tank",
+   "baseStats": {
+    "hp": 9200,
+    "atk": 780,
+    "def": 620,
+    "spd": 92,
+    "critRate": 0.15,
+    "critDmg": 1.6
+   },
+   "growthPerLevel": {
+    "hp": 644,
+    "atk": 55,
+    "def": 43,
+    "spd": 0,
+    "critRate": 0,
+    "critDmg": 0
+   }
+  },
+  {
+   "id": "AV002",
+   "name": "Seraphine Lux",
+   "rarity": "SSR",
+   "element": "light",
+   "role": "warrior",
+   "baseStats": {
+    "hp": 7600,
+    "atk": 1058,
+    "def": 480,
+    "spd": 108,
+    "critRate": 0.15,
+    "critDmg": 1.6
+   },
+   "growthPerLevel": {
+    "hp": 532,
+    "atk": 74,
+    "def": 34,
+    "spd": 0,
+    "critRate": 0,
+    "critDmg": 0
+   }
+  },
+  {
+   "id": "AV003",
+   "name": "Nyxara Vey",
+   "rarity": "SSR",
+   "element": "dark",
+   "role": "ranger",
+   "baseStats": {
+    "hp": 6400,
+    "atk": 1120,
+    "def": 360,
+    "spd": 124,
+    "critRate": 0.22,
+    "critDmg": 1.6
+   },
+   "growthPerLevel": {
+    "hp": 448,
+    "atk": 78,
+    "def": 25,
+    "spd": 0,
+    "critRate": 0,
+    "critDmg": 0
+   }
+  },
+  {
+   "id": "AV004",
+   "name": "Marisol Tide",
+   "rarity": "SSR",
+   "element": "water",
+   "role": "mage",
+   "baseStats": {
+    "hp": 6600,
+    "atk": 1080,
+    "def": 400,
+    "spd": 102,
+    "critRate": 0.15,
+    "critDmg": 1.6
+   },
+   "growthPerLevel": {
+    "hp": 462,
+    "atk": 76,
+    "def": 28,
+    "spd": 0,
+    "critRate": 0,
+    "critDmg": 0
+   }
+  },
+  {
+   "id": "AV005",
+   "name": "Zephyra Quinn",
+   "rarity": "SSR",
+   "element": "wind",
+   "role": "ranger",
+   "baseStats": {
+    "hp": 6500,
+    "atk": 1060,
+    "def": 370,
+    "spd": 126,
+    "critRate": 0.22,
+    "critDmg": 1.6
+   },
+   "growthPerLevel": {
+    "hp": 455,
+    "atk": 74,
+    "def": 26,
+    "spd": 0,
+    "critRate": 0,
+    "critDmg": 0
+   }
+  },
+  {
+   "id": "AV006",
+   "name": "Aurelia Dawn",
+   "rarity": "SSR",
+   "element": "light",
+   "role": "support",
+   "baseStats": {
+    "hp": 7000,
+    "atk": 754,
+    "def": 430,
+    "spd": 110,
+    "critRate": 0.15,
+    "critDmg": 1.6
+   },
+   "growthPerLevel": {
+    "hp": 490,
+    "atk": 53,
+    "def": 30,
+    "spd": 0,
+    "critRate": 0,
+    "critDmg": 0
+   }
+  },
+  {
+   "id": "AV007",
+   "name": "Branka Holt",
+   "rarity": "SR",
+   "element": "fire",
+   "role": "tank",
+   "baseStats": {
+    "hp": 8400,
+    "atk": 640,
+    "def": 560,
+    "spd": 88,
+    "critRate": 0.15,
+    "critDmg": 1.6
+   },
+   "growthPerLevel": {
+    "hp": 588,
+    "atk": 45,
+    "def": 39,
+    "spd": 0,
+    "critRate": 0,
+    "critDmg": 0
+   }
+  },
+  {
+   "id": "AV008",
+   "name": "Ilyana Frostmere",
+   "rarity": "SR",
+   "element": "water",
+   "role": "tank",
+   "baseStats": {
+    "hp": 8600,
+    "atk": 610,
+    "def": 580,
+    "spd": 86,
+    "critRate": 0.15,
+    "critDmg": 1.6
+   },
+   "growthPerLevel": {
+    "hp": 602,
+    "atk": 43,
+    "def": 41,
+    "spd": 0,
+    "critRate": 0,
+    "critDmg": 0
+   }
+  },
+  {
+   "id": "AV009",
+   "name": "Rhea Solace",
+   "rarity": "SR",
+   "element": "wind",
+   "role": "warrior",
+   "baseStats": {
+    "hp": 7000,
+    "atk": 820,
+    "def": 420,
+    "spd": 112,
+    "critRate": 0.15,
+    "critDmg": 1.6
+   },
+   "growthPerLevel": {
+    "hp": 490,
+    "atk": 57,
+    "def": 29,
+    "spd": 0,
+    "critRate": 0,
+    "critDmg": 0
+   }
+  },
+  {
+   "id": "AV010",
+   "name": "Vespera Noct",
+   "rarity": "SR",
+   "element": "dark",
+   "role": "mage",
+   "baseStats": {
+    "hp": 6000,
+    "atk": 900,
+    "def": 350,
+    "spd": 100,
+    "critRate": 0.15,
+    "critDmg": 1.6
+   },
+   "growthPerLevel": {
+    "hp": 420,
+    "atk": 63,
+    "def": 25,
+    "spd": 0,
+    "critRate": 0,
+    "critDmg": 0
+   }
+  },
+  {
+   "id": "AV011",
+   "name": "Corvina Ash",
+   "rarity": "SR",
+   "element": "fire",
+   "role": "support",
+   "baseStats": {
+    "hp": 6400,
+    "atk": 620,
+    "def": 390,
+    "spd": 104,
+    "critRate": 0.15,
+    "critDmg": 1.6
+   },
+   "growthPerLevel": {
+    "hp": 448,
+    "atk": 43,
+    "def": 27,
+    "spd": 0,
+    "critRate": 0,
+    "critDmg": 0
+   }
+  },
+  {
+   "id": "AV012",
+   "name": "Talia Brook",
+   "rarity": "R",
+   "element": "water",
+   "role": "ranger",
+   "baseStats": {
+    "hp": 5600,
+    "atk": 680,
+    "def": 300,
+    "spd": 116,
+    "critRate": 0.22,
+    "critDmg": 1.6
+   },
+   "growthPerLevel": {
+    "hp": 392,
+    "atk": 48,
+    "def": 21,
+    "spd": 0,
+    "critRate": 0,
+    "critDmg": 0
+   }
+  },
+  {
+   "id": "AV013",
+   "name": "Mira Solen",
+   "rarity": "R",
+   "element": "light",
+   "role": "support",
+   "baseStats": {
+    "hp": 5800,
+    "atk": 540,
+    "def": 320,
+    "spd": 106,
+    "critRate": 0.15,
+    "critDmg": 1.6
+   },
+   "growthPerLevel": {
+    "hp": 406,
+    "atk": 38,
+    "def": 22,
+    "spd": 0,
+    "critRate": 0,
+    "critDmg": 0
+   }
+  },
+  {
+   "id": "AV014",
+   "name": "Sable Ren",
+   "rarity": "R",
+   "element": "dark",
+   "role": "warrior",
+   "baseStats": {
+    "hp": 6200,
+    "atk": 720,
+    "def": 340,
+    "spd": 110,
+    "critRate": 0.15,
+    "critDmg": 1.6
+   },
+   "growthPerLevel": {
+    "hp": 434,
+    "atk": 50,
+    "def": 24,
+    "spd": 0,
+    "critRate": 0,
+    "critDmg": 0
+   }
+  },
+  {
+   "id": "AV015",
+   "name": "Elowen Gale",
+   "rarity": "R",
+   "element": "wind",
+   "role": "mage",
+   "baseStats": {
+    "hp": 5400,
+    "atk": 760,
+    "def": 300,
+    "spd": 108,
+    "critRate": 0.15,
+    "critDmg": 1.6
+   },
+   "growthPerLevel": {
+    "hp": 378,
+    "atk": 53,
+    "def": 21,
+    "spd": 0,
+    "critRate": 0,
+    "critDmg": 0
+   }
+  },
+  {
+   "id": "AV016",
+   "name": "Astraea Prime",
+   "rarity": "UR",
+   "element": "light",
+   "role": "warrior",
+   "baseStats": {
+    "hp": 9800,
+    "atk": 1500,
+    "def": 560,
+    "spd": 122,
+    "critRate": 0.18,
+    "critDmg": 1.6
+   },
+   "growthPerLevel": {
+    "hp": 686,
+    "atk": 105,
+    "def": 39,
+    "spd": 0,
+    "critRate": 0,
+    "critDmg": 0
+   }
+  },
+  {
+   "id": "AV017",
+   "name": "Ignivarra",
+   "rarity": "UR",
+   "element": "fire",
+   "role": "mage",
+   "baseStats": {
+    "hp": 7200,
+    "atk": 1280,
+    "def": 420,
+    "spd": 104,
+    "critRate": 0.18,
+    "critDmg": 1.6
+   },
+   "growthPerLevel": {
+    "hp": 504,
+    "atk": 90,
+    "def": 29,
+    "spd": 0,
+    "critRate": 0,
+    "critDmg": 0
+   }
+  },
+  {
+   "id": "AV018",
+   "name": "Glaciana",
+   "rarity": "UR",
+   "element": "water",
+   "role": "support",
+   "baseStats": {
+    "hp": 7800,
+    "atk": 860,
+    "def": 470,
+    "spd": 112,
+    "critRate": 0.18,
+    "critDmg": 1.6
+   },
+   "growthPerLevel": {
+    "hp": 546,
+    "atk": 60,
+    "def": 33,
+    "spd": 0,
+    "critRate": 0,
+    "critDmg": 0
+   }
+  },
+  {
+   "id": "AV019",
+   "name": "Noctivane",
+   "rarity": "UR",
+   "element": "dark",
+   "role": "ranger",
+   "baseStats": {
+    "hp": 6800,
+    "atk": 1320,
+    "def": 390,
+    "spd": 130,
+    "critRate": 0.22,
+    "critDmg": 1.6
+   },
+   "growthPerLevel": {
+    "hp": 476,
+    "atk": 92,
+    "def": 27,
+    "spd": 0,
+    "critRate": 0,
+    "critDmg": 0
+   }
+  },
+  {
+   "id": "AV020",
+   "name": "Sylvaria Tempest",
+   "rarity": "UR",
+   "element": "wind",
+   "role": "warrior",
+   "baseStats": {
+    "hp": 8200,
+    "atk": 1340,
+    "def": 500,
+    "spd": 128,
+    "critRate": 0.18,
+    "critDmg": 1.6
+   },
+   "growthPerLevel": {
+    "hp": 574,
+    "atk": 94,
+    "def": 35,
+    "spd": 0,
+    "critRate": 0,
+    "critDmg": 0
+   }
+  },
+  {
+   "id": "AV021",
+   "name": "Solmaria Eclipse",
+   "rarity": "UR",
+   "element": "light",
+   "role": "mage",
+   "baseStats": {
+    "hp": 7300,
+    "atk": 1300,
+    "def": 430,
+    "spd": 106,
+    "critRate": 0.18,
+    "critDmg": 1.6
+   },
+   "growthPerLevel": {
+    "hp": 511,
+    "atk": 91,
+    "def": 30,
+    "spd": 0,
+    "critRate": 0,
+    "critDmg": 0
+   }
+  },
+  {
+   "id": "AV022",
+   "name": "Abyssia Thalor",
+   "rarity": "UR",
+   "element": "water",
+   "role": "ranger",
+   "baseStats": {
+    "hp": 6900,
+    "atk": 1310,
+    "def": 380,
+    "spd": 126,
+    "critRate": 0.22,
+    "critDmg": 1.6
+   },
+   "growthPerLevel": {
+    "hp": 483,
+    "atk": 92,
+    "def": 27,
+    "spd": 0,
+    "critRate": 0,
+    "critDmg": 0
+   }
+  },
+  {
+   "id": "AV023",
+   "name": "Umbralith Noctis",
+   "rarity": "UR",
+   "element": "dark",
+   "role": "tank",
+   "baseStats": {
+    "hp": 10600,
+    "atk": 920,
+    "def": 720,
+    "spd": 94,
+    "critRate": 0.18,
+    "critDmg": 1.6
+   },
+   "growthPerLevel": {
+    "hp": 742,
+    "atk": 64,
+    "def": 50,
+    "spd": 0,
+    "critRate": 0,
+    "critDmg": 0
+   }
+  },
+  {
+   "id": "AV024",
+   "name": "Pyralis Corona",
+   "rarity": "UR",
+   "element": "fire",
+   "role": "support",
+   "baseStats": {
+    "hp": 7900,
+    "atk": 900,
+    "def": 480,
+    "spd": 114,
+    "critRate": 0.18,
+    "critDmg": 1.6
+   },
+   "growthPerLevel": {
+    "hp": 553,
+    "atk": 63,
+    "def": 34,
+    "spd": 0,
+    "critRate": 0,
+    "critDmg": 0
+   }
+  },
+  {
+   "id": "AV025",
+   "name": "Ventara Sylphine",
+   "rarity": "UR",
+   "element": "wind",
+   "role": "mage",
+   "baseStats": {
+    "hp": 7100,
+    "atk": 1270,
+    "def": 400,
+    "spd": 118,
+    "critRate": 0.18,
+    "critDmg": 1.6
+   },
+   "growthPerLevel": {
+    "hp": 497,
+    "atk": 89,
+    "def": 28,
+    "spd": 0,
+    "critRate": 0,
+    "critDmg": 0
+   }
+  },
+  {
+   "id": "AV026",
+   "name": "Valkyra Pyrrha",
+   "rarity": "UR",
+   "element": "fire",
+   "role": "tank",
+   "baseStats": {
+    "hp": 10400,
+    "atk": 940,
+    "def": 700,
+    "spd": 95,
+    "critRate": 0.18,
+    "critDmg": 1.6
+   },
+   "growthPerLevel": {
+    "hp": 728,
+    "atk": 66,
+    "def": 49,
+    "spd": 0,
+    "critRate": 0,
+    "critDmg": 0
+   }
+  },
+  {
+   "id": "AV027",
+   "name": "Nereida Coralune",
+   "rarity": "UR",
+   "element": "water",
+   "role": "warrior",
+   "baseStats": {
+    "hp": 8400,
+    "atk": 1330,
+    "def": 510,
+    "spd": 120,
+    "critRate": 0.18,
+    "critDmg": 1.6
+   },
+   "growthPerLevel": {
+    "hp": 588,
+    "atk": 93,
+    "def": 36,
+    "spd": 0,
+    "critRate": 0,
+    "critDmg": 0
+   }
+  },
+  {
+   "id": "AV028",
+   "name": "Aeliana Stormsong",
+   "rarity": "UR",
+   "element": "wind",
+   "role": "support",
+   "baseStats": {
+    "hp": 8000,
+    "atk": 890,
+    "def": 470,
+    "spd": 118,
+    "critRate": 0.18,
+    "critDmg": 1.6
+   },
+   "growthPerLevel": {
+    "hp": 560,
+    "atk": 62,
+    "def": 33,
+    "spd": 0,
+    "critRate": 0,
+    "critDmg": 0
+   }
+  },
+  {
+   "id": "AV029",
+   "name": "Celestia Radiant",
+   "rarity": "UR",
+   "element": "light",
+   "role": "ranger",
+   "baseStats": {
+    "hp": 7000,
+    "atk": 1340,
+    "def": 395,
+    "spd": 132,
+    "critRate": 0.22,
+    "critDmg": 1.6
+   },
+   "growthPerLevel": {
+    "hp": 490,
+    "atk": 94,
+    "def": 28,
+    "spd": 0,
+    "critRate": 0,
+    "critDmg": 0
+   }
+  },
+  {
+   "id": "AV030",
+   "name": "Morvessa Umbra",
+   "rarity": "UR",
+   "element": "dark",
+   "role": "mage",
+   "baseStats": {
+    "hp": 7400,
+    "atk": 1310,
+    "def": 425,
+    "spd": 108,
+    "critRate": 0.18,
+    "critDmg": 1.6
+   },
+   "growthPerLevel": {
+    "hp": 518,
+    "atk": 92,
+    "def": 30,
+    "spd": 0,
+    "critRate": 0,
+    "critDmg": 0
+   }
+  },
+  {
+   "id": "AV031",
+   "name": "Ignisia Vale",
+   "rarity": "SSR",
+   "element": "fire",
+   "role": "warrior",
+   "baseStats": {
+    "hp": 7800,
+    "atk": 1060,
+    "def": 470,
+    "spd": 112,
+    "critRate": 0.15,
+    "critDmg": 1.6
+   },
+   "growthPerLevel": {
+    "hp": 546,
+    "atk": 74,
+    "def": 33,
+    "spd": 0,
+    "critRate": 0,
+    "critDmg": 0
+   }
+  },
+  {
+   "id": "AV032",
+   "name": "Selene Frostveil",
+   "rarity": "SSR",
+   "element": "water",
+   "role": "ranger",
+   "baseStats": {
+    "hp": 6500,
+    "atk": 1090,
+    "def": 365,
+    "spd": 125,
+    "critRate": 0.22,
+    "critDmg": 1.6
+   },
+   "growthPerLevel": {
+    "hp": 455,
+    "atk": 76,
+    "def": 26,
+    "spd": 0,
+    "critRate": 0,
+    "critDmg": 0
+   }
+  },
+  {
+   "id": "AV033",
+   "name": "Tempestina Rae",
+   "rarity": "SSR",
+   "element": "wind",
+   "role": "mage",
+   "baseStats": {
+    "hp": 6600,
+    "atk": 1070,
+    "def": 390,
+    "spd": 110,
+    "critRate": 0.15,
+    "critDmg": 1.6
+   },
+   "growthPerLevel": {
+    "hp": 462,
+    "atk": 75,
+    "def": 27,
+    "spd": 0,
+    "critRate": 0,
+    "critDmg": 0
+   }
+  },
+  {
+   "id": "AV034",
+   "name": "Lumiere Aurelle",
+   "rarity": "SSR",
+   "element": "light",
+   "role": "tank",
+   "baseStats": {
+    "hp": 9100,
+    "atk": 800,
+    "def": 610,
+    "spd": 94,
+    "critRate": 0.15,
+    "critDmg": 1.6
+   },
+   "growthPerLevel": {
+    "hp": 637,
+    "atk": 56,
+    "def": 43,
+    "spd": 0,
+    "critRate": 0,
+    "critDmg": 0
+   }
+  },
+  {
+   "id": "AV035",
+   "name": "Nocturne Vesper",
+   "rarity": "SSR",
+   "element": "dark",
+   "role": "support",
+   "baseStats": {
+    "hp": 7100,
+    "atk": 770,
+    "def": 440,
+    "spd": 109,
+    "critRate": 0.15,
+    "critDmg": 1.6
+   },
+   "growthPerLevel": {
+    "hp": 497,
+    "atk": 54,
+    "def": 31,
+    "spd": 0,
+    "critRate": 0,
+    "critDmg": 0
+   }
+  },
+  {
+   "id": "AV036",
+   "name": "Pyralune Ember",
+   "rarity": "SSR",
+   "element": "fire",
+   "role": "support",
+   "baseStats": {
+    "hp": 7050,
+    "atk": 760,
+    "def": 435,
+    "spd": 111,
+    "critRate": 0.15,
+    "critDmg": 1.6
+   },
+   "growthPerLevel": {
+    "hp": 494,
+    "atk": 53,
+    "def": 30,
+    "spd": 0,
+    "critRate": 0,
+    "critDmg": 0
+   }
+  },
+  {
+   "id": "AV037",
+   "name": "Marina Abyssal",
+   "rarity": "SSR",
+   "element": "water",
+   "role": "warrior",
+   "baseStats": {
+    "hp": 7700,
+    "atk": 1040,
+    "def": 485,
+    "spd": 107,
+    "critRate": 0.15,
+    "critDmg": 1.6
+   },
+   "growthPerLevel": {
+    "hp": 539,
+    "atk": 73,
+    "def": 34,
+    "spd": 0,
+    "critRate": 0,
+    "critDmg": 0
+   }
+  },
+  {
+   "id": "AV038",
+   "name": "Zephyrine Gale",
+   "rarity": "SSR",
+   "element": "wind",
+   "role": "tank",
+   "baseStats": {
+    "hp": 9000,
+    "atk": 790,
+    "def": 600,
+    "spd": 96,
+    "critRate": 0.15,
+    "critDmg": 1.6
+   },
+   "growthPerLevel": {
+    "hp": 630,
+    "atk": 55,
+    "def": 42,
+    "spd": 0,
+    "critRate": 0,
+    "critDmg": 0
+   }
+  },
+  {
+   "id": "AV039",
+   "name": "Umbrina Noctelle",
+   "rarity": "SSR",
+   "element": "dark",
+   "role": "warrior",
+   "baseStats": {
+    "hp": 7750,
+    "atk": 1050,
+    "def": 475,
+    "spd": 113,
+    "critRate": 0.15,
+    "critDmg": 1.6
+   },
+   "growthPerLevel": {
+    "hp": 542,
+    "atk": 74,
+    "def": 33,
+    "spd": 0,
+    "critRate": 0,
+    "critDmg": 0
+   }
+  },
+  {
+   "id": "AV040",
+   "name": "Emberlyn Hart",
+   "rarity": "SR",
+   "element": "fire",
+   "role": "mage",
+   "baseStats": {
+    "hp": 6100,
+    "atk": 880,
+    "def": 345,
+    "spd": 101,
+    "critRate": 0.15,
+    "critDmg": 1.6
+   },
+   "growthPerLevel": {
+    "hp": 427,
+    "atk": 62,
+    "def": 24,
+    "spd": 0,
+    "critRate": 0,
+    "critDmg": 0
+   }
+  },
+  {
+   "id": "AV041",
+   "name": "Aquaria Lune",
+   "rarity": "SR",
+   "element": "water",
+   "role": "support",
+   "baseStats": {
+    "hp": 6450,
+    "atk": 630,
+    "def": 395,
+    "spd": 105,
+    "critRate": 0.15,
+    "critDmg": 1.6
+   },
+   "growthPerLevel": {
+    "hp": 452,
+    "atk": 44,
+    "def": 28,
+    "spd": 0,
+    "critRate": 0,
+    "critDmg": 0
+   }
+  },
+  {
+   "id": "AV042",
+   "name": "Sylphina Wren",
+   "rarity": "SR",
+   "element": "wind",
+   "role": "ranger",
+   "baseStats": {
+    "hp": 6200,
+    "atk": 850,
+    "def": 355,
+    "spd": 121,
+    "critRate": 0.22,
+    "critDmg": 1.6
+   },
+   "growthPerLevel": {
+    "hp": 434,
+    "atk": 60,
+    "def": 25,
+    "spd": 0,
+    "critRate": 0,
+    "critDmg": 0
+   }
+  },
+  {
+   "id": "AV043",
+   "name": "Solara Bright",
+   "rarity": "SR",
+   "element": "light",
+   "role": "warrior",
+   "baseStats": {
+    "hp": 7050,
+    "atk": 830,
+    "def": 425,
+    "spd": 111,
+    "critRate": 0.15,
+    "critDmg": 1.6
+   },
+   "growthPerLevel": {
+    "hp": 494,
+    "atk": 58,
+    "def": 30,
+    "spd": 0,
+    "critRate": 0,
+    "critDmg": 0
+   }
+  },
+  {
+   "id": "AV044",
+   "name": "Vantessa Shade",
+   "rarity": "SR",
+   "element": "dark",
+   "role": "tank",
+   "baseStats": {
+    "hp": 8450,
+    "atk": 625,
+    "def": 565,
+    "spd": 89,
+    "critRate": 0.15,
+    "critDmg": 1.6
+   },
+   "growthPerLevel": {
+    "hp": 592,
+    "atk": 44,
+    "def": 40,
+    "spd": 0,
+    "critRate": 0,
+    "critDmg": 0
+   }
+  },
+  {
+   "id": "AV045",
+   "name": "Flamora Cinder",
+   "rarity": "SR",
+   "element": "fire",
+   "role": "ranger",
+   "baseStats": {
+    "hp": 6150,
+    "atk": 860,
+    "def": 350,
+    "spd": 119,
+    "critRate": 0.22,
+    "critDmg": 1.6
+   },
+   "growthPerLevel": {
+    "hp": 431,
+    "atk": 60,
+    "def": 25,
+    "spd": 0,
+    "critRate": 0,
+    "critDmg": 0
+   }
+  },
+  {
+   "id": "AV046",
+   "name": "Glacielle Rune",
+   "rarity": "SR",
+   "element": "water",
+   "role": "mage",
+   "baseStats": {
+    "hp": 6050,
+    "atk": 890,
+    "def": 340,
+    "spd": 99,
+    "critRate": 0.15,
+    "critDmg": 1.6
+   },
+   "growthPerLevel": {
+    "hp": 424,
+    "atk": 62,
+    "def": 24,
+    "spd": 0,
+    "critRate": 0,
+    "critDmg": 0
+   }
+  },
+  {
+   "id": "AV047",
+   "name": "Aeris Thistledown",
+   "rarity": "SR",
+   "element": "wind",
+   "role": "support",
+   "baseStats": {
+    "hp": 6400,
+    "atk": 620,
+    "def": 390,
+    "spd": 107,
+    "critRate": 0.15,
+    "critDmg": 1.6
+   },
+   "growthPerLevel": {
+    "hp": 448,
+    "atk": 43,
+    "def": 27,
+    "spd": 0,
+    "critRate": 0,
+    "critDmg": 0
+   }
+  },
+  {
+   "id": "AV048",
+   "name": "Aurorina Dawn",
+   "rarity": "SR",
+   "element": "light",
+   "role": "mage",
+   "baseStats": {
+    "hp": 6120,
+    "atk": 870,
+    "def": 348,
+    "spd": 102,
+    "critRate": 0.15,
+    "critDmg": 1.6
+   },
+   "growthPerLevel": {
+    "hp": 428,
+    "atk": 61,
+    "def": 24,
+    "spd": 0,
+    "critRate": 0,
+    "critDmg": 0
+   }
+  },
+  {
+   "id": "AV049",
+   "name": "Nyxelle Raven",
+   "rarity": "SR",
+   "element": "dark",
+   "role": "ranger",
+   "baseStats": {
+    "hp": 6180,
+    "atk": 865,
+    "def": 352,
+    "spd": 122,
+    "critRate": 0.22,
+    "critDmg": 1.6
+   },
+   "growthPerLevel": {
+    "hp": 433,
+    "atk": 61,
+    "def": 25,
+    "spd": 0,
+    "critRate": 0,
+    "critDmg": 0
+   }
+  },
+  {
+   "id": "AV050",
+   "name": "Kindra Sparks",
+   "rarity": "R",
+   "element": "fire",
+   "role": "warrior",
+   "baseStats": {
+    "hp": 6250,
+    "atk": 715,
+    "def": 342,
+    "spd": 109,
+    "critRate": 0.15,
+    "critDmg": 1.6
+   },
+   "growthPerLevel": {
+    "hp": 438,
+    "atk": 50,
+    "def": 24,
+    "spd": 0,
+    "critRate": 0,
+    "critDmg": 0
+   }
+  },
+  {
+   "id": "AV051",
+   "name": "Brielle Brook",
+   "rarity": "R",
+   "element": "water",
+   "role": "mage",
+   "baseStats": {
+    "hp": 5450,
+    "atk": 755,
+    "def": 302,
+    "spd": 107,
+    "critRate": 0.15,
+    "critDmg": 1.6
+   },
+   "growthPerLevel": {
+    "hp": 382,
+    "atk": 53,
+    "def": 21,
+    "spd": 0,
+    "critRate": 0,
+    "critDmg": 0
+   }
+  },
+  {
+   "id": "AV052",
+   "name": "Wrenna Gale",
+   "rarity": "R",
+   "element": "wind",
+   "role": "support",
+   "baseStats": {
+    "hp": 5850,
+    "atk": 545,
+    "def": 322,
+    "spd": 105,
+    "critRate": 0.15,
+    "critDmg": 1.6
+   },
+   "growthPerLevel": {
+    "hp": 410,
+    "atk": 38,
+    "def": 23,
+    "spd": 0,
+    "critRate": 0,
+    "critDmg": 0
+   }
+  },
+  {
+   "id": "AV053",
+   "name": "Liora Solen",
+   "rarity": "R",
+   "element": "light",
+   "role": "ranger",
+   "baseStats": {
+    "hp": 5650,
+    "atk": 675,
+    "def": 305,
+    "spd": 117,
+    "critRate": 0.22,
+    "critDmg": 1.6
+   },
+   "growthPerLevel": {
+    "hp": 396,
+    "atk": 47,
+    "def": 21,
+    "spd": 0,
+    "critRate": 0,
+    "critDmg": 0
+   }
+  },
+  {
+   "id": "AV054",
+   "name": "Sablette Ren",
+   "rarity": "R",
+   "element": "dark",
+   "role": "tank",
+   "baseStats": {
+    "hp": 6600,
+    "atk": 560,
+    "def": 420,
+    "spd": 90,
+    "critRate": 0.15,
+    "critDmg": 1.6
+   },
+   "growthPerLevel": {
+    "hp": 462,
+    "atk": 39,
+    "def": 29,
+    "spd": 0,
+    "critRate": 0,
+    "critDmg": 0
+   }
+  },
+  {
+   "id": "AV055",
+   "name": "Ashlyn Ember",
+   "rarity": "R",
+   "element": "fire",
+   "role": "support",
+   "baseStats": {
+    "hp": 5820,
+    "atk": 550,
+    "def": 318,
+    "spd": 104,
+    "critRate": 0.15,
+    "critDmg": 1.6
+   },
+   "growthPerLevel": {
+    "hp": 407,
+    "atk": 39,
+    "def": 22,
+    "spd": 0,
+    "critRate": 0,
+    "critDmg": 0
+   }
+  },
+  {
+   "id": "AV056",
+   "name": "Coralie Tide",
+   "rarity": "R",
+   "element": "water",
+   "role": "warrior",
+   "baseStats": {
+    "hp": 6200,
+    "atk": 705,
+    "def": 338,
+    "spd": 108,
+    "critRate": 0.15,
+    "critDmg": 1.6
+   },
+   "growthPerLevel": {
+    "hp": 434,
+    "atk": 49,
+    "def": 24,
+    "spd": 0,
+    "critRate": 0,
+    "critDmg": 0
+   }
+  },
+  {
+   "id": "AV057",
+   "name": "Faylin Breeze",
+   "rarity": "R",
+   "element": "wind",
+   "role": "warrior",
+   "baseStats": {
+    "hp": 6180,
+    "atk": 710,
+    "def": 335,
+    "spd": 112,
+    "critRate": 0.15,
+    "critDmg": 1.6
+   },
+   "growthPerLevel": {
+    "hp": 433,
+    "atk": 50,
+    "def": 23,
+    "spd": 0,
+    "critRate": 0,
+    "critDmg": 0
+   }
+  },
+  {
+   "id": "AV058",
+   "name": "Elora Bright",
+   "rarity": "R",
+   "element": "light",
+   "role": "mage",
+   "baseStats": {
+    "hp": 5480,
+    "atk": 750,
+    "def": 300,
+    "spd": 106,
+    "critRate": 0.15,
+    "critDmg": 1.6
+   },
+   "growthPerLevel": {
+    "hp": 384,
+    "atk": 53,
+    "def": 21,
+    "spd": 0,
+    "critRate": 0,
+    "critDmg": 0
+   }
+  },
+  {
+   "id": "AV059",
+   "name": "Vespera Shade",
+   "rarity": "R",
+   "element": "dark",
+   "role": "mage",
+   "baseStats": {
+    "hp": 5420,
+    "atk": 765,
+    "def": 298,
+    "spd": 103,
+    "critRate": 0.15,
+    "critDmg": 1.6
+   },
+   "growthPerLevel": {
+    "hp": 379,
+    "atk": 54,
+    "def": 21,
+    "spd": 0,
+    "critRate": 0,
+    "critDmg": 0
+   }
+  },
+  {
+   "id": "AV060",
+   "name": "Flintara Vale",
+   "rarity": "R",
+   "element": "fire",
+   "role": "tank",
+   "baseStats": {
+    "hp": 6550,
+    "atk": 565,
+    "def": 415,
+    "spd": 91,
+    "critRate": 0.15,
+    "critDmg": 1.6
+   },
+   "growthPerLevel": {
+    "hp": 459,
+    "atk": 40,
+    "def": 29,
+    "spd": 0,
+    "critRate": 0,
+    "critDmg": 0
+   }
+  },
+  {
+   "id": "AV061",
+   "name": "Miara",
+   "rarity": "LR",
+   "element": "light",
+   "role": "support",
+   "baseStats": {
+    "hp": 15000,
+    "atk": 1550,
+    "def": 720,
+    "spd": 138,
+    "critRate": 0.18,
+    "critDmg": 1.6
+   },
+   "growthPerLevel": {
+    "hp": 1050,
+    "atk": 109,
+    "def": 50,
+    "spd": 0,
+    "critRate": 0,
+    "critDmg": 0
+   }
+  },
+  {
+   "id": "AV062",
+   "name": "Lunaria-Solaria Twins",
+   "rarity": "UR",
+   "element": "light",
+   "role": "mage",
+   "baseStats": {
+    "hp": 7600,
+    "atk": 1360,
+    "def": 430,
+    "spd": 116,
+    "critRate": 0.18,
+    "critDmg": 1.6
+   },
+   "growthPerLevel": {
+    "hp": 532,
+    "atk": 95,
+    "def": 30,
+    "spd": 0,
+    "critRate": 0,
+    "critDmg": 0
+   }
+  },
+  {
+   "id": "AV063",
+   "name": "Violetta Frostcap",
+   "rarity": "UR",
+   "element": "water",
+   "role": "support",
+   "baseStats": {
+    "hp": 8100,
+    "atk": 920,
+    "def": 490,
+    "spd": 112,
+    "critRate": 0.18,
+    "critDmg": 1.6
+   },
+   "growthPerLevel": {
+    "hp": 567,
+    "atk": 64,
+    "def": 34,
+    "spd": 0,
+    "critRate": 0,
+    "critDmg": 0
+   }
+  },
+  {
+   "id": "AV064",
+   "name": "Sakurina Mei",
+   "rarity": "UR",
+   "element": "wind",
+   "role": "ranger",
+   "baseStats": {
+    "hp": 7000,
+    "atk": 1330,
+    "def": 385,
+    "spd": 129,
+    "critRate": 0.22,
+    "critDmg": 1.6
+   },
+   "growthPerLevel": {
+    "hp": 490,
+    "atk": 93,
+    "def": 27,
+    "spd": 0,
+    "critRate": 0,
+    "critDmg": 0
+   }
+  },
+  {
+   "id": "AV065",
+   "name": "Gwendoline Aurel",
+   "rarity": "UR",
+   "element": "light",
+   "role": "tank",
+   "baseStats": {
+    "hp": 10800,
+    "atk": 950,
+    "def": 730,
+    "spd": 96,
+    "critRate": 0.18,
+    "critDmg": 1.6
+   },
+   "growthPerLevel": {
+    "hp": 756,
+    "atk": 66,
+    "def": 51,
+    "spd": 0,
+    "critRate": 0,
+    "critDmg": 0
+   }
+  },
+  {
+   "id": "AV066",
+   "name": "Sylvara Nightshade",
+   "rarity": "UR",
+   "element": "dark",
+   "role": "warrior",
+   "baseStats": {
+    "hp": 8500,
+    "atk": 1370,
+    "def": 505,
+    "spd": 124,
+    "critRate": 0.18,
+    "critDmg": 1.6
+   },
+   "growthPerLevel": {
+    "hp": 595,
+    "atk": 96,
+    "def": 35,
+    "spd": 0,
+    "critRate": 0,
+    "critDmg": 0
+   }
+  }
+ ]
+}

@@ -1,0 +1,5755 @@
+{
+  "version": "2.0.0",
+  "stages": [
+    {
+      "id": "story-1-1",
+      "chapter": 1,
+      "stage": 1,
+      "name": "วงแหวนดาวที่แตกสลาย 1",
+      "recommendedPower": 10700,
+      "staminaCost": 6,
+      "enemyTeam": [
+        {
+          "position": "F1",
+          "enemyId": "drone_scout",
+          "name": "โดรนลาดตระเวน",
+          "element": "dark",
+          "role": "ranger",
+          "level": 2,
+          "stats": {
+            "hp": 4160,
+            "atk": 682,
+            "def": 225,
+            "spd": 104
+          }
+        },
+        {
+          "position": "F2",
+          "enemyId": "hull_guard",
+          "name": "หุ่นเกราะตัวเรือ",
+          "element": "wind",
+          "role": "tank",
+          "level": 2,
+          "stats": {
+            "hp": 7020,
+            "atk": 465,
+            "def": 375,
+            "spd": 86
+          }
+        },
+        {
+          "position": "B1",
+          "enemyId": "tide_sentry",
+          "name": "หุ่นยามมหาสมุทร",
+          "element": "dark",
+          "role": "tank",
+          "level": 2,
+          "stats": {
+            "hp": 7020,
+            "atk": 465,
+            "def": 375,
+            "spd": 86
+          }
+        },
+        {
+          "position": "B2",
+          "enemyId": "gale_drone",
+          "name": "โดรนพายุ",
+          "element": "dark",
+          "role": "mage",
+          "level": 2,
+          "stats": {
+            "hp": 4420,
+            "atk": 713,
+            "def": 240,
+            "spd": 90
+          }
+        },
+        {
+          "position": "B3",
+          "enemyId": "flare_turret",
+          "name": "ป้อมพลาสมา",
+          "element": "dark",
+          "role": "ranger",
+          "level": 2,
+          "stats": {
+            "hp": 4160,
+            "atk": 682,
+            "def": 225,
+            "spd": 104
+          }
+        },
+        {
+          "position": "B4",
+          "enemyId": "void_acolyte",
+          "name": "ผู้ติดตามสุญญากาศ",
+          "element": "water",
+          "role": "mage",
+          "level": 2,
+          "stats": {
+            "hp": 4420,
+            "atk": 713,
+            "def": 240,
+            "spd": 90
+          }
+        }
+      ],
+      "afkRewardsPerHour": {
+        "gold": 1550,
+        "characterExp": 1130,
+        "playerExp": 165,
+        "equipmentRollsPerHour": 0.43
+      },
+      "firstClearRewards": {
+        "starGem": 70,
+        "gold": 7500,
+        "characterExp": 6000,
+        "items": [
+          {
+            "itemId": "element_shard_random",
+            "quantity": 3
+          }
+        ]
+      },
+      "repeatRewards": {
+        "gold": 1050,
+        "characterExp": 760
+      }
+    },
+    {
+      "id": "story-1-2",
+      "chapter": 1,
+      "stage": 2,
+      "name": "วงแหวนดาวที่แตกสลาย 2",
+      "recommendedPower": 11663,
+      "staminaCost": 6,
+      "enemyTeam": [
+        {
+          "position": "F1",
+          "enemyId": "drone_scout",
+          "name": "โดรนลาดตระเวน",
+          "element": "dark",
+          "role": "ranger",
+          "level": 3,
+          "stats": {
+            "hp": 4534,
+            "atk": 743,
+            "def": 245,
+            "spd": 104
+          }
+        },
+        {
+          "position": "F2",
+          "enemyId": "hull_guard",
+          "name": "หุ่นเกราะตัวเรือ",
+          "element": "wind",
+          "role": "tank",
+          "level": 3,
+          "stats": {
+            "hp": 7652,
+            "atk": 507,
+            "def": 409,
+            "spd": 86
+          }
+        },
+        {
+          "position": "B1",
+          "enemyId": "tide_sentry",
+          "name": "หุ่นยามมหาสมุทร",
+          "element": "dark",
+          "role": "tank",
+          "level": 3,
+          "stats": {
+            "hp": 7652,
+            "atk": 507,
+            "def": 409,
+            "spd": 86
+          }
+        },
+        {
+          "position": "B2",
+          "enemyId": "gale_drone",
+          "name": "โดรนพายุ",
+          "element": "dark",
+          "role": "mage",
+          "level": 3,
+          "stats": {
+            "hp": 4818,
+            "atk": 777,
+            "def": 262,
+            "spd": 90
+          }
+        },
+        {
+          "position": "B3",
+          "enemyId": "flare_turret",
+          "name": "ป้อมพลาสมา",
+          "element": "dark",
+          "role": "ranger",
+          "level": 3,
+          "stats": {
+            "hp": 4534,
+            "atk": 743,
+            "def": 245,
+            "spd": 104
+          }
+        },
+        {
+          "position": "B4",
+          "enemyId": "void_acolyte",
+          "name": "ผู้ติดตามสุญญากาศ",
+          "element": "water",
+          "role": "mage",
+          "level": 3,
+          "stats": {
+            "hp": 4818,
+            "atk": 777,
+            "def": 262,
+            "spd": 90
+          }
+        }
+      ],
+      "afkRewardsPerHour": {
+        "gold": 1658,
+        "characterExp": 1209,
+        "playerExp": 177,
+        "equipmentRollsPerHour": 0.45
+      },
+      "firstClearRewards": {
+        "starGem": 70,
+        "gold": 8025,
+        "characterExp": 6420,
+        "items": [
+          {
+            "itemId": "element_shard_random",
+            "quantity": 3
+          }
+        ]
+      },
+      "repeatRewards": {
+        "gold": 1124,
+        "characterExp": 813
+      }
+    },
+    {
+      "id": "story-1-3",
+      "chapter": 1,
+      "stage": 3,
+      "name": "วงแหวนดาวที่แตกสลาย 3",
+      "recommendedPower": 12713,
+      "staminaCost": 6,
+      "enemyTeam": [
+        {
+          "position": "F1",
+          "enemyId": "drone_scout",
+          "name": "โดรนลาดตระเวน",
+          "element": "dark",
+          "role": "ranger",
+          "level": 4,
+          "stats": {
+            "hp": 4942,
+            "atk": 810,
+            "def": 267,
+            "spd": 104
+          }
+        },
+        {
+          "position": "F2",
+          "enemyId": "hull_guard",
+          "name": "หุ่นเกราะตัวเรือ",
+          "element": "wind",
+          "role": "tank",
+          "level": 4,
+          "stats": {
+            "hp": 8340,
+            "atk": 552,
+            "def": 446,
+            "spd": 86
+          }
+        },
+        {
+          "position": "B1",
+          "enemyId": "tide_sentry",
+          "name": "หุ่นยามมหาสมุทร",
+          "element": "dark",
+          "role": "tank",
+          "level": 4,
+          "stats": {
+            "hp": 8340,
+            "atk": 552,
+            "def": 446,
+            "spd": 86
+          }
+        },
+        {
+          "position": "B2",
+          "enemyId": "gale_drone",
+          "name": "โดรนพายุ",
+          "element": "dark",
+          "role": "mage",
+          "level": 4,
+          "stats": {
+            "hp": 5251,
+            "atk": 847,
+            "def": 285,
+            "spd": 90
+          }
+        },
+        {
+          "position": "B3",
+          "enemyId": "flare_turret",
+          "name": "ป้อมพลาสมา",
+          "element": "dark",
+          "role": "ranger",
+          "level": 4,
+          "stats": {
+            "hp": 4942,
+            "atk": 810,
+            "def": 267,
+            "spd": 104
+          }
+        },
+        {
+          "position": "B4",
+          "enemyId": "void_acolyte",
+          "name": "ผู้ติดตามสุญญากาศ",
+          "element": "water",
+          "role": "mage",
+          "level": 4,
+          "stats": {
+            "hp": 5251,
+            "atk": 847,
+            "def": 285,
+            "spd": 90
+          }
+        }
+      ],
+      "afkRewardsPerHour": {
+        "gold": 1775,
+        "characterExp": 1294,
+        "playerExp": 189,
+        "equipmentRollsPerHour": 0.46
+      },
+      "firstClearRewards": {
+        "starGem": 70,
+        "gold": 8587,
+        "characterExp": 6869,
+        "items": [
+          {
+            "itemId": "element_shard_random",
+            "quantity": 3
+          }
+        ]
+      },
+      "repeatRewards": {
+        "gold": 1202,
+        "characterExp": 870
+      }
+    },
+    {
+      "id": "story-1-4",
+      "chapter": 1,
+      "stage": 4,
+      "name": "วงแหวนดาวที่แตกสลาย 4",
+      "recommendedPower": 13857,
+      "staminaCost": 6,
+      "enemyTeam": [
+        {
+          "position": "F1",
+          "enemyId": "drone_scout",
+          "name": "โดรนลาดตระเวน",
+          "element": "dark",
+          "role": "ranger",
+          "level": 5,
+          "stats": {
+            "hp": 5387,
+            "atk": 883,
+            "def": 291,
+            "spd": 104
+          }
+        },
+        {
+          "position": "F2",
+          "enemyId": "hull_guard",
+          "name": "หุ่นเกราะตัวเรือ",
+          "element": "wind",
+          "role": "tank",
+          "level": 5,
+          "stats": {
+            "hp": 9091,
+            "atk": 602,
+            "def": 486,
+            "spd": 86
+          }
+        },
+        {
+          "position": "B1",
+          "enemyId": "tide_sentry",
+          "name": "หุ่นยามมหาสมุทร",
+          "element": "dark",
+          "role": "tank",
+          "level": 5,
+          "stats": {
+            "hp": 9091,
+            "atk": 602,
+            "def": 486,
+            "spd": 86
+          }
+        },
+        {
+          "position": "B2",
+          "enemyId": "gale_drone",
+          "name": "โดรนพายุ",
+          "element": "dark",
+          "role": "mage",
+          "level": 5,
+          "stats": {
+            "hp": 5724,
+            "atk": 923,
+            "def": 311,
+            "spd": 90
+          }
+        },
+        {
+          "position": "B3",
+          "enemyId": "flare_turret",
+          "name": "ป้อมพลาสมา",
+          "element": "dark",
+          "role": "ranger",
+          "level": 5,
+          "stats": {
+            "hp": 5387,
+            "atk": 883,
+            "def": 291,
+            "spd": 104
+          }
+        },
+        {
+          "position": "B4",
+          "enemyId": "void_acolyte",
+          "name": "ผู้ติดตามสุญญากาศ",
+          "element": "water",
+          "role": "mage",
+          "level": 5,
+          "stats": {
+            "hp": 5724,
+            "atk": 923,
+            "def": 311,
+            "spd": 90
+          }
+        }
+      ],
+      "afkRewardsPerHour": {
+        "gold": 1899,
+        "characterExp": 1384,
+        "playerExp": 202,
+        "equipmentRollsPerHour": 0.48
+      },
+      "firstClearRewards": {
+        "starGem": 70,
+        "gold": 9188,
+        "characterExp": 7350,
+        "items": [
+          {
+            "itemId": "element_shard_random",
+            "quantity": 3
+          }
+        ]
+      },
+      "repeatRewards": {
+        "gold": 1286,
+        "characterExp": 931
+      }
+    },
+    {
+      "id": "story-1-5",
+      "chapter": 1,
+      "stage": 5,
+      "name": "วงแหวนดาวที่แตกสลาย 5",
+      "recommendedPower": 15104,
+      "staminaCost": 6,
+      "enemyTeam": [
+        {
+          "position": "F1",
+          "enemyId": "drone_scout",
+          "name": "โดรนลาดตระเวน",
+          "element": "dark",
+          "role": "ranger",
+          "level": 6,
+          "stats": {
+            "hp": 5872,
+            "atk": 963,
+            "def": 318,
+            "spd": 104
+          }
+        },
+        {
+          "position": "F2",
+          "enemyId": "hull_guard",
+          "name": "หุ่นเกราะตัวเรือ",
+          "element": "wind",
+          "role": "tank",
+          "level": 6,
+          "stats": {
+            "hp": 9909,
+            "atk": 656,
+            "def": 529,
+            "spd": 86
+          }
+        },
+        {
+          "position": "B1",
+          "enemyId": "tide_sentry",
+          "name": "หุ่นยามมหาสมุทร",
+          "element": "dark",
+          "role": "tank",
+          "level": 6,
+          "stats": {
+            "hp": 9909,
+            "atk": 656,
+            "def": 529,
+            "spd": 86
+          }
+        },
+        {
+          "position": "B2",
+          "enemyId": "gale_drone",
+          "name": "โดรนพายุ",
+          "element": "dark",
+          "role": "mage",
+          "level": 6,
+          "stats": {
+            "hp": 6239,
+            "atk": 1006,
+            "def": 339,
+            "spd": 90
+          }
+        },
+        {
+          "position": "B3",
+          "enemyId": "flare_turret",
+          "name": "ป้อมพลาสมา",
+          "element": "dark",
+          "role": "ranger",
+          "level": 6,
+          "stats": {
+            "hp": 5872,
+            "atk": 963,
+            "def": 318,
+            "spd": 104
+          }
+        },
+        {
+          "position": "B4",
+          "enemyId": "void_acolyte",
+          "name": "ผู้ติดตามสุญญากาศ",
+          "element": "water",
+          "role": "mage",
+          "level": 6,
+          "stats": {
+            "hp": 6239,
+            "atk": 1006,
+            "def": 339,
+            "spd": 90
+          }
+        }
+      ],
+      "afkRewardsPerHour": {
+        "gold": 2032,
+        "characterExp": 1481,
+        "playerExp": 216,
+        "equipmentRollsPerHour": 0.5
+      },
+      "firstClearRewards": {
+        "starGem": 70,
+        "gold": 9831,
+        "characterExp": 7865,
+        "items": [
+          {
+            "itemId": "element_shard_random",
+            "quantity": 3
+          }
+        ]
+      },
+      "repeatRewards": {
+        "gold": 1376,
+        "characterExp": 996
+      }
+    },
+    {
+      "id": "story-1-6",
+      "chapter": 1,
+      "stage": 6,
+      "name": "วงแหวนดาวที่แตกสลาย 6",
+      "recommendedPower": 13994,
+      "staminaCost": 6,
+      "enemyTeam": [
+        {
+          "position": "F1",
+          "enemyId": "drone_scout",
+          "name": "โดรนลาดตระเวน",
+          "element": "dark",
+          "role": "ranger",
+          "level": 7,
+          "stats": {
+            "hp": 5441,
+            "atk": 892,
+            "def": 294,
+            "spd": 104
+          }
+        },
+        {
+          "position": "F2",
+          "enemyId": "hull_guard",
+          "name": "หุ่นเกราะตัวเรือ",
+          "element": "wind",
+          "role": "tank",
+          "level": 7,
+          "stats": {
+            "hp": 9181,
+            "atk": 608,
+            "def": 490,
+            "spd": 86
+          }
+        },
+        {
+          "position": "B1",
+          "enemyId": "tide_sentry",
+          "name": "หุ่นยามมหาสมุทร",
+          "element": "dark",
+          "role": "tank",
+          "level": 7,
+          "stats": {
+            "hp": 9181,
+            "atk": 608,
+            "def": 490,
+            "spd": 86
+          }
+        },
+        {
+          "position": "B2",
+          "enemyId": "gale_drone",
+          "name": "โดรนพายุ",
+          "element": "dark",
+          "role": "mage",
+          "level": 7,
+          "stats": {
+            "hp": 5781,
+            "atk": 932,
+            "def": 314,
+            "spd": 90
+          }
+        },
+        {
+          "position": "B3",
+          "enemyId": "flare_turret",
+          "name": "ป้อมพลาสมา",
+          "element": "dark",
+          "role": "ranger",
+          "level": 7,
+          "stats": {
+            "hp": 5441,
+            "atk": 892,
+            "def": 294,
+            "spd": 104
+          }
+        },
+        {
+          "position": "B4",
+          "enemyId": "void_acolyte",
+          "name": "ผู้ติดตามสุญญากาศ",
+          "element": "water",
+          "role": "mage",
+          "level": 7,
+          "stats": {
+            "hp": 5781,
+            "atk": 932,
+            "def": 314,
+            "spd": 90
+          }
+        }
+      ],
+      "afkRewardsPerHour": {
+        "gold": 2174,
+        "characterExp": 1585,
+        "playerExp": 231,
+        "equipmentRollsPerHour": 0.52
+      },
+      "firstClearRewards": {
+        "starGem": 70,
+        "gold": 10519,
+        "characterExp": 8415,
+        "items": [
+          {
+            "itemId": "element_shard_random",
+            "quantity": 3
+          }
+        ]
+      },
+      "repeatRewards": {
+        "gold": 1473,
+        "characterExp": 1066
+      }
+    },
+    {
+      "id": "story-1-7",
+      "chapter": 1,
+      "stage": 7,
+      "name": "วงแหวนดาวที่แตกสลาย 7",
+      "recommendedPower": 15253,
+      "staminaCost": 6,
+      "enemyTeam": [
+        {
+          "position": "F1",
+          "enemyId": "drone_scout",
+          "name": "โดรนลาดตระเวน",
+          "element": "dark",
+          "role": "ranger",
+          "level": 8,
+          "stats": {
+            "hp": 5930,
+            "atk": 972,
+            "def": 321,
+            "spd": 104
+          }
+        },
+        {
+          "position": "F2",
+          "enemyId": "hull_guard",
+          "name": "หุ่นเกราะตัวเรือ",
+          "element": "wind",
+          "role": "tank",
+          "level": 8,
+          "stats": {
+            "hp": 10007,
+            "atk": 663,
+            "def": 535,
+            "spd": 86
+          }
+        },
+        {
+          "position": "B1",
+          "enemyId": "tide_sentry",
+          "name": "หุ่นยามมหาสมุทร",
+          "element": "dark",
+          "role": "tank",
+          "level": 8,
+          "stats": {
+            "hp": 10007,
+            "atk": 663,
+            "def": 535,
+            "spd": 86
+          }
+        },
+        {
+          "position": "B2",
+          "enemyId": "gale_drone",
+          "name": "โดรนพายุ",
+          "element": "dark",
+          "role": "mage",
+          "level": 8,
+          "stats": {
+            "hp": 6301,
+            "atk": 1016,
+            "def": 342,
+            "spd": 90
+          }
+        },
+        {
+          "position": "B3",
+          "enemyId": "flare_turret",
+          "name": "ป้อมพลาสมา",
+          "element": "dark",
+          "role": "ranger",
+          "level": 8,
+          "stats": {
+            "hp": 5930,
+            "atk": 972,
+            "def": 321,
+            "spd": 104
+          }
+        },
+        {
+          "position": "B4",
+          "enemyId": "void_acolyte",
+          "name": "ผู้ติดตามสุญญากาศ",
+          "element": "water",
+          "role": "mage",
+          "level": 8,
+          "stats": {
+            "hp": 6301,
+            "atk": 1016,
+            "def": 342,
+            "spd": 90
+          }
+        }
+      ],
+      "afkRewardsPerHour": {
+        "gold": 2326,
+        "characterExp": 1696,
+        "playerExp": 248,
+        "equipmentRollsPerHour": 0.53
+      },
+      "firstClearRewards": {
+        "starGem": 70,
+        "gold": 11255,
+        "characterExp": 9004,
+        "items": [
+          {
+            "itemId": "element_shard_random",
+            "quantity": 3
+          }
+        ]
+      },
+      "repeatRewards": {
+        "gold": 1576,
+        "characterExp": 1141
+      }
+    },
+    {
+      "id": "story-1-8",
+      "chapter": 1,
+      "stage": 8,
+      "name": "วงแหวนดาวที่แตกสลาย 8",
+      "recommendedPower": 16626,
+      "staminaCost": 6,
+      "enemyTeam": [
+        {
+          "position": "F1",
+          "enemyId": "drone_scout",
+          "name": "โดรนลาดตระเวน",
+          "element": "dark",
+          "role": "ranger",
+          "level": 9,
+          "stats": {
+            "hp": 6464,
+            "atk": 1060,
+            "def": 350,
+            "spd": 104
+          }
+        },
+        {
+          "position": "F2",
+          "enemyId": "hull_guard",
+          "name": "หุ่นเกราะตัวเรือ",
+          "element": "wind",
+          "role": "tank",
+          "level": 9,
+          "stats": {
+            "hp": 10908,
+            "atk": 723,
+            "def": 583,
+            "spd": 86
+          }
+        },
+        {
+          "position": "B1",
+          "enemyId": "tide_sentry",
+          "name": "หุ่นยามมหาสมุทร",
+          "element": "dark",
+          "role": "tank",
+          "level": 9,
+          "stats": {
+            "hp": 10908,
+            "atk": 723,
+            "def": 583,
+            "spd": 86
+          }
+        },
+        {
+          "position": "B2",
+          "enemyId": "gale_drone",
+          "name": "โดรนพายุ",
+          "element": "dark",
+          "role": "mage",
+          "level": 9,
+          "stats": {
+            "hp": 6868,
+            "atk": 1108,
+            "def": 373,
+            "spd": 90
+          }
+        },
+        {
+          "position": "B3",
+          "enemyId": "flare_turret",
+          "name": "ป้อมพลาสมา",
+          "element": "dark",
+          "role": "ranger",
+          "level": 9,
+          "stats": {
+            "hp": 6464,
+            "atk": 1060,
+            "def": 350,
+            "spd": 104
+          }
+        },
+        {
+          "position": "B4",
+          "enemyId": "void_acolyte",
+          "name": "ผู้ติดตามสุญญากาศ",
+          "element": "water",
+          "role": "mage",
+          "level": 9,
+          "stats": {
+            "hp": 6868,
+            "atk": 1108,
+            "def": 373,
+            "spd": 90
+          }
+        }
+      ],
+      "afkRewardsPerHour": {
+        "gold": 2489,
+        "characterExp": 1815,
+        "playerExp": 265,
+        "equipmentRollsPerHour": 0.55
+      },
+      "firstClearRewards": {
+        "starGem": 70,
+        "gold": 12043,
+        "characterExp": 9635,
+        "items": [
+          {
+            "itemId": "element_shard_random",
+            "quantity": 3
+          }
+        ]
+      },
+      "repeatRewards": {
+        "gold": 1686,
+        "characterExp": 1220
+      }
+    },
+    {
+      "id": "story-1-9",
+      "chapter": 1,
+      "stage": 9,
+      "name": "วงแหวนดาวที่แตกสลาย 9",
+      "recommendedPower": 18122,
+      "staminaCost": 6,
+      "enemyTeam": [
+        {
+          "position": "F1",
+          "enemyId": "drone_scout",
+          "name": "โดรนลาดตระเวน",
+          "element": "dark",
+          "role": "ranger",
+          "level": 10,
+          "stats": {
+            "hp": 7046,
+            "atk": 1155,
+            "def": 381,
+            "spd": 104
+          }
+        },
+        {
+          "position": "F2",
+          "enemyId": "hull_guard",
+          "name": "หุ่นเกราะตัวเรือ",
+          "element": "wind",
+          "role": "tank",
+          "level": 10,
+          "stats": {
+            "hp": 11890,
+            "atk": 788,
+            "def": 635,
+            "spd": 86
+          }
+        },
+        {
+          "position": "B1",
+          "enemyId": "tide_sentry",
+          "name": "หุ่นยามมหาสมุทร",
+          "element": "dark",
+          "role": "tank",
+          "level": 10,
+          "stats": {
+            "hp": 11890,
+            "atk": 788,
+            "def": 635,
+            "spd": 86
+          }
+        },
+        {
+          "position": "B2",
+          "enemyId": "gale_drone",
+          "name": "โดรนพายุ",
+          "element": "dark",
+          "role": "mage",
+          "level": 10,
+          "stats": {
+            "hp": 7486,
+            "atk": 1208,
+            "def": 406,
+            "spd": 90
+          }
+        },
+        {
+          "position": "B3",
+          "enemyId": "flare_turret",
+          "name": "ป้อมพลาสมา",
+          "element": "dark",
+          "role": "ranger",
+          "level": 10,
+          "stats": {
+            "hp": 7046,
+            "atk": 1155,
+            "def": 381,
+            "spd": 104
+          }
+        },
+        {
+          "position": "B4",
+          "enemyId": "void_acolyte",
+          "name": "ผู้ติดตามสุญญากาศ",
+          "element": "water",
+          "role": "mage",
+          "level": 10,
+          "stats": {
+            "hp": 7486,
+            "atk": 1208,
+            "def": 406,
+            "spd": 90
+          }
+        }
+      ],
+      "afkRewardsPerHour": {
+        "gold": 2663,
+        "characterExp": 1942,
+        "playerExp": 284,
+        "equipmentRollsPerHour": 0.57
+      },
+      "firstClearRewards": {
+        "starGem": 70,
+        "gold": 12886,
+        "characterExp": 10309,
+        "items": [
+          {
+            "itemId": "element_shard_random",
+            "quantity": 3
+          }
+        ]
+      },
+      "repeatRewards": {
+        "gold": 1804,
+        "characterExp": 1306
+      }
+    },
+    {
+      "id": "story-1-10",
+      "chapter": 1,
+      "stage": 10,
+      "name": "วงแหวนดาวที่แตกสลาย 10",
+      "recommendedPower": 19753,
+      "staminaCost": 6,
+      "enemyTeam": [
+        {
+          "position": "F1",
+          "enemyId": "eclipse_commander",
+          "name": "ผู้บัญชาการคราส",
+          "element": "dark",
+          "role": "ranger",
+          "level": 11,
+          "stats": {
+            "hp": 13824,
+            "atk": 1637,
+            "def": 415,
+            "spd": 104
+          }
+        },
+        {
+          "position": "F2",
+          "enemyId": "hull_guard",
+          "name": "หุ่นเกราะตัวเรือ",
+          "element": "wind",
+          "role": "tank",
+          "level": 11,
+          "stats": {
+            "hp": 12960,
+            "atk": 858,
+            "def": 692,
+            "spd": 86
+          }
+        },
+        {
+          "position": "B1",
+          "enemyId": "tide_sentry",
+          "name": "หุ่นยามมหาสมุทร",
+          "element": "dark",
+          "role": "tank",
+          "level": 11,
+          "stats": {
+            "hp": 12960,
+            "atk": 858,
+            "def": 692,
+            "spd": 86
+          }
+        },
+        {
+          "position": "B2",
+          "enemyId": "gale_drone",
+          "name": "โดรนพายุ",
+          "element": "dark",
+          "role": "mage",
+          "level": 11,
+          "stats": {
+            "hp": 8160,
+            "atk": 1316,
+            "def": 443,
+            "spd": 90
+          }
+        },
+        {
+          "position": "B3",
+          "enemyId": "flare_turret",
+          "name": "ป้อมพลาสมา",
+          "element": "dark",
+          "role": "ranger",
+          "level": 11,
+          "stats": {
+            "hp": 7680,
+            "atk": 1259,
+            "def": 415,
+            "spd": 104
+          }
+        },
+        {
+          "position": "B4",
+          "enemyId": "void_acolyte",
+          "name": "ผู้ติดตามสุญญากาศ",
+          "element": "water",
+          "role": "mage",
+          "level": 11,
+          "stats": {
+            "hp": 8160,
+            "atk": 1316,
+            "def": 443,
+            "spd": 90
+          }
+        }
+      ],
+      "afkRewardsPerHour": {
+        "gold": 2850,
+        "characterExp": 2077,
+        "playerExp": 303,
+        "equipmentRollsPerHour": 0.58
+      },
+      "firstClearRewards": {
+        "starGem": 70,
+        "gold": 13788,
+        "characterExp": 11031,
+        "items": [
+          {
+            "itemId": "element_shard_random",
+            "quantity": 3
+          }
+        ]
+      },
+      "repeatRewards": {
+        "gold": 1930,
+        "characterExp": 1397
+      }
+    },
+    {
+      "id": "story-2-1",
+      "chapter": 2,
+      "stage": 1,
+      "name": "มหาสมุทรใต้ผืนน้ำแข็ง 1",
+      "recommendedPower": 25331,
+      "staminaCost": 6,
+      "enemyTeam": [
+        {
+          "position": "F1",
+          "enemyId": "drone_scout",
+          "name": "โดรนลาดตระเวน",
+          "element": "water",
+          "role": "ranger",
+          "level": 14,
+          "stats": {
+            "hp": 9848,
+            "atk": 1615,
+            "def": 533,
+            "spd": 106
+          }
+        },
+        {
+          "position": "F2",
+          "enemyId": "hull_guard",
+          "name": "หุ่นเกราะตัวเรือ",
+          "element": "light",
+          "role": "tank",
+          "level": 14,
+          "stats": {
+            "hp": 16619,
+            "atk": 1101,
+            "def": 888,
+            "spd": 88
+          }
+        },
+        {
+          "position": "B1",
+          "enemyId": "tide_sentry",
+          "name": "หุ่นยามมหาสมุทร",
+          "element": "water",
+          "role": "tank",
+          "level": 14,
+          "stats": {
+            "hp": 16619,
+            "atk": 1101,
+            "def": 888,
+            "spd": 88
+          }
+        },
+        {
+          "position": "B2",
+          "enemyId": "gale_drone",
+          "name": "โดรนพายุ",
+          "element": "fire",
+          "role": "mage",
+          "level": 14,
+          "stats": {
+            "hp": 10464,
+            "atk": 1688,
+            "def": 568,
+            "spd": 92
+          }
+        },
+        {
+          "position": "B3",
+          "enemyId": "flare_turret",
+          "name": "ป้อมพลาสมา",
+          "element": "water",
+          "role": "ranger",
+          "level": 14,
+          "stats": {
+            "hp": 9848,
+            "atk": 1615,
+            "def": 533,
+            "spd": 106
+          }
+        },
+        {
+          "position": "B4",
+          "enemyId": "void_acolyte",
+          "name": "ผู้ติดตามสุญญากาศ",
+          "element": "wind",
+          "role": "mage",
+          "level": 14,
+          "stats": {
+            "hp": 10464,
+            "atk": 1688,
+            "def": 568,
+            "spd": 92
+          }
+        }
+      ],
+      "afkRewardsPerHour": {
+        "gold": 3049,
+        "characterExp": 2223,
+        "playerExp": 325,
+        "equipmentRollsPerHour": 0.6
+      },
+      "firstClearRewards": {
+        "starGem": 80,
+        "gold": 14754,
+        "characterExp": 11803,
+        "items": [
+          {
+            "itemId": "element_shard_random",
+            "quantity": 4
+          }
+        ]
+      },
+      "repeatRewards": {
+        "gold": 2066,
+        "characterExp": 1495
+      }
+    },
+    {
+      "id": "story-2-2",
+      "chapter": 2,
+      "stage": 2,
+      "name": "มหาสมุทรใต้ผืนน้ำแข็ง 2",
+      "recommendedPower": 27611,
+      "staminaCost": 6,
+      "enemyTeam": [
+        {
+          "position": "F1",
+          "enemyId": "drone_scout",
+          "name": "โดรนลาดตระเวน",
+          "element": "water",
+          "role": "ranger",
+          "level": 15,
+          "stats": {
+            "hp": 10735,
+            "atk": 1760,
+            "def": 581,
+            "spd": 106
+          }
+        },
+        {
+          "position": "F2",
+          "enemyId": "hull_guard",
+          "name": "หุ่นเกราะตัวเรือ",
+          "element": "light",
+          "role": "tank",
+          "level": 15,
+          "stats": {
+            "hp": 18115,
+            "atk": 1200,
+            "def": 968,
+            "spd": 88
+          }
+        },
+        {
+          "position": "B1",
+          "enemyId": "tide_sentry",
+          "name": "หุ่นยามมหาสมุทร",
+          "element": "water",
+          "role": "tank",
+          "level": 15,
+          "stats": {
+            "hp": 18115,
+            "atk": 1200,
+            "def": 968,
+            "spd": 88
+          }
+        },
+        {
+          "position": "B2",
+          "enemyId": "gale_drone",
+          "name": "โดรนพายุ",
+          "element": "fire",
+          "role": "mage",
+          "level": 15,
+          "stats": {
+            "hp": 11405,
+            "atk": 1840,
+            "def": 619,
+            "spd": 92
+          }
+        },
+        {
+          "position": "B3",
+          "enemyId": "flare_turret",
+          "name": "ป้อมพลาสมา",
+          "element": "water",
+          "role": "ranger",
+          "level": 15,
+          "stats": {
+            "hp": 10735,
+            "atk": 1760,
+            "def": 581,
+            "spd": 106
+          }
+        },
+        {
+          "position": "B4",
+          "enemyId": "void_acolyte",
+          "name": "ผู้ติดตามสุญญากาศ",
+          "element": "wind",
+          "role": "mage",
+          "level": 15,
+          "stats": {
+            "hp": 11405,
+            "atk": 1840,
+            "def": 619,
+            "spd": 92
+          }
+        }
+      ],
+      "afkRewardsPerHour": {
+        "gold": 3263,
+        "characterExp": 2378,
+        "playerExp": 347,
+        "equipmentRollsPerHour": 0.62
+      },
+      "firstClearRewards": {
+        "starGem": 80,
+        "gold": 15786,
+        "characterExp": 12629,
+        "items": [
+          {
+            "itemId": "element_shard_random",
+            "quantity": 4
+          }
+        ]
+      },
+      "repeatRewards": {
+        "gold": 2210,
+        "characterExp": 1600
+      }
+    },
+    {
+      "id": "story-2-3",
+      "chapter": 2,
+      "stage": 3,
+      "name": "มหาสมุทรใต้ผืนน้ำแข็ง 3",
+      "recommendedPower": 30096,
+      "staminaCost": 6,
+      "enemyTeam": [
+        {
+          "position": "F1",
+          "enemyId": "drone_scout",
+          "name": "โดรนลาดตระเวน",
+          "element": "water",
+          "role": "ranger",
+          "level": 16,
+          "stats": {
+            "hp": 11701,
+            "atk": 1918,
+            "def": 633,
+            "spd": 106
+          }
+        },
+        {
+          "position": "F2",
+          "enemyId": "hull_guard",
+          "name": "หุ่นเกราะตัวเรือ",
+          "element": "light",
+          "role": "tank",
+          "level": 16,
+          "stats": {
+            "hp": 19745,
+            "atk": 1308,
+            "def": 1055,
+            "spd": 88
+          }
+        },
+        {
+          "position": "B1",
+          "enemyId": "tide_sentry",
+          "name": "หุ่นยามมหาสมุทร",
+          "element": "water",
+          "role": "tank",
+          "level": 16,
+          "stats": {
+            "hp": 19745,
+            "atk": 1308,
+            "def": 1055,
+            "spd": 88
+          }
+        },
+        {
+          "position": "B2",
+          "enemyId": "gale_drone",
+          "name": "โดรนพายุ",
+          "element": "fire",
+          "role": "mage",
+          "level": 16,
+          "stats": {
+            "hp": 12432,
+            "atk": 2005,
+            "def": 675,
+            "spd": 92
+          }
+        },
+        {
+          "position": "B3",
+          "enemyId": "flare_turret",
+          "name": "ป้อมพลาสมา",
+          "element": "water",
+          "role": "ranger",
+          "level": 16,
+          "stats": {
+            "hp": 11701,
+            "atk": 1918,
+            "def": 633,
+            "spd": 106
+          }
+        },
+        {
+          "position": "B4",
+          "enemyId": "void_acolyte",
+          "name": "ผู้ติดตามสุญญากาศ",
+          "element": "wind",
+          "role": "mage",
+          "level": 16,
+          "stats": {
+            "hp": 12432,
+            "atk": 2005,
+            "def": 675,
+            "spd": 92
+          }
+        }
+      ],
+      "afkRewardsPerHour": {
+        "gold": 3491,
+        "characterExp": 2545,
+        "playerExp": 372,
+        "equipmentRollsPerHour": 0.64
+      },
+      "firstClearRewards": {
+        "starGem": 80,
+        "gold": 16891,
+        "characterExp": 13513,
+        "items": [
+          {
+            "itemId": "element_shard_random",
+            "quantity": 4
+          }
+        ]
+      },
+      "repeatRewards": {
+        "gold": 2365,
+        "characterExp": 1712
+      }
+    },
+    {
+      "id": "story-2-4",
+      "chapter": 2,
+      "stage": 4,
+      "name": "มหาสมุทรใต้ผืนน้ำแข็ง 4",
+      "recommendedPower": 32804,
+      "staminaCost": 6,
+      "enemyTeam": [
+        {
+          "position": "F1",
+          "enemyId": "drone_scout",
+          "name": "โดรนลาดตระเวน",
+          "element": "water",
+          "role": "ranger",
+          "level": 17,
+          "stats": {
+            "hp": 12754,
+            "atk": 2091,
+            "def": 690,
+            "spd": 106
+          }
+        },
+        {
+          "position": "F2",
+          "enemyId": "hull_guard",
+          "name": "หุ่นเกราะตัวเรือ",
+          "element": "light",
+          "role": "tank",
+          "level": 17,
+          "stats": {
+            "hp": 21522,
+            "atk": 1426,
+            "def": 1150,
+            "spd": 88
+          }
+        },
+        {
+          "position": "B1",
+          "enemyId": "tide_sentry",
+          "name": "หุ่นยามมหาสมุทร",
+          "element": "water",
+          "role": "tank",
+          "level": 17,
+          "stats": {
+            "hp": 21522,
+            "atk": 1426,
+            "def": 1150,
+            "spd": 88
+          }
+        },
+        {
+          "position": "B2",
+          "enemyId": "gale_drone",
+          "name": "โดรนพายุ",
+          "element": "fire",
+          "role": "mage",
+          "level": 17,
+          "stats": {
+            "hp": 13551,
+            "atk": 2186,
+            "def": 736,
+            "spd": 92
+          }
+        },
+        {
+          "position": "B3",
+          "enemyId": "flare_turret",
+          "name": "ป้อมพลาสมา",
+          "element": "water",
+          "role": "ranger",
+          "level": 17,
+          "stats": {
+            "hp": 12754,
+            "atk": 2091,
+            "def": 690,
+            "spd": 106
+          }
+        },
+        {
+          "position": "B4",
+          "enemyId": "void_acolyte",
+          "name": "ผู้ติดตามสุญญากาศ",
+          "element": "wind",
+          "role": "mage",
+          "level": 17,
+          "stats": {
+            "hp": 13551,
+            "atk": 2186,
+            "def": 736,
+            "spd": 92
+          }
+        }
+      ],
+      "afkRewardsPerHour": {
+        "gold": 3735,
+        "characterExp": 2723,
+        "playerExp": 398,
+        "equipmentRollsPerHour": 0.65
+      },
+      "firstClearRewards": {
+        "starGem": 80,
+        "gold": 18074,
+        "characterExp": 14459,
+        "items": [
+          {
+            "itemId": "element_shard_random",
+            "quantity": 4
+          }
+        ]
+      },
+      "repeatRewards": {
+        "gold": 2530,
+        "characterExp": 1831
+      }
+    },
+    {
+      "id": "story-2-5",
+      "chapter": 2,
+      "stage": 5,
+      "name": "มหาสมุทรใต้ผืนน้ำแข็ง 5",
+      "recommendedPower": 35756,
+      "staminaCost": 6,
+      "enemyTeam": [
+        {
+          "position": "F1",
+          "enemyId": "drone_scout",
+          "name": "โดรนลาดตระเวน",
+          "element": "water",
+          "role": "ranger",
+          "level": 18,
+          "stats": {
+            "hp": 13902,
+            "atk": 2279,
+            "def": 752,
+            "spd": 106
+          }
+        },
+        {
+          "position": "F2",
+          "enemyId": "hull_guard",
+          "name": "หุ่นเกราะตัวเรือ",
+          "element": "light",
+          "role": "tank",
+          "level": 18,
+          "stats": {
+            "hp": 23459,
+            "atk": 1554,
+            "def": 1253,
+            "spd": 88
+          }
+        },
+        {
+          "position": "B1",
+          "enemyId": "tide_sentry",
+          "name": "หุ่นยามมหาสมุทร",
+          "element": "water",
+          "role": "tank",
+          "level": 18,
+          "stats": {
+            "hp": 23459,
+            "atk": 1554,
+            "def": 1253,
+            "spd": 88
+          }
+        },
+        {
+          "position": "B2",
+          "enemyId": "gale_drone",
+          "name": "โดรนพายุ",
+          "element": "fire",
+          "role": "mage",
+          "level": 18,
+          "stats": {
+            "hp": 14770,
+            "atk": 2383,
+            "def": 802,
+            "spd": 92
+          }
+        },
+        {
+          "position": "B3",
+          "enemyId": "flare_turret",
+          "name": "ป้อมพลาสมา",
+          "element": "water",
+          "role": "ranger",
+          "level": 18,
+          "stats": {
+            "hp": 13902,
+            "atk": 2279,
+            "def": 752,
+            "spd": 106
+          }
+        },
+        {
+          "position": "B4",
+          "enemyId": "void_acolyte",
+          "name": "ผู้ติดตามสุญญากาศ",
+          "element": "wind",
+          "role": "mage",
+          "level": 18,
+          "stats": {
+            "hp": 14770,
+            "atk": 2383,
+            "def": 802,
+            "spd": 92
+          }
+        }
+      ],
+      "afkRewardsPerHour": {
+        "gold": 3997,
+        "characterExp": 2914,
+        "playerExp": 425,
+        "equipmentRollsPerHour": 0.67
+      },
+      "firstClearRewards": {
+        "starGem": 80,
+        "gold": 19339,
+        "characterExp": 15471,
+        "items": [
+          {
+            "itemId": "element_shard_random",
+            "quantity": 4
+          }
+        ]
+      },
+      "repeatRewards": {
+        "gold": 2707,
+        "characterExp": 1960
+      }
+    },
+    {
+      "id": "story-2-6",
+      "chapter": 2,
+      "stage": 6,
+      "name": "มหาสมุทรใต้ผืนน้ำแข็ง 6",
+      "recommendedPower": 38975,
+      "staminaCost": 6,
+      "enemyTeam": [
+        {
+          "position": "F1",
+          "enemyId": "drone_scout",
+          "name": "โดรนลาดตระเวน",
+          "element": "water",
+          "role": "ranger",
+          "level": 19,
+          "stats": {
+            "hp": 15153,
+            "atk": 2484,
+            "def": 820,
+            "spd": 106
+          }
+        },
+        {
+          "position": "F2",
+          "enemyId": "hull_guard",
+          "name": "หุ่นเกราะตัวเรือ",
+          "element": "light",
+          "role": "tank",
+          "level": 19,
+          "stats": {
+            "hp": 25570,
+            "atk": 1694,
+            "def": 1366,
+            "spd": 88
+          }
+        },
+        {
+          "position": "B1",
+          "enemyId": "tide_sentry",
+          "name": "หุ่นยามมหาสมุทร",
+          "element": "water",
+          "role": "tank",
+          "level": 19,
+          "stats": {
+            "hp": 25570,
+            "atk": 1694,
+            "def": 1366,
+            "spd": 88
+          }
+        },
+        {
+          "position": "B2",
+          "enemyId": "gale_drone",
+          "name": "โดรนพายุ",
+          "element": "fire",
+          "role": "mage",
+          "level": 19,
+          "stats": {
+            "hp": 16100,
+            "atk": 2597,
+            "def": 874,
+            "spd": 92
+          }
+        },
+        {
+          "position": "B3",
+          "enemyId": "flare_turret",
+          "name": "ป้อมพลาสมา",
+          "element": "water",
+          "role": "ranger",
+          "level": 19,
+          "stats": {
+            "hp": 15153,
+            "atk": 2484,
+            "def": 820,
+            "spd": 106
+          }
+        },
+        {
+          "position": "B4",
+          "enemyId": "void_acolyte",
+          "name": "ผู้ติดตามสุญญากาศ",
+          "element": "wind",
+          "role": "mage",
+          "level": 19,
+          "stats": {
+            "hp": 16100,
+            "atk": 2597,
+            "def": 874,
+            "spd": 92
+          }
+        }
+      ],
+      "afkRewardsPerHour": {
+        "gold": 4276,
+        "characterExp": 3118,
+        "playerExp": 455,
+        "equipmentRollsPerHour": 0.69
+      },
+      "firstClearRewards": {
+        "starGem": 80,
+        "gold": 20693,
+        "characterExp": 16554,
+        "items": [
+          {
+            "itemId": "element_shard_random",
+            "quantity": 4
+          }
+        ]
+      },
+      "repeatRewards": {
+        "gold": 2897,
+        "characterExp": 2097
+      }
+    },
+    {
+      "id": "story-2-7",
+      "chapter": 2,
+      "stage": 7,
+      "name": "มหาสมุทรใต้ผืนน้ำแข็ง 7",
+      "recommendedPower": 42482,
+      "staminaCost": 6,
+      "enemyTeam": [
+        {
+          "position": "F1",
+          "enemyId": "drone_scout",
+          "name": "โดรนลาดตระเวน",
+          "element": "water",
+          "role": "ranger",
+          "level": 20,
+          "stats": {
+            "hp": 16516,
+            "atk": 2708,
+            "def": 893,
+            "spd": 106
+          }
+        },
+        {
+          "position": "F2",
+          "enemyId": "hull_guard",
+          "name": "หุ่นเกราะตัวเรือ",
+          "element": "light",
+          "role": "tank",
+          "level": 20,
+          "stats": {
+            "hp": 27872,
+            "atk": 1846,
+            "def": 1489,
+            "spd": 88
+          }
+        },
+        {
+          "position": "B1",
+          "enemyId": "tide_sentry",
+          "name": "หุ่นยามมหาสมุทร",
+          "element": "water",
+          "role": "tank",
+          "level": 20,
+          "stats": {
+            "hp": 27872,
+            "atk": 1846,
+            "def": 1489,
+            "spd": 88
+          }
+        },
+        {
+          "position": "B2",
+          "enemyId": "gale_drone",
+          "name": "โดรนพายุ",
+          "element": "fire",
+          "role": "mage",
+          "level": 20,
+          "stats": {
+            "hp": 17549,
+            "atk": 2831,
+            "def": 953,
+            "spd": 92
+          }
+        },
+        {
+          "position": "B3",
+          "enemyId": "flare_turret",
+          "name": "ป้อมพลาสมา",
+          "element": "water",
+          "role": "ranger",
+          "level": 20,
+          "stats": {
+            "hp": 16516,
+            "atk": 2708,
+            "def": 893,
+            "spd": 106
+          }
+        },
+        {
+          "position": "B4",
+          "enemyId": "void_acolyte",
+          "name": "ผู้ติดตามสุญญากาศ",
+          "element": "wind",
+          "role": "mage",
+          "level": 20,
+          "stats": {
+            "hp": 17549,
+            "atk": 2831,
+            "def": 953,
+            "spd": 92
+          }
+        }
+      ],
+      "afkRewardsPerHour": {
+        "gold": 4576,
+        "characterExp": 3336,
+        "playerExp": 487,
+        "equipmentRollsPerHour": 0.71
+      },
+      "firstClearRewards": {
+        "starGem": 80,
+        "gold": 22141,
+        "characterExp": 17713,
+        "items": [
+          {
+            "itemId": "element_shard_random",
+            "quantity": 4
+          }
+        ]
+      },
+      "repeatRewards": {
+        "gold": 3100,
+        "characterExp": 2244
+      }
+    },
+    {
+      "id": "story-2-8",
+      "chapter": 2,
+      "stage": 8,
+      "name": "มหาสมุทรใต้ผืนน้ำแข็ง 8",
+      "recommendedPower": 46306,
+      "staminaCost": 6,
+      "enemyTeam": [
+        {
+          "position": "F1",
+          "enemyId": "drone_scout",
+          "name": "โดรนลาดตระเวน",
+          "element": "water",
+          "role": "ranger",
+          "level": 21,
+          "stats": {
+            "hp": 18003,
+            "atk": 2951,
+            "def": 974,
+            "spd": 106
+          }
+        },
+        {
+          "position": "F2",
+          "enemyId": "hull_guard",
+          "name": "หุ่นเกราะตัวเรือ",
+          "element": "light",
+          "role": "tank",
+          "level": 21,
+          "stats": {
+            "hp": 30380,
+            "atk": 2012,
+            "def": 1623,
+            "spd": 88
+          }
+        },
+        {
+          "position": "B1",
+          "enemyId": "tide_sentry",
+          "name": "หุ่นยามมหาสมุทร",
+          "element": "water",
+          "role": "tank",
+          "level": 21,
+          "stats": {
+            "hp": 30380,
+            "atk": 2012,
+            "def": 1623,
+            "spd": 88
+          }
+        },
+        {
+          "position": "B2",
+          "enemyId": "gale_drone",
+          "name": "โดรนพายุ",
+          "element": "fire",
+          "role": "mage",
+          "level": 21,
+          "stats": {
+            "hp": 19128,
+            "atk": 3086,
+            "def": 1039,
+            "spd": 92
+          }
+        },
+        {
+          "position": "B3",
+          "enemyId": "flare_turret",
+          "name": "ป้อมพลาสมา",
+          "element": "water",
+          "role": "ranger",
+          "level": 21,
+          "stats": {
+            "hp": 18003,
+            "atk": 2951,
+            "def": 974,
+            "spd": 106
+          }
+        },
+        {
+          "position": "B4",
+          "enemyId": "void_acolyte",
+          "name": "ผู้ติดตามสุญญากาศ",
+          "element": "wind",
+          "role": "mage",
+          "level": 21,
+          "stats": {
+            "hp": 19128,
+            "atk": 3086,
+            "def": 1039,
+            "spd": 92
+          }
+        }
+      ],
+      "afkRewardsPerHour": {
+        "gold": 4896,
+        "characterExp": 3569,
+        "playerExp": 521,
+        "equipmentRollsPerHour": 0.72
+      },
+      "firstClearRewards": {
+        "starGem": 80,
+        "gold": 23691,
+        "characterExp": 18953,
+        "items": [
+          {
+            "itemId": "element_shard_random",
+            "quantity": 4
+          }
+        ]
+      },
+      "repeatRewards": {
+        "gold": 3317,
+        "characterExp": 2401
+      }
+    },
+    {
+      "id": "story-2-9",
+      "chapter": 2,
+      "stage": 9,
+      "name": "มหาสมุทรใต้ผืนน้ำแข็ง 9",
+      "recommendedPower": 50473,
+      "staminaCost": 6,
+      "enemyTeam": [
+        {
+          "position": "F1",
+          "enemyId": "drone_scout",
+          "name": "โดรนลาดตระเวน",
+          "element": "water",
+          "role": "ranger",
+          "level": 22,
+          "stats": {
+            "hp": 19623,
+            "atk": 3217,
+            "def": 1061,
+            "spd": 106
+          }
+        },
+        {
+          "position": "F2",
+          "enemyId": "hull_guard",
+          "name": "หุ่นเกราะตัวเรือ",
+          "element": "light",
+          "role": "tank",
+          "level": 22,
+          "stats": {
+            "hp": 33114,
+            "atk": 2193,
+            "def": 1769,
+            "spd": 88
+          }
+        },
+        {
+          "position": "B1",
+          "enemyId": "tide_sentry",
+          "name": "หุ่นยามมหาสมุทร",
+          "element": "water",
+          "role": "tank",
+          "level": 22,
+          "stats": {
+            "hp": 33114,
+            "atk": 2193,
+            "def": 1769,
+            "spd": 88
+          }
+        },
+        {
+          "position": "B2",
+          "enemyId": "gale_drone",
+          "name": "โดรนพายุ",
+          "element": "fire",
+          "role": "mage",
+          "level": 22,
+          "stats": {
+            "hp": 20850,
+            "atk": 3363,
+            "def": 1132,
+            "spd": 92
+          }
+        },
+        {
+          "position": "B3",
+          "enemyId": "flare_turret",
+          "name": "ป้อมพลาสมา",
+          "element": "water",
+          "role": "ranger",
+          "level": 22,
+          "stats": {
+            "hp": 19623,
+            "atk": 3217,
+            "def": 1061,
+            "spd": 106
+          }
+        },
+        {
+          "position": "B4",
+          "enemyId": "void_acolyte",
+          "name": "ผู้ติดตามสุญญากาศ",
+          "element": "wind",
+          "role": "mage",
+          "level": 22,
+          "stats": {
+            "hp": 20850,
+            "atk": 3363,
+            "def": 1132,
+            "spd": 92
+          }
+        }
+      ],
+      "afkRewardsPerHour": {
+        "gold": 5239,
+        "characterExp": 3819,
+        "playerExp": 558,
+        "equipmentRollsPerHour": 0.74
+      },
+      "firstClearRewards": {
+        "starGem": 80,
+        "gold": 25349,
+        "characterExp": 20280,
+        "items": [
+          {
+            "itemId": "element_shard_random",
+            "quantity": 4
+          }
+        ]
+      },
+      "repeatRewards": {
+        "gold": 3549,
+        "characterExp": 2569
+      }
+    },
+    {
+      "id": "story-2-10",
+      "chapter": 2,
+      "stage": 10,
+      "name": "มหาสมุทรใต้ผืนน้ำแข็ง 10",
+      "recommendedPower": 55016,
+      "staminaCost": 6,
+      "enemyTeam": [
+        {
+          "position": "F1",
+          "enemyId": "eclipse_commander",
+          "name": "ผู้บัญชาการคราส",
+          "element": "water",
+          "role": "ranger",
+          "level": 23,
+          "stats": {
+            "hp": 38501,
+            "atk": 4559,
+            "def": 1157,
+            "spd": 106
+          }
+        },
+        {
+          "position": "F2",
+          "enemyId": "hull_guard",
+          "name": "หุ่นเกราะตัวเรือ",
+          "element": "light",
+          "role": "tank",
+          "level": 23,
+          "stats": {
+            "hp": 36094,
+            "atk": 2391,
+            "def": 1928,
+            "spd": 88
+          }
+        },
+        {
+          "position": "B1",
+          "enemyId": "tide_sentry",
+          "name": "หุ่นยามมหาสมุทร",
+          "element": "water",
+          "role": "tank",
+          "level": 23,
+          "stats": {
+            "hp": 36094,
+            "atk": 2391,
+            "def": 1928,
+            "spd": 88
+          }
+        },
+        {
+          "position": "B2",
+          "enemyId": "gale_drone",
+          "name": "โดรนพายุ",
+          "element": "fire",
+          "role": "mage",
+          "level": 23,
+          "stats": {
+            "hp": 22726,
+            "atk": 3666,
+            "def": 1234,
+            "spd": 92
+          }
+        },
+        {
+          "position": "B3",
+          "enemyId": "flare_turret",
+          "name": "ป้อมพลาสมา",
+          "element": "water",
+          "role": "ranger",
+          "level": 23,
+          "stats": {
+            "hp": 21389,
+            "atk": 3507,
+            "def": 1157,
+            "spd": 106
+          }
+        },
+        {
+          "position": "B4",
+          "enemyId": "void_acolyte",
+          "name": "ผู้ติดตามสุญญากาศ",
+          "element": "wind",
+          "role": "mage",
+          "level": 23,
+          "stats": {
+            "hp": 22726,
+            "atk": 3666,
+            "def": 1234,
+            "spd": 92
+          }
+        }
+      ],
+      "afkRewardsPerHour": {
+        "gold": 5606,
+        "characterExp": 4087,
+        "playerExp": 597,
+        "equipmentRollsPerHour": 0.76
+      },
+      "firstClearRewards": {
+        "starGem": 80,
+        "gold": 27124,
+        "characterExp": 21699,
+        "items": [
+          {
+            "itemId": "element_shard_random",
+            "quantity": 4
+          }
+        ]
+      },
+      "repeatRewards": {
+        "gold": 3797,
+        "characterExp": 2749
+      }
+    },
+    {
+      "id": "story-3-1",
+      "chapter": 3,
+      "stage": 1,
+      "name": "พายุสุริยะเหนือสถานีเพลิง 1",
+      "recommendedPower": 59967,
+      "staminaCost": 6,
+      "enemyTeam": [
+        {
+          "position": "F1",
+          "enemyId": "drone_scout",
+          "name": "โดรนลาดตระเวน",
+          "element": "fire",
+          "role": "ranger",
+          "level": 26,
+          "stats": {
+            "hp": 23314,
+            "atk": 3822,
+            "def": 1261,
+            "spd": 108
+          }
+        },
+        {
+          "position": "F2",
+          "enemyId": "hull_guard",
+          "name": "หุ่นเกราะตัวเรือ",
+          "element": "dark",
+          "role": "tank",
+          "level": 26,
+          "stats": {
+            "hp": 39343,
+            "atk": 2606,
+            "def": 2102,
+            "spd": 90
+          }
+        },
+        {
+          "position": "B1",
+          "enemyId": "tide_sentry",
+          "name": "หุ่นยามมหาสมุทร",
+          "element": "fire",
+          "role": "tank",
+          "level": 26,
+          "stats": {
+            "hp": 39343,
+            "atk": 2606,
+            "def": 2102,
+            "spd": 90
+          }
+        },
+        {
+          "position": "B2",
+          "enemyId": "gale_drone",
+          "name": "โดรนพายุ",
+          "element": "water",
+          "role": "mage",
+          "level": 26,
+          "stats": {
+            "hp": 24771,
+            "atk": 3996,
+            "def": 1345,
+            "spd": 94
+          }
+        },
+        {
+          "position": "B3",
+          "enemyId": "flare_turret",
+          "name": "ป้อมพลาสมา",
+          "element": "fire",
+          "role": "ranger",
+          "level": 26,
+          "stats": {
+            "hp": 23314,
+            "atk": 3822,
+            "def": 1261,
+            "spd": 108
+          }
+        },
+        {
+          "position": "B4",
+          "enemyId": "void_acolyte",
+          "name": "ผู้ติดตามสุญญากาศ",
+          "element": "light",
+          "role": "mage",
+          "level": 26,
+          "stats": {
+            "hp": 24771,
+            "atk": 3996,
+            "def": 1345,
+            "spd": 94
+          }
+        }
+      ],
+      "afkRewardsPerHour": {
+        "gold": 5998,
+        "characterExp": 4373,
+        "playerExp": 638,
+        "equipmentRollsPerHour": 0.77
+      },
+      "firstClearRewards": {
+        "starGem": 90,
+        "gold": 29023,
+        "characterExp": 23218,
+        "items": [
+          {
+            "itemId": "element_shard_random",
+            "quantity": 5
+          }
+        ]
+      },
+      "repeatRewards": {
+        "gold": 4063,
+        "characterExp": 2941
+      }
+    },
+    {
+      "id": "story-3-2",
+      "chapter": 3,
+      "stage": 2,
+      "name": "พายุสุริยะเหนือสถานีเพลิง 2",
+      "recommendedPower": 65364,
+      "staminaCost": 6,
+      "enemyTeam": [
+        {
+          "position": "F1",
+          "enemyId": "drone_scout",
+          "name": "โดรนลาดตระเวน",
+          "element": "fire",
+          "role": "ranger",
+          "level": 27,
+          "stats": {
+            "hp": 25413,
+            "atk": 4166,
+            "def": 1374,
+            "spd": 108
+          }
+        },
+        {
+          "position": "F2",
+          "enemyId": "hull_guard",
+          "name": "หุ่นเกราะตัวเรือ",
+          "element": "dark",
+          "role": "tank",
+          "level": 27,
+          "stats": {
+            "hp": 42884,
+            "atk": 2841,
+            "def": 2291,
+            "spd": 90
+          }
+        },
+        {
+          "position": "B1",
+          "enemyId": "tide_sentry",
+          "name": "หุ่นยามมหาสมุทร",
+          "element": "fire",
+          "role": "tank",
+          "level": 27,
+          "stats": {
+            "hp": 42884,
+            "atk": 2841,
+            "def": 2291,
+            "spd": 90
+          }
+        },
+        {
+          "position": "B2",
+          "enemyId": "gale_drone",
+          "name": "โดรนพายุ",
+          "element": "water",
+          "role": "mage",
+          "level": 27,
+          "stats": {
+            "hp": 27001,
+            "atk": 4356,
+            "def": 1466,
+            "spd": 94
+          }
+        },
+        {
+          "position": "B3",
+          "enemyId": "flare_turret",
+          "name": "ป้อมพลาสมา",
+          "element": "fire",
+          "role": "ranger",
+          "level": 27,
+          "stats": {
+            "hp": 25413,
+            "atk": 4166,
+            "def": 1374,
+            "spd": 108
+          }
+        },
+        {
+          "position": "B4",
+          "enemyId": "void_acolyte",
+          "name": "ผู้ติดตามสุญญากาศ",
+          "element": "light",
+          "role": "mage",
+          "level": 27,
+          "stats": {
+            "hp": 27001,
+            "atk": 4356,
+            "def": 1466,
+            "spd": 94
+          }
+        }
+      ],
+      "afkRewardsPerHour": {
+        "gold": 6418,
+        "characterExp": 4679,
+        "playerExp": 683,
+        "equipmentRollsPerHour": 0.79
+      },
+      "firstClearRewards": {
+        "starGem": 90,
+        "gold": 31054,
+        "characterExp": 24843,
+        "items": [
+          {
+            "itemId": "element_shard_random",
+            "quantity": 5
+          }
+        ]
+      },
+      "repeatRewards": {
+        "gold": 4348,
+        "characterExp": 3147
+      }
+    },
+    {
+      "id": "story-3-3",
+      "chapter": 3,
+      "stage": 3,
+      "name": "พายุสุริยะเหนือสถานีเพลิง 3",
+      "recommendedPower": 71247,
+      "staminaCost": 6,
+      "enemyTeam": [
+        {
+          "position": "F1",
+          "enemyId": "drone_scout",
+          "name": "โดรนลาดตระเวน",
+          "element": "fire",
+          "role": "ranger",
+          "level": 28,
+          "stats": {
+            "hp": 27700,
+            "atk": 4541,
+            "def": 1498,
+            "spd": 108
+          }
+        },
+        {
+          "position": "F2",
+          "enemyId": "hull_guard",
+          "name": "หุ่นเกราะตัวเรือ",
+          "element": "dark",
+          "role": "tank",
+          "level": 28,
+          "stats": {
+            "hp": 46743,
+            "atk": 3096,
+            "def": 2497,
+            "spd": 90
+          }
+        },
+        {
+          "position": "B1",
+          "enemyId": "tide_sentry",
+          "name": "หุ่นยามมหาสมุทร",
+          "element": "fire",
+          "role": "tank",
+          "level": 28,
+          "stats": {
+            "hp": 46743,
+            "atk": 3096,
+            "def": 2497,
+            "spd": 90
+          }
+        },
+        {
+          "position": "B2",
+          "enemyId": "gale_drone",
+          "name": "โดรนพายุ",
+          "element": "water",
+          "role": "mage",
+          "level": 28,
+          "stats": {
+            "hp": 29431,
+            "atk": 4748,
+            "def": 1598,
+            "spd": 94
+          }
+        },
+        {
+          "position": "B3",
+          "enemyId": "flare_turret",
+          "name": "ป้อมพลาสมา",
+          "element": "fire",
+          "role": "ranger",
+          "level": 28,
+          "stats": {
+            "hp": 27700,
+            "atk": 4541,
+            "def": 1498,
+            "spd": 108
+          }
+        },
+        {
+          "position": "B4",
+          "enemyId": "void_acolyte",
+          "name": "ผู้ติดตามสุญญากาศ",
+          "element": "light",
+          "role": "mage",
+          "level": 28,
+          "stats": {
+            "hp": 29431,
+            "atk": 4748,
+            "def": 1598,
+            "spd": 94
+          }
+        }
+      ],
+      "afkRewardsPerHour": {
+        "gold": 6867,
+        "characterExp": 5006,
+        "playerExp": 731,
+        "equipmentRollsPerHour": 0.81
+      },
+      "firstClearRewards": {
+        "starGem": 90,
+        "gold": 33228,
+        "characterExp": 26582,
+        "items": [
+          {
+            "itemId": "element_shard_random",
+            "quantity": 5
+          }
+        ]
+      },
+      "repeatRewards": {
+        "gold": 4652,
+        "characterExp": 3367
+      }
+    },
+    {
+      "id": "story-3-4",
+      "chapter": 3,
+      "stage": 4,
+      "name": "พายุสุริยะเหนือสถานีเพลิง 4",
+      "recommendedPower": 77659,
+      "staminaCost": 6,
+      "enemyTeam": [
+        {
+          "position": "F1",
+          "enemyId": "drone_scout",
+          "name": "โดรนลาดตระเวน",
+          "element": "fire",
+          "role": "ranger",
+          "level": 29,
+          "stats": {
+            "hp": 30193,
+            "atk": 4950,
+            "def": 1633,
+            "spd": 108
+          }
+        },
+        {
+          "position": "F2",
+          "enemyId": "hull_guard",
+          "name": "หุ่นเกราะตัวเรือ",
+          "element": "dark",
+          "role": "tank",
+          "level": 29,
+          "stats": {
+            "hp": 50950,
+            "atk": 3375,
+            "def": 2722,
+            "spd": 90
+          }
+        },
+        {
+          "position": "B1",
+          "enemyId": "tide_sentry",
+          "name": "หุ่นยามมหาสมุทร",
+          "element": "fire",
+          "role": "tank",
+          "level": 29,
+          "stats": {
+            "hp": 50950,
+            "atk": 3375,
+            "def": 2722,
+            "spd": 90
+          }
+        },
+        {
+          "position": "B2",
+          "enemyId": "gale_drone",
+          "name": "โดรนพายุ",
+          "element": "water",
+          "role": "mage",
+          "level": 29,
+          "stats": {
+            "hp": 32080,
+            "atk": 5175,
+            "def": 1742,
+            "spd": 94
+          }
+        },
+        {
+          "position": "B3",
+          "enemyId": "flare_turret",
+          "name": "ป้อมพลาสมา",
+          "element": "fire",
+          "role": "ranger",
+          "level": 29,
+          "stats": {
+            "hp": 30193,
+            "atk": 4950,
+            "def": 1633,
+            "spd": 108
+          }
+        },
+        {
+          "position": "B4",
+          "enemyId": "void_acolyte",
+          "name": "ผู้ติดตามสุญญากาศ",
+          "element": "light",
+          "role": "mage",
+          "level": 29,
+          "stats": {
+            "hp": 32080,
+            "atk": 5175,
+            "def": 1742,
+            "spd": 94
+          }
+        }
+      ],
+      "afkRewardsPerHour": {
+        "gold": 7348,
+        "characterExp": 5357,
+        "playerExp": 782,
+        "equipmentRollsPerHour": 0.83
+      },
+      "firstClearRewards": {
+        "starGem": 90,
+        "gold": 35554,
+        "characterExp": 28443,
+        "items": [
+          {
+            "itemId": "element_shard_random",
+            "quantity": 5
+          }
+        ]
+      },
+      "repeatRewards": {
+        "gold": 4978,
+        "characterExp": 3603
+      }
+    },
+    {
+      "id": "story-3-5",
+      "chapter": 3,
+      "stage": 5,
+      "name": "พายุสุริยะเหนือสถานีเพลิง 5",
+      "recommendedPower": 84649,
+      "staminaCost": 6,
+      "enemyTeam": [
+        {
+          "position": "F1",
+          "enemyId": "drone_scout",
+          "name": "โดรนลาดตระเวน",
+          "element": "fire",
+          "role": "ranger",
+          "level": 30,
+          "stats": {
+            "hp": 32910,
+            "atk": 5395,
+            "def": 1780,
+            "spd": 108
+          }
+        },
+        {
+          "position": "F2",
+          "enemyId": "hull_guard",
+          "name": "หุ่นเกราะตัวเรือ",
+          "element": "dark",
+          "role": "tank",
+          "level": 30,
+          "stats": {
+            "hp": 55536,
+            "atk": 3679,
+            "def": 2967,
+            "spd": 90
+          }
+        },
+        {
+          "position": "B1",
+          "enemyId": "tide_sentry",
+          "name": "หุ่นยามมหาสมุทร",
+          "element": "fire",
+          "role": "tank",
+          "level": 30,
+          "stats": {
+            "hp": 55536,
+            "atk": 3679,
+            "def": 2967,
+            "spd": 90
+          }
+        },
+        {
+          "position": "B2",
+          "enemyId": "gale_drone",
+          "name": "โดรนพายุ",
+          "element": "water",
+          "role": "mage",
+          "level": 30,
+          "stats": {
+            "hp": 34967,
+            "atk": 5641,
+            "def": 1899,
+            "spd": 94
+          }
+        },
+        {
+          "position": "B3",
+          "enemyId": "flare_turret",
+          "name": "ป้อมพลาสมา",
+          "element": "fire",
+          "role": "ranger",
+          "level": 30,
+          "stats": {
+            "hp": 32910,
+            "atk": 5395,
+            "def": 1780,
+            "spd": 108
+          }
+        },
+        {
+          "position": "B4",
+          "enemyId": "void_acolyte",
+          "name": "ผู้ติดตามสุญญากาศ",
+          "element": "light",
+          "role": "mage",
+          "level": 30,
+          "stats": {
+            "hp": 34967,
+            "atk": 5641,
+            "def": 1899,
+            "spd": 94
+          }
+        }
+      ],
+      "afkRewardsPerHour": {
+        "gold": 7862,
+        "characterExp": 5732,
+        "playerExp": 837,
+        "equipmentRollsPerHour": 0.84
+      },
+      "firstClearRewards": {
+        "starGem": 90,
+        "gold": 38043,
+        "characterExp": 30434,
+        "items": [
+          {
+            "itemId": "element_shard_random",
+            "quantity": 5
+          }
+        ]
+      },
+      "repeatRewards": {
+        "gold": 5326,
+        "characterExp": 3855
+      }
+    },
+    {
+      "id": "story-3-6",
+      "chapter": 3,
+      "stage": 6,
+      "name": "พายุสุริยะเหนือสถานีเพลิง 6",
+      "recommendedPower": 92267,
+      "staminaCost": 6,
+      "enemyTeam": [
+        {
+          "position": "F1",
+          "enemyId": "drone_scout",
+          "name": "โดรนลาดตระเวน",
+          "element": "fire",
+          "role": "ranger",
+          "level": 31,
+          "stats": {
+            "hp": 35872,
+            "atk": 5881,
+            "def": 1940,
+            "spd": 108
+          }
+        },
+        {
+          "position": "F2",
+          "enemyId": "hull_guard",
+          "name": "หุ่นเกราะตัวเรือ",
+          "element": "dark",
+          "role": "tank",
+          "level": 31,
+          "stats": {
+            "hp": 60534,
+            "atk": 4010,
+            "def": 3234,
+            "spd": 90
+          }
+        },
+        {
+          "position": "B1",
+          "enemyId": "tide_sentry",
+          "name": "หุ่นยามมหาสมุทร",
+          "element": "fire",
+          "role": "tank",
+          "level": 31,
+          "stats": {
+            "hp": 60534,
+            "atk": 4010,
+            "def": 3234,
+            "spd": 90
+          }
+        },
+        {
+          "position": "B2",
+          "enemyId": "gale_drone",
+          "name": "โดรนพายุ",
+          "element": "water",
+          "role": "mage",
+          "level": 31,
+          "stats": {
+            "hp": 38114,
+            "atk": 6148,
+            "def": 2070,
+            "spd": 94
+          }
+        },
+        {
+          "position": "B3",
+          "enemyId": "flare_turret",
+          "name": "ป้อมพลาสมา",
+          "element": "fire",
+          "role": "ranger",
+          "level": 31,
+          "stats": {
+            "hp": 35872,
+            "atk": 5881,
+            "def": 1940,
+            "spd": 108
+          }
+        },
+        {
+          "position": "B4",
+          "enemyId": "void_acolyte",
+          "name": "ผู้ติดตามสุญญากาศ",
+          "element": "light",
+          "role": "mage",
+          "level": 31,
+          "stats": {
+            "hp": 38114,
+            "atk": 6148,
+            "def": 2070,
+            "spd": 94
+          }
+        }
+      ],
+      "afkRewardsPerHour": {
+        "gold": 8413,
+        "characterExp": 6133,
+        "playerExp": 896,
+        "equipmentRollsPerHour": 0.86
+      },
+      "firstClearRewards": {
+        "starGem": 90,
+        "gold": 40706,
+        "characterExp": 32565,
+        "items": [
+          {
+            "itemId": "element_shard_random",
+            "quantity": 5
+          }
+        ]
+      },
+      "repeatRewards": {
+        "gold": 5699,
+        "characterExp": 4125
+      }
+    },
+    {
+      "id": "story-3-7",
+      "chapter": 3,
+      "stage": 7,
+      "name": "พายุสุริยะเหนือสถานีเพลิง 7",
+      "recommendedPower": 100571,
+      "staminaCost": 6,
+      "enemyTeam": [
+        {
+          "position": "F1",
+          "enemyId": "drone_scout",
+          "name": "โดรนลาดตระเวน",
+          "element": "fire",
+          "role": "ranger",
+          "level": 32,
+          "stats": {
+            "hp": 39100,
+            "atk": 6410,
+            "def": 2115,
+            "spd": 108
+          }
+        },
+        {
+          "position": "F2",
+          "enemyId": "hull_guard",
+          "name": "หุ่นเกราะตัวเรือ",
+          "element": "dark",
+          "role": "tank",
+          "level": 32,
+          "stats": {
+            "hp": 65982,
+            "atk": 4371,
+            "def": 3525,
+            "spd": 90
+          }
+        },
+        {
+          "position": "B1",
+          "enemyId": "tide_sentry",
+          "name": "หุ่นยามมหาสมุทร",
+          "element": "fire",
+          "role": "tank",
+          "level": 32,
+          "stats": {
+            "hp": 65982,
+            "atk": 4371,
+            "def": 3525,
+            "spd": 90
+          }
+        },
+        {
+          "position": "B2",
+          "enemyId": "gale_drone",
+          "name": "โดรนพายุ",
+          "element": "water",
+          "role": "mage",
+          "level": 32,
+          "stats": {
+            "hp": 41544,
+            "atk": 6702,
+            "def": 2256,
+            "spd": 94
+          }
+        },
+        {
+          "position": "B3",
+          "enemyId": "flare_turret",
+          "name": "ป้อมพลาสมา",
+          "element": "fire",
+          "role": "ranger",
+          "level": 32,
+          "stats": {
+            "hp": 39100,
+            "atk": 6410,
+            "def": 2115,
+            "spd": 108
+          }
+        },
+        {
+          "position": "B4",
+          "enemyId": "void_acolyte",
+          "name": "ผู้ติดตามสุญญากาศ",
+          "element": "light",
+          "role": "mage",
+          "level": 32,
+          "stats": {
+            "hp": 41544,
+            "atk": 6702,
+            "def": 2256,
+            "spd": 94
+          }
+        }
+      ],
+      "afkRewardsPerHour": {
+        "gold": 9001,
+        "characterExp": 6562,
+        "playerExp": 958,
+        "equipmentRollsPerHour": 0.88
+      },
+      "firstClearRewards": {
+        "starGem": 90,
+        "gold": 43555,
+        "characterExp": 34844,
+        "items": [
+          {
+            "itemId": "element_shard_random",
+            "quantity": 5
+          }
+        ]
+      },
+      "repeatRewards": {
+        "gold": 6098,
+        "characterExp": 4414
+      }
+    },
+    {
+      "id": "story-3-8",
+      "chapter": 3,
+      "stage": 8,
+      "name": "พายุสุริยะเหนือสถานีเพลิง 8",
+      "recommendedPower": 109622,
+      "staminaCost": 6,
+      "enemyTeam": [
+        {
+          "position": "F1",
+          "enemyId": "drone_scout",
+          "name": "โดรนลาดตระเวน",
+          "element": "fire",
+          "role": "ranger",
+          "level": 33,
+          "stats": {
+            "hp": 42620,
+            "atk": 6987,
+            "def": 2305,
+            "spd": 108
+          }
+        },
+        {
+          "position": "F2",
+          "enemyId": "hull_guard",
+          "name": "หุ่นเกราะตัวเรือ",
+          "element": "dark",
+          "role": "tank",
+          "level": 33,
+          "stats": {
+            "hp": 71920,
+            "atk": 4764,
+            "def": 3842,
+            "spd": 90
+          }
+        },
+        {
+          "position": "B1",
+          "enemyId": "tide_sentry",
+          "name": "หุ่นยามมหาสมุทร",
+          "element": "fire",
+          "role": "tank",
+          "level": 33,
+          "stats": {
+            "hp": 71920,
+            "atk": 4764,
+            "def": 3842,
+            "spd": 90
+          }
+        },
+        {
+          "position": "B2",
+          "enemyId": "gale_drone",
+          "name": "โดรนพายุ",
+          "element": "water",
+          "role": "mage",
+          "level": 33,
+          "stats": {
+            "hp": 45283,
+            "atk": 7305,
+            "def": 2459,
+            "spd": 94
+          }
+        },
+        {
+          "position": "B3",
+          "enemyId": "flare_turret",
+          "name": "ป้อมพลาสมา",
+          "element": "fire",
+          "role": "ranger",
+          "level": 33,
+          "stats": {
+            "hp": 42620,
+            "atk": 6987,
+            "def": 2305,
+            "spd": 108
+          }
+        },
+        {
+          "position": "B4",
+          "enemyId": "void_acolyte",
+          "name": "ผู้ติดตามสุญญากาศ",
+          "element": "light",
+          "role": "mage",
+          "level": 33,
+          "stats": {
+            "hp": 45283,
+            "atk": 7305,
+            "def": 2459,
+            "spd": 94
+          }
+        }
+      ],
+      "afkRewardsPerHour": {
+        "gold": 9631,
+        "characterExp": 7022,
+        "playerExp": 1025,
+        "equipmentRollsPerHour": 0.89
+      },
+      "firstClearRewards": {
+        "starGem": 90,
+        "gold": 46604,
+        "characterExp": 37283,
+        "items": [
+          {
+            "itemId": "element_shard_random",
+            "quantity": 5
+          }
+        ]
+      },
+      "repeatRewards": {
+        "gold": 6525,
+        "characterExp": 4723
+      }
+    },
+    {
+      "id": "story-3-9",
+      "chapter": 3,
+      "stage": 9,
+      "name": "พายุสุริยะเหนือสถานีเพลิง 9",
+      "recommendedPower": 119488,
+      "staminaCost": 6,
+      "enemyTeam": [
+        {
+          "position": "F1",
+          "enemyId": "drone_scout",
+          "name": "โดรนลาดตระเวน",
+          "element": "fire",
+          "role": "ranger",
+          "level": 34,
+          "stats": {
+            "hp": 46455,
+            "atk": 7616,
+            "def": 2513,
+            "spd": 108
+          }
+        },
+        {
+          "position": "F2",
+          "enemyId": "hull_guard",
+          "name": "หุ่นเกราะตัวเรือ",
+          "element": "dark",
+          "role": "tank",
+          "level": 34,
+          "stats": {
+            "hp": 78393,
+            "atk": 5193,
+            "def": 4188,
+            "spd": 90
+          }
+        },
+        {
+          "position": "B1",
+          "enemyId": "tide_sentry",
+          "name": "หุ่นยามมหาสมุทร",
+          "element": "fire",
+          "role": "tank",
+          "level": 34,
+          "stats": {
+            "hp": 78393,
+            "atk": 5193,
+            "def": 4188,
+            "spd": 90
+          }
+        },
+        {
+          "position": "B2",
+          "enemyId": "gale_drone",
+          "name": "โดรนพายุ",
+          "element": "water",
+          "role": "mage",
+          "level": 34,
+          "stats": {
+            "hp": 49359,
+            "atk": 7962,
+            "def": 2680,
+            "spd": 94
+          }
+        },
+        {
+          "position": "B3",
+          "enemyId": "flare_turret",
+          "name": "ป้อมพลาสมา",
+          "element": "fire",
+          "role": "ranger",
+          "level": 34,
+          "stats": {
+            "hp": 46455,
+            "atk": 7616,
+            "def": 2513,
+            "spd": 108
+          }
+        },
+        {
+          "position": "B4",
+          "enemyId": "void_acolyte",
+          "name": "ผู้ติดตามสุญญากาศ",
+          "element": "light",
+          "role": "mage",
+          "level": 34,
+          "stats": {
+            "hp": 49359,
+            "atk": 7962,
+            "def": 2680,
+            "spd": 94
+          }
+        }
+      ],
+      "afkRewardsPerHour": {
+        "gold": 10306,
+        "characterExp": 7513,
+        "playerExp": 1097,
+        "equipmentRollsPerHour": 0.91
+      },
+      "firstClearRewards": {
+        "starGem": 90,
+        "gold": 49866,
+        "characterExp": 39893,
+        "items": [
+          {
+            "itemId": "element_shard_random",
+            "quantity": 5
+          }
+        ]
+      },
+      "repeatRewards": {
+        "gold": 6981,
+        "characterExp": 5053
+      }
+    },
+    {
+      "id": "story-3-10",
+      "chapter": 3,
+      "stage": 10,
+      "name": "พายุสุริยะเหนือสถานีเพลิง 10",
+      "recommendedPower": 130242,
+      "staminaCost": 6,
+      "enemyTeam": [
+        {
+          "position": "F1",
+          "enemyId": "eclipse_commander",
+          "name": "ผู้บัญชาการคราส",
+          "element": "fire",
+          "role": "ranger",
+          "level": 35,
+          "stats": {
+            "hp": 91145,
+            "atk": 10792,
+            "def": 2739,
+            "spd": 108
+          }
+        },
+        {
+          "position": "F2",
+          "enemyId": "hull_guard",
+          "name": "หุ่นเกราะตัวเรือ",
+          "element": "dark",
+          "role": "tank",
+          "level": 35,
+          "stats": {
+            "hp": 85449,
+            "atk": 5660,
+            "def": 4565,
+            "spd": 90
+          }
+        },
+        {
+          "position": "B1",
+          "enemyId": "tide_sentry",
+          "name": "หุ่นยามมหาสมุทร",
+          "element": "fire",
+          "role": "tank",
+          "level": 35,
+          "stats": {
+            "hp": 85449,
+            "atk": 5660,
+            "def": 4565,
+            "spd": 90
+          }
+        },
+        {
+          "position": "B2",
+          "enemyId": "gale_drone",
+          "name": "โดรนพายุ",
+          "element": "water",
+          "role": "mage",
+          "level": 35,
+          "stats": {
+            "hp": 53801,
+            "atk": 8679,
+            "def": 2921,
+            "spd": 94
+          }
+        },
+        {
+          "position": "B3",
+          "enemyId": "flare_turret",
+          "name": "ป้อมพลาสมา",
+          "element": "fire",
+          "role": "ranger",
+          "level": 35,
+          "stats": {
+            "hp": 50636,
+            "atk": 8301,
+            "def": 2739,
+            "spd": 108
+          }
+        },
+        {
+          "position": "B4",
+          "enemyId": "void_acolyte",
+          "name": "ผู้ติดตามสุญญากาศ",
+          "element": "light",
+          "role": "mage",
+          "level": 35,
+          "stats": {
+            "hp": 53801,
+            "atk": 8679,
+            "def": 2921,
+            "spd": 94
+          }
+        }
+      ],
+      "afkRewardsPerHour": {
+        "gold": 11027,
+        "characterExp": 8039,
+        "playerExp": 1174,
+        "equipmentRollsPerHour": 0.93
+      },
+      "firstClearRewards": {
+        "starGem": 90,
+        "gold": 53357,
+        "characterExp": 42686,
+        "items": [
+          {
+            "itemId": "element_shard_random",
+            "quantity": 5
+          }
+        ]
+      },
+      "repeatRewards": {
+        "gold": 7470,
+        "characterExp": 5407
+      }
+    },
+    {
+      "id": "story-4-1",
+      "chapter": 4,
+      "stage": 1,
+      "name": "ป่าไอออนแห่งสายลม 1",
+      "recommendedPower": 141964,
+      "staminaCost": 6,
+      "enemyTeam": [
+        {
+          "position": "F1",
+          "enemyId": "drone_scout",
+          "name": "โดรนลาดตระเวน",
+          "element": "wind",
+          "role": "ranger",
+          "level": 38,
+          "stats": {
+            "hp": 55194,
+            "atk": 9049,
+            "def": 2985,
+            "spd": 110
+          }
+        },
+        {
+          "position": "F2",
+          "enemyId": "hull_guard",
+          "name": "หุ่นเกราะตัวเรือ",
+          "element": "fire",
+          "role": "tank",
+          "level": 38,
+          "stats": {
+            "hp": 93139,
+            "atk": 6169,
+            "def": 4975,
+            "spd": 92
+          }
+        },
+        {
+          "position": "B1",
+          "enemyId": "tide_sentry",
+          "name": "หุ่นยามมหาสมุทร",
+          "element": "wind",
+          "role": "tank",
+          "level": 38,
+          "stats": {
+            "hp": 93139,
+            "atk": 6169,
+            "def": 4975,
+            "spd": 92
+          }
+        },
+        {
+          "position": "B2",
+          "enemyId": "gale_drone",
+          "name": "โดรนพายุ",
+          "element": "wind",
+          "role": "mage",
+          "level": 38,
+          "stats": {
+            "hp": 58643,
+            "atk": 9460,
+            "def": 3184,
+            "spd": 96
+          }
+        },
+        {
+          "position": "B3",
+          "enemyId": "flare_turret",
+          "name": "ป้อมพลาสมา",
+          "element": "wind",
+          "role": "ranger",
+          "level": 38,
+          "stats": {
+            "hp": 55194,
+            "atk": 9049,
+            "def": 2985,
+            "spd": 110
+          }
+        },
+        {
+          "position": "B4",
+          "enemyId": "void_acolyte",
+          "name": "ผู้ติดตามสุญญากาศ",
+          "element": "dark",
+          "role": "mage",
+          "level": 38,
+          "stats": {
+            "hp": 58643,
+            "atk": 9460,
+            "def": 3184,
+            "spd": 96
+          }
+        }
+      ],
+      "afkRewardsPerHour": {
+        "gold": 11799,
+        "characterExp": 8602,
+        "playerExp": 1256,
+        "equipmentRollsPerHour": 0.95
+      },
+      "firstClearRewards": {
+        "starGem": 100,
+        "gold": 57092,
+        "characterExp": 45674,
+        "items": [
+          {
+            "itemId": "element_shard_random",
+            "quantity": 6
+          }
+        ]
+      },
+      "repeatRewards": {
+        "gold": 7993,
+        "characterExp": 5785
+      }
+    },
+    {
+      "id": "story-4-2",
+      "chapter": 4,
+      "stage": 2,
+      "name": "ป่าไอออนแห่งสายลม 2",
+      "recommendedPower": 154741,
+      "staminaCost": 6,
+      "enemyTeam": [
+        {
+          "position": "F1",
+          "enemyId": "drone_scout",
+          "name": "โดรนลาดตระเวน",
+          "element": "wind",
+          "role": "ranger",
+          "level": 39,
+          "stats": {
+            "hp": 60161,
+            "atk": 9863,
+            "def": 3254,
+            "spd": 110
+          }
+        },
+        {
+          "position": "F2",
+          "enemyId": "hull_guard",
+          "name": "หุ่นเกราะตัวเรือ",
+          "element": "fire",
+          "role": "tank",
+          "level": 39,
+          "stats": {
+            "hp": 101522,
+            "atk": 6725,
+            "def": 5423,
+            "spd": 92
+          }
+        },
+        {
+          "position": "B1",
+          "enemyId": "tide_sentry",
+          "name": "หุ่นยามมหาสมุทร",
+          "element": "wind",
+          "role": "tank",
+          "level": 39,
+          "stats": {
+            "hp": 101522,
+            "atk": 6725,
+            "def": 5423,
+            "spd": 92
+          }
+        },
+        {
+          "position": "B2",
+          "enemyId": "gale_drone",
+          "name": "โดรนพายุ",
+          "element": "wind",
+          "role": "mage",
+          "level": 39,
+          "stats": {
+            "hp": 63921,
+            "atk": 10311,
+            "def": 3471,
+            "spd": 96
+          }
+        },
+        {
+          "position": "B3",
+          "enemyId": "flare_turret",
+          "name": "ป้อมพลาสมา",
+          "element": "wind",
+          "role": "ranger",
+          "level": 39,
+          "stats": {
+            "hp": 60161,
+            "atk": 9863,
+            "def": 3254,
+            "spd": 110
+          }
+        },
+        {
+          "position": "B4",
+          "enemyId": "void_acolyte",
+          "name": "ผู้ติดตามสุญญากาศ",
+          "element": "dark",
+          "role": "mage",
+          "level": 39,
+          "stats": {
+            "hp": 63921,
+            "atk": 10311,
+            "def": 3471,
+            "spd": 96
+          }
+        }
+      ],
+      "afkRewardsPerHour": {
+        "gold": 12625,
+        "characterExp": 9204,
+        "playerExp": 1344,
+        "equipmentRollsPerHour": 0.96
+      },
+      "firstClearRewards": {
+        "starGem": 100,
+        "gold": 61088,
+        "characterExp": 48871,
+        "items": [
+          {
+            "itemId": "element_shard_random",
+            "quantity": 6
+          }
+        ]
+      },
+      "repeatRewards": {
+        "gold": 8552,
+        "characterExp": 6190
+      }
+    },
+    {
+      "id": "story-4-3",
+      "chapter": 4,
+      "stage": 3,
+      "name": "ป่าไอออนแห่งสายลม 3",
+      "recommendedPower": 168668,
+      "staminaCost": 6,
+      "enemyTeam": [
+        {
+          "position": "F1",
+          "enemyId": "drone_scout",
+          "name": "โดรนลาดตระเวน",
+          "element": "wind",
+          "role": "ranger",
+          "level": 40,
+          "stats": {
+            "hp": 65575,
+            "atk": 10751,
+            "def": 3547,
+            "spd": 110
+          }
+        },
+        {
+          "position": "F2",
+          "enemyId": "hull_guard",
+          "name": "หุ่นเกราะตัวเรือ",
+          "element": "fire",
+          "role": "tank",
+          "level": 40,
+          "stats": {
+            "hp": 110659,
+            "atk": 7330,
+            "def": 5911,
+            "spd": 92
+          }
+        },
+        {
+          "position": "B1",
+          "enemyId": "tide_sentry",
+          "name": "หุ่นยามมหาสมุทร",
+          "element": "wind",
+          "role": "tank",
+          "level": 40,
+          "stats": {
+            "hp": 110659,
+            "atk": 7330,
+            "def": 5911,
+            "spd": 92
+          }
+        },
+        {
+          "position": "B2",
+          "enemyId": "gale_drone",
+          "name": "โดรนพายุ",
+          "element": "wind",
+          "role": "mage",
+          "level": 40,
+          "stats": {
+            "hp": 69674,
+            "atk": 11239,
+            "def": 3783,
+            "spd": 96
+          }
+        },
+        {
+          "position": "B3",
+          "enemyId": "flare_turret",
+          "name": "ป้อมพลาสมา",
+          "element": "wind",
+          "role": "ranger",
+          "level": 40,
+          "stats": {
+            "hp": 65575,
+            "atk": 10751,
+            "def": 3547,
+            "spd": 110
+          }
+        },
+        {
+          "position": "B4",
+          "enemyId": "void_acolyte",
+          "name": "ผู้ติดตามสุญญากาศ",
+          "element": "dark",
+          "role": "mage",
+          "level": 40,
+          "stats": {
+            "hp": 69674,
+            "atk": 11239,
+            "def": 3783,
+            "spd": 96
+          }
+        }
+      ],
+      "afkRewardsPerHour": {
+        "gold": 13509,
+        "characterExp": 9848,
+        "playerExp": 1438,
+        "equipmentRollsPerHour": 0.98
+      },
+      "firstClearRewards": {
+        "starGem": 100,
+        "gold": 65365,
+        "characterExp": 52292,
+        "items": [
+          {
+            "itemId": "element_shard_random",
+            "quantity": 6
+          }
+        ]
+      },
+      "repeatRewards": {
+        "gold": 9151,
+        "characterExp": 6624
+      }
+    },
+    {
+      "id": "story-4-4",
+      "chapter": 4,
+      "stage": 4,
+      "name": "ป่าไอออนแห่งสายลม 4",
+      "recommendedPower": 183848,
+      "staminaCost": 6,
+      "enemyTeam": [
+        {
+          "position": "F1",
+          "enemyId": "drone_scout",
+          "name": "โดรนลาดตระเวน",
+          "element": "wind",
+          "role": "ranger",
+          "level": 41,
+          "stats": {
+            "hp": 71477,
+            "atk": 11718,
+            "def": 3866,
+            "spd": 110
+          }
+        },
+        {
+          "position": "F2",
+          "enemyId": "hull_guard",
+          "name": "หุ่นเกราะตัวเรือ",
+          "element": "fire",
+          "role": "tank",
+          "level": 41,
+          "stats": {
+            "hp": 120618,
+            "atk": 7990,
+            "def": 6443,
+            "spd": 92
+          }
+        },
+        {
+          "position": "B1",
+          "enemyId": "tide_sentry",
+          "name": "หุ่นยามมหาสมุทร",
+          "element": "wind",
+          "role": "tank",
+          "level": 41,
+          "stats": {
+            "hp": 120618,
+            "atk": 7990,
+            "def": 6443,
+            "spd": 92
+          }
+        },
+        {
+          "position": "B2",
+          "enemyId": "gale_drone",
+          "name": "โดรนพายุ",
+          "element": "wind",
+          "role": "mage",
+          "level": 41,
+          "stats": {
+            "hp": 75945,
+            "atk": 12251,
+            "def": 4124,
+            "spd": 96
+          }
+        },
+        {
+          "position": "B3",
+          "enemyId": "flare_turret",
+          "name": "ป้อมพลาสมา",
+          "element": "wind",
+          "role": "ranger",
+          "level": 41,
+          "stats": {
+            "hp": 71477,
+            "atk": 11718,
+            "def": 3866,
+            "spd": 110
+          }
+        },
+        {
+          "position": "B4",
+          "enemyId": "void_acolyte",
+          "name": "ผู้ติดตามสุญญากาศ",
+          "element": "dark",
+          "role": "mage",
+          "level": 41,
+          "stats": {
+            "hp": 75945,
+            "atk": 12251,
+            "def": 4124,
+            "spd": 96
+          }
+        }
+      ],
+      "afkRewardsPerHour": {
+        "gold": 14454,
+        "characterExp": 10538,
+        "playerExp": 1539,
+        "equipmentRollsPerHour": 1.0
+      },
+      "firstClearRewards": {
+        "starGem": 100,
+        "gold": 69940,
+        "characterExp": 55952,
+        "items": [
+          {
+            "itemId": "element_shard_random",
+            "quantity": 6
+          }
+        ]
+      },
+      "repeatRewards": {
+        "gold": 9792,
+        "characterExp": 7087
+      }
+    },
+    {
+      "id": "story-4-5",
+      "chapter": 4,
+      "stage": 5,
+      "name": "ป่าไอออนแห่งสายลม 5",
+      "recommendedPower": 200394,
+      "staminaCost": 6,
+      "enemyTeam": [
+        {
+          "position": "F1",
+          "enemyId": "drone_scout",
+          "name": "โดรนลาดตระเวน",
+          "element": "wind",
+          "role": "ranger",
+          "level": 42,
+          "stats": {
+            "hp": 77910,
+            "atk": 12773,
+            "def": 4214,
+            "spd": 110
+          }
+        },
+        {
+          "position": "F2",
+          "enemyId": "hull_guard",
+          "name": "หุ่นเกราะตัวเรือ",
+          "element": "fire",
+          "role": "tank",
+          "level": 42,
+          "stats": {
+            "hp": 131473,
+            "atk": 8709,
+            "def": 7023,
+            "spd": 92
+          }
+        },
+        {
+          "position": "B1",
+          "enemyId": "tide_sentry",
+          "name": "หุ่นยามมหาสมุทร",
+          "element": "wind",
+          "role": "tank",
+          "level": 42,
+          "stats": {
+            "hp": 131473,
+            "atk": 8709,
+            "def": 7023,
+            "spd": 92
+          }
+        },
+        {
+          "position": "B2",
+          "enemyId": "gale_drone",
+          "name": "โดรนพายุ",
+          "element": "wind",
+          "role": "mage",
+          "level": 42,
+          "stats": {
+            "hp": 82780,
+            "atk": 13353,
+            "def": 4495,
+            "spd": 96
+          }
+        },
+        {
+          "position": "B3",
+          "enemyId": "flare_turret",
+          "name": "ป้อมพลาสมา",
+          "element": "wind",
+          "role": "ranger",
+          "level": 42,
+          "stats": {
+            "hp": 77910,
+            "atk": 12773,
+            "def": 4214,
+            "spd": 110
+          }
+        },
+        {
+          "position": "B4",
+          "enemyId": "void_acolyte",
+          "name": "ผู้ติดตามสุญญากาศ",
+          "element": "dark",
+          "role": "mage",
+          "level": 42,
+          "stats": {
+            "hp": 82780,
+            "atk": 13353,
+            "def": 4495,
+            "spd": 96
+          }
+        }
+      ],
+      "afkRewardsPerHour": {
+        "gold": 15466,
+        "characterExp": 11275,
+        "playerExp": 1646,
+        "equipmentRollsPerHour": 1.01
+      },
+      "firstClearRewards": {
+        "starGem": 100,
+        "gold": 74836,
+        "characterExp": 59869,
+        "items": [
+          {
+            "itemId": "element_shard_random",
+            "quantity": 6
+          }
+        ]
+      },
+      "repeatRewards": {
+        "gold": 10477,
+        "characterExp": 7583
+      }
+    },
+    {
+      "id": "story-4-6",
+      "chapter": 4,
+      "stage": 6,
+      "name": "ป่าไอออนแห่งสายลม 6",
+      "recommendedPower": 218429,
+      "staminaCost": 6,
+      "enemyTeam": [
+        {
+          "position": "F1",
+          "enemyId": "drone_scout",
+          "name": "โดรนลาดตระเวน",
+          "element": "wind",
+          "role": "ranger",
+          "level": 43,
+          "stats": {
+            "hp": 84922,
+            "atk": 13922,
+            "def": 4593,
+            "spd": 110
+          }
+        },
+        {
+          "position": "F2",
+          "enemyId": "hull_guard",
+          "name": "หุ่นเกราะตัวเรือ",
+          "element": "fire",
+          "role": "tank",
+          "level": 43,
+          "stats": {
+            "hp": 143306,
+            "atk": 9492,
+            "def": 7655,
+            "spd": 92
+          }
+        },
+        {
+          "position": "B1",
+          "enemyId": "tide_sentry",
+          "name": "หุ่นยามมหาสมุทร",
+          "element": "wind",
+          "role": "tank",
+          "level": 43,
+          "stats": {
+            "hp": 143306,
+            "atk": 9492,
+            "def": 7655,
+            "spd": 92
+          }
+        },
+        {
+          "position": "B2",
+          "enemyId": "gale_drone",
+          "name": "โดรนพายุ",
+          "element": "wind",
+          "role": "mage",
+          "level": 43,
+          "stats": {
+            "hp": 90230,
+            "atk": 14555,
+            "def": 4899,
+            "spd": 96
+          }
+        },
+        {
+          "position": "B3",
+          "enemyId": "flare_turret",
+          "name": "ป้อมพลาสมา",
+          "element": "wind",
+          "role": "ranger",
+          "level": 43,
+          "stats": {
+            "hp": 84922,
+            "atk": 13922,
+            "def": 4593,
+            "spd": 110
+          }
+        },
+        {
+          "position": "B4",
+          "enemyId": "void_acolyte",
+          "name": "ผู้ติดตามสุญญากาศ",
+          "element": "dark",
+          "role": "mage",
+          "level": 43,
+          "stats": {
+            "hp": 90230,
+            "atk": 14555,
+            "def": 4899,
+            "spd": 96
+          }
+        }
+      ],
+      "afkRewardsPerHour": {
+        "gold": 16549,
+        "characterExp": 12065,
+        "playerExp": 1762,
+        "equipmentRollsPerHour": 1.03
+      },
+      "firstClearRewards": {
+        "starGem": 100,
+        "gold": 80074,
+        "characterExp": 64059,
+        "items": [
+          {
+            "itemId": "element_shard_random",
+            "quantity": 6
+          }
+        ]
+      },
+      "repeatRewards": {
+        "gold": 11210,
+        "characterExp": 8114
+      }
+    },
+    {
+      "id": "story-4-7",
+      "chapter": 4,
+      "stage": 7,
+      "name": "ป่าไอออนแห่งสายลม 7",
+      "recommendedPower": 238088,
+      "staminaCost": 6,
+      "enemyTeam": [
+        {
+          "position": "F1",
+          "enemyId": "drone_scout",
+          "name": "โดรนลาดตระเวน",
+          "element": "wind",
+          "role": "ranger",
+          "level": 44,
+          "stats": {
+            "hp": 92565,
+            "atk": 15175,
+            "def": 5007,
+            "spd": 110
+          }
+        },
+        {
+          "position": "F2",
+          "enemyId": "hull_guard",
+          "name": "หุ่นเกราะตัวเรือ",
+          "element": "fire",
+          "role": "tank",
+          "level": 44,
+          "stats": {
+            "hp": 156204,
+            "atk": 10347,
+            "def": 8344,
+            "spd": 92
+          }
+        },
+        {
+          "position": "B1",
+          "enemyId": "tide_sentry",
+          "name": "หุ่นยามมหาสมุทร",
+          "element": "wind",
+          "role": "tank",
+          "level": 44,
+          "stats": {
+            "hp": 156204,
+            "atk": 10347,
+            "def": 8344,
+            "spd": 92
+          }
+        },
+        {
+          "position": "B2",
+          "enemyId": "gale_drone",
+          "name": "โดรนพายุ",
+          "element": "wind",
+          "role": "mage",
+          "level": 44,
+          "stats": {
+            "hp": 98350,
+            "atk": 15865,
+            "def": 5340,
+            "spd": 96
+          }
+        },
+        {
+          "position": "B3",
+          "enemyId": "flare_turret",
+          "name": "ป้อมพลาสมา",
+          "element": "wind",
+          "role": "ranger",
+          "level": 44,
+          "stats": {
+            "hp": 92565,
+            "atk": 15175,
+            "def": 5007,
+            "spd": 110
+          }
+        },
+        {
+          "position": "B4",
+          "enemyId": "void_acolyte",
+          "name": "ผู้ติดตามสุญญากาศ",
+          "element": "dark",
+          "role": "mage",
+          "level": 44,
+          "stats": {
+            "hp": 98350,
+            "atk": 15865,
+            "def": 5340,
+            "spd": 96
+          }
+        }
+      ],
+      "afkRewardsPerHour": {
+        "gold": 17707,
+        "characterExp": 12909,
+        "playerExp": 1885,
+        "equipmentRollsPerHour": 1.05
+      },
+      "firstClearRewards": {
+        "starGem": 100,
+        "gold": 85680,
+        "characterExp": 68544,
+        "items": [
+          {
+            "itemId": "element_shard_random",
+            "quantity": 6
+          }
+        ]
+      },
+      "repeatRewards": {
+        "gold": 11995,
+        "characterExp": 8682
+      }
+    },
+    {
+      "id": "story-4-8",
+      "chapter": 4,
+      "stage": 8,
+      "name": "ป่าไอออนแห่งสายลม 8",
+      "recommendedPower": 259516,
+      "staminaCost": 6,
+      "enemyTeam": [
+        {
+          "position": "F1",
+          "enemyId": "drone_scout",
+          "name": "โดรนลาดตระเวน",
+          "element": "wind",
+          "role": "ranger",
+          "level": 45,
+          "stats": {
+            "hp": 100896,
+            "atk": 16541,
+            "def": 5457,
+            "spd": 110
+          }
+        },
+        {
+          "position": "F2",
+          "enemyId": "hull_guard",
+          "name": "หุ่นเกราะตัวเรือ",
+          "element": "fire",
+          "role": "tank",
+          "level": 45,
+          "stats": {
+            "hp": 170262,
+            "atk": 11278,
+            "def": 9095,
+            "spd": 92
+          }
+        },
+        {
+          "position": "B1",
+          "enemyId": "tide_sentry",
+          "name": "หุ่นยามมหาสมุทร",
+          "element": "wind",
+          "role": "tank",
+          "level": 45,
+          "stats": {
+            "hp": 170262,
+            "atk": 11278,
+            "def": 9095,
+            "spd": 92
+          }
+        },
+        {
+          "position": "B2",
+          "enemyId": "gale_drone",
+          "name": "โดรนพายุ",
+          "element": "wind",
+          "role": "mage",
+          "level": 45,
+          "stats": {
+            "hp": 107202,
+            "atk": 17293,
+            "def": 5821,
+            "spd": 96
+          }
+        },
+        {
+          "position": "B3",
+          "enemyId": "flare_turret",
+          "name": "ป้อมพลาสมา",
+          "element": "wind",
+          "role": "ranger",
+          "level": 45,
+          "stats": {
+            "hp": 100896,
+            "atk": 16541,
+            "def": 5457,
+            "spd": 110
+          }
+        },
+        {
+          "position": "B4",
+          "enemyId": "void_acolyte",
+          "name": "ผู้ติดตามสุญญากาศ",
+          "element": "dark",
+          "role": "mage",
+          "level": 45,
+          "stats": {
+            "hp": 107202,
+            "atk": 17293,
+            "def": 5821,
+            "spd": 96
+          }
+        }
+      ],
+      "afkRewardsPerHour": {
+        "gold": 18947,
+        "characterExp": 13813,
+        "playerExp": 2017,
+        "equipmentRollsPerHour": 1.07
+      },
+      "firstClearRewards": {
+        "starGem": 100,
+        "gold": 91677,
+        "characterExp": 73342,
+        "items": [
+          {
+            "itemId": "element_shard_random",
+            "quantity": 6
+          }
+        ]
+      },
+      "repeatRewards": {
+        "gold": 12835,
+        "characterExp": 9290
+      }
+    },
+    {
+      "id": "story-4-9",
+      "chapter": 4,
+      "stage": 9,
+      "name": "ป่าไอออนแห่งสายลม 9",
+      "recommendedPower": 282872,
+      "staminaCost": 6,
+      "enemyTeam": [
+        {
+          "position": "F1",
+          "enemyId": "drone_scout",
+          "name": "โดรนลาดตระเวน",
+          "element": "wind",
+          "role": "ranger",
+          "level": 46,
+          "stats": {
+            "hp": 109977,
+            "atk": 18030,
+            "def": 5948,
+            "spd": 110
+          }
+        },
+        {
+          "position": "F2",
+          "enemyId": "hull_guard",
+          "name": "หุ่นเกราะตัวเรือ",
+          "element": "fire",
+          "role": "tank",
+          "level": 46,
+          "stats": {
+            "hp": 185585,
+            "atk": 12293,
+            "def": 9914,
+            "spd": 92
+          }
+        },
+        {
+          "position": "B1",
+          "enemyId": "tide_sentry",
+          "name": "หุ่นยามมหาสมุทร",
+          "element": "wind",
+          "role": "tank",
+          "level": 46,
+          "stats": {
+            "hp": 185585,
+            "atk": 12293,
+            "def": 9914,
+            "spd": 92
+          }
+        },
+        {
+          "position": "B2",
+          "enemyId": "gale_drone",
+          "name": "โดรนพายุ",
+          "element": "wind",
+          "role": "mage",
+          "level": 46,
+          "stats": {
+            "hp": 116850,
+            "atk": 18849,
+            "def": 6345,
+            "spd": 96
+          }
+        },
+        {
+          "position": "B3",
+          "enemyId": "flare_turret",
+          "name": "ป้อมพลาสมา",
+          "element": "wind",
+          "role": "ranger",
+          "level": 46,
+          "stats": {
+            "hp": 109977,
+            "atk": 18030,
+            "def": 5948,
+            "spd": 110
+          }
+        },
+        {
+          "position": "B4",
+          "enemyId": "void_acolyte",
+          "name": "ผู้ติดตามสุญญากาศ",
+          "element": "dark",
+          "role": "mage",
+          "level": 46,
+          "stats": {
+            "hp": 116850,
+            "atk": 18849,
+            "def": 6345,
+            "spd": 96
+          }
+        }
+      ],
+      "afkRewardsPerHour": {
+        "gold": 20273,
+        "characterExp": 14780,
+        "playerExp": 2158,
+        "equipmentRollsPerHour": 1.08
+      },
+      "firstClearRewards": {
+        "starGem": 100,
+        "gold": 98095,
+        "characterExp": 78476,
+        "items": [
+          {
+            "itemId": "element_shard_random",
+            "quantity": 6
+          }
+        ]
+      },
+      "repeatRewards": {
+        "gold": 13733,
+        "characterExp": 9940
+      }
+    },
+    {
+      "id": "story-4-10",
+      "chapter": 4,
+      "stage": 10,
+      "name": "ป่าไอออนแห่งสายลม 10",
+      "recommendedPower": 308331,
+      "staminaCost": 6,
+      "enemyTeam": [
+        {
+          "position": "F1",
+          "enemyId": "eclipse_commander",
+          "name": "ผู้บัญชาการคราส",
+          "element": "wind",
+          "role": "ranger",
+          "level": 47,
+          "stats": {
+            "hp": 215774,
+            "atk": 25548,
+            "def": 6484,
+            "spd": 110
+          }
+        },
+        {
+          "position": "F2",
+          "enemyId": "hull_guard",
+          "name": "หุ่นเกราะตัวเรือ",
+          "element": "fire",
+          "role": "tank",
+          "level": 47,
+          "stats": {
+            "hp": 202288,
+            "atk": 13399,
+            "def": 10806,
+            "spd": 92
+          }
+        },
+        {
+          "position": "B1",
+          "enemyId": "tide_sentry",
+          "name": "หุ่นยามมหาสมุทร",
+          "element": "wind",
+          "role": "tank",
+          "level": 47,
+          "stats": {
+            "hp": 202288,
+            "atk": 13399,
+            "def": 10806,
+            "spd": 92
+          }
+        },
+        {
+          "position": "B2",
+          "enemyId": "gale_drone",
+          "name": "โดรนพายุ",
+          "element": "wind",
+          "role": "mage",
+          "level": 47,
+          "stats": {
+            "hp": 127367,
+            "atk": 20546,
+            "def": 6916,
+            "spd": 96
+          }
+        },
+        {
+          "position": "B3",
+          "enemyId": "flare_turret",
+          "name": "ป้อมพลาสมา",
+          "element": "wind",
+          "role": "ranger",
+          "level": 47,
+          "stats": {
+            "hp": 119874,
+            "atk": 19652,
+            "def": 6484,
+            "spd": 110
+          }
+        },
+        {
+          "position": "B4",
+          "enemyId": "void_acolyte",
+          "name": "ผู้ติดตามสุญญากาศ",
+          "element": "dark",
+          "role": "mage",
+          "level": 47,
+          "stats": {
+            "hp": 127367,
+            "atk": 20546,
+            "def": 6916,
+            "spd": 96
+          }
+        }
+      ],
+      "afkRewardsPerHour": {
+        "gold": 21692,
+        "characterExp": 15814,
+        "playerExp": 2309,
+        "equipmentRollsPerHour": 1.1
+      },
+      "firstClearRewards": {
+        "starGem": 100,
+        "gold": 104961,
+        "characterExp": 83969,
+        "items": [
+          {
+            "itemId": "element_shard_random",
+            "quantity": 6
+          }
+        ]
+      },
+      "repeatRewards": {
+        "gold": 14695,
+        "characterExp": 10636
+      }
+    },
+    {
+      "id": "story-5-1",
+      "chapter": 5,
+      "stage": 1,
+      "name": "ประตูแสงสุดท้าย 1",
+      "recommendedPower": 336081,
+      "staminaCost": 6,
+      "enemyTeam": [
+        {
+          "position": "F1",
+          "enemyId": "drone_scout",
+          "name": "โดรนลาดตระเวน",
+          "element": "light",
+          "role": "ranger",
+          "level": 50,
+          "stats": {
+            "hp": 130663,
+            "atk": 21421,
+            "def": 7067,
+            "spd": 112
+          }
+        },
+        {
+          "position": "F2",
+          "enemyId": "hull_guard",
+          "name": "หุ่นเกราะตัวเรือ",
+          "element": "water",
+          "role": "tank",
+          "level": 50,
+          "stats": {
+            "hp": 220494,
+            "atk": 14605,
+            "def": 11779,
+            "spd": 94
+          }
+        },
+        {
+          "position": "B1",
+          "enemyId": "tide_sentry",
+          "name": "หุ่นยามมหาสมุทร",
+          "element": "light",
+          "role": "tank",
+          "level": 50,
+          "stats": {
+            "hp": 220494,
+            "atk": 14605,
+            "def": 11779,
+            "spd": 94
+          }
+        },
+        {
+          "position": "B2",
+          "enemyId": "gale_drone",
+          "name": "โดรนพายุ",
+          "element": "light",
+          "role": "mage",
+          "level": 50,
+          "stats": {
+            "hp": 138830,
+            "atk": 22395,
+            "def": 7538,
+            "spd": 98
+          }
+        },
+        {
+          "position": "B3",
+          "enemyId": "flare_turret",
+          "name": "ป้อมพลาสมา",
+          "element": "light",
+          "role": "ranger",
+          "level": 50,
+          "stats": {
+            "hp": 130663,
+            "atk": 21421,
+            "def": 7067,
+            "spd": 112
+          }
+        },
+        {
+          "position": "B4",
+          "enemyId": "void_acolyte",
+          "name": "ผู้ติดตามสุญญากาศ",
+          "element": "fire",
+          "role": "mage",
+          "level": 50,
+          "stats": {
+            "hp": 138830,
+            "atk": 22395,
+            "def": 7538,
+            "spd": 98
+          }
+        }
+      ],
+      "afkRewardsPerHour": {
+        "gold": 23210,
+        "characterExp": 16921,
+        "playerExp": 2471,
+        "equipmentRollsPerHour": 1.12
+      },
+      "firstClearRewards": {
+        "starGem": 110,
+        "gold": 112308,
+        "characterExp": 89847,
+        "items": [
+          {
+            "itemId": "element_shard_random",
+            "quantity": 7
+          }
+        ]
+      },
+      "repeatRewards": {
+        "gold": 15723,
+        "characterExp": 11381
+      }
+    },
+    {
+      "id": "story-5-2",
+      "chapter": 5,
+      "stage": 2,
+      "name": "ประตูแสงสุดท้าย 2",
+      "recommendedPower": 366328,
+      "staminaCost": 6,
+      "enemyTeam": [
+        {
+          "position": "F1",
+          "enemyId": "drone_scout",
+          "name": "โดรนลาดตระเวน",
+          "element": "light",
+          "role": "ranger",
+          "level": 51,
+          "stats": {
+            "hp": 142423,
+            "atk": 23349,
+            "def": 7703,
+            "spd": 112
+          }
+        },
+        {
+          "position": "F2",
+          "enemyId": "hull_guard",
+          "name": "หุ่นเกราะตัวเรือ",
+          "element": "water",
+          "role": "tank",
+          "level": 51,
+          "stats": {
+            "hp": 240339,
+            "atk": 15920,
+            "def": 12839,
+            "spd": 94
+          }
+        },
+        {
+          "position": "B1",
+          "enemyId": "tide_sentry",
+          "name": "หุ่นยามมหาสมุทร",
+          "element": "light",
+          "role": "tank",
+          "level": 51,
+          "stats": {
+            "hp": 240339,
+            "atk": 15920,
+            "def": 12839,
+            "spd": 94
+          }
+        },
+        {
+          "position": "B2",
+          "enemyId": "gale_drone",
+          "name": "โดรนพายุ",
+          "element": "light",
+          "role": "mage",
+          "level": 51,
+          "stats": {
+            "hp": 151324,
+            "atk": 24410,
+            "def": 8217,
+            "spd": 98
+          }
+        },
+        {
+          "position": "B3",
+          "enemyId": "flare_turret",
+          "name": "ป้อมพลาสมา",
+          "element": "light",
+          "role": "ranger",
+          "level": 51,
+          "stats": {
+            "hp": 142423,
+            "atk": 23349,
+            "def": 7703,
+            "spd": 112
+          }
+        },
+        {
+          "position": "B4",
+          "enemyId": "void_acolyte",
+          "name": "ผู้ติดตามสุญญากาศ",
+          "element": "fire",
+          "role": "mage",
+          "level": 51,
+          "stats": {
+            "hp": 151324,
+            "atk": 24410,
+            "def": 8217,
+            "spd": 98
+          }
+        }
+      ],
+      "afkRewardsPerHour": {
+        "gold": 24835,
+        "characterExp": 18106,
+        "playerExp": 2644,
+        "equipmentRollsPerHour": 1.14
+      },
+      "firstClearRewards": {
+        "starGem": 110,
+        "gold": 120170,
+        "characterExp": 96136,
+        "items": [
+          {
+            "itemId": "element_shard_random",
+            "quantity": 7
+          }
+        ]
+      },
+      "repeatRewards": {
+        "gold": 16824,
+        "characterExp": 12177
+      }
+    },
+    {
+      "id": "story-5-3",
+      "chapter": 5,
+      "stage": 3,
+      "name": "ประตูแสงสุดท้าย 3",
+      "recommendedPower": 399298,
+      "staminaCost": 6,
+      "enemyTeam": [
+        {
+          "position": "F1",
+          "enemyId": "drone_scout",
+          "name": "โดรนลาดตระเวน",
+          "element": "light",
+          "role": "ranger",
+          "level": 52,
+          "stats": {
+            "hp": 155241,
+            "atk": 25451,
+            "def": 8396,
+            "spd": 112
+          }
+        },
+        {
+          "position": "F2",
+          "enemyId": "hull_guard",
+          "name": "หุ่นเกราะตัวเรือ",
+          "element": "water",
+          "role": "tank",
+          "level": 52,
+          "stats": {
+            "hp": 261969,
+            "atk": 17353,
+            "def": 13994,
+            "spd": 94
+          }
+        },
+        {
+          "position": "B1",
+          "enemyId": "tide_sentry",
+          "name": "หุ่นยามมหาสมุทร",
+          "element": "light",
+          "role": "tank",
+          "level": 52,
+          "stats": {
+            "hp": 261969,
+            "atk": 17353,
+            "def": 13994,
+            "spd": 94
+          }
+        },
+        {
+          "position": "B2",
+          "enemyId": "gale_drone",
+          "name": "โดรนพายุ",
+          "element": "light",
+          "role": "mage",
+          "level": 52,
+          "stats": {
+            "hp": 164943,
+            "atk": 26607,
+            "def": 8956,
+            "spd": 98
+          }
+        },
+        {
+          "position": "B3",
+          "enemyId": "flare_turret",
+          "name": "ป้อมพลาสมา",
+          "element": "light",
+          "role": "ranger",
+          "level": 52,
+          "stats": {
+            "hp": 155241,
+            "atk": 25451,
+            "def": 8396,
+            "spd": 112
+          }
+        },
+        {
+          "position": "B4",
+          "enemyId": "void_acolyte",
+          "name": "ผู้ติดตามสุญญากาศ",
+          "element": "fire",
+          "role": "mage",
+          "level": 52,
+          "stats": {
+            "hp": 164943,
+            "atk": 26607,
+            "def": 8956,
+            "spd": 98
+          }
+        }
+      ],
+      "afkRewardsPerHour": {
+        "gold": 26574,
+        "characterExp": 19373,
+        "playerExp": 2829,
+        "equipmentRollsPerHour": 1.15
+      },
+      "firstClearRewards": {
+        "starGem": 110,
+        "gold": 128582,
+        "characterExp": 102866,
+        "items": [
+          {
+            "itemId": "element_shard_random",
+            "quantity": 7
+          }
+        ]
+      },
+      "repeatRewards": {
+        "gold": 18001,
+        "characterExp": 13030
+      }
+    },
+    {
+      "id": "story-5-4",
+      "chapter": 5,
+      "stage": 4,
+      "name": "ประตูแสงสุดท้าย 4",
+      "recommendedPower": 435234,
+      "staminaCost": 6,
+      "enemyTeam": [
+        {
+          "position": "F1",
+          "enemyId": "drone_scout",
+          "name": "โดรนลาดตระเวน",
+          "element": "light",
+          "role": "ranger",
+          "level": 53,
+          "stats": {
+            "hp": 169213,
+            "atk": 27741,
+            "def": 9152,
+            "spd": 112
+          }
+        },
+        {
+          "position": "F2",
+          "enemyId": "hull_guard",
+          "name": "หุ่นเกราะตัวเรือ",
+          "element": "water",
+          "role": "tank",
+          "level": 53,
+          "stats": {
+            "hp": 285546,
+            "atk": 18914,
+            "def": 15254,
+            "spd": 94
+          }
+        },
+        {
+          "position": "B1",
+          "enemyId": "tide_sentry",
+          "name": "หุ่นยามมหาสมุทร",
+          "element": "light",
+          "role": "tank",
+          "level": 53,
+          "stats": {
+            "hp": 285546,
+            "atk": 18914,
+            "def": 15254,
+            "spd": 94
+          }
+        },
+        {
+          "position": "B2",
+          "enemyId": "gale_drone",
+          "name": "โดรนพายุ",
+          "element": "light",
+          "role": "mage",
+          "level": 53,
+          "stats": {
+            "hp": 179788,
+            "atk": 29002,
+            "def": 9762,
+            "spd": 98
+          }
+        },
+        {
+          "position": "B3",
+          "enemyId": "flare_turret",
+          "name": "ป้อมพลาสมา",
+          "element": "light",
+          "role": "ranger",
+          "level": 53,
+          "stats": {
+            "hp": 169213,
+            "atk": 27741,
+            "def": 9152,
+            "spd": 112
+          }
+        },
+        {
+          "position": "B4",
+          "enemyId": "void_acolyte",
+          "name": "ผู้ติดตามสุญญากาศ",
+          "element": "fire",
+          "role": "mage",
+          "level": 53,
+          "stats": {
+            "hp": 179788,
+            "atk": 29002,
+            "def": 9762,
+            "spd": 98
+          }
+        }
+      ],
+      "afkRewardsPerHour": {
+        "gold": 28434,
+        "characterExp": 20729,
+        "playerExp": 3027,
+        "equipmentRollsPerHour": 1.17
+      },
+      "firstClearRewards": {
+        "starGem": 110,
+        "gold": 137583,
+        "characterExp": 110066,
+        "items": [
+          {
+            "itemId": "element_shard_random",
+            "quantity": 7
+          }
+        ]
+      },
+      "repeatRewards": {
+        "gold": 19262,
+        "characterExp": 13942
+      }
+    },
+    {
+      "id": "story-5-5",
+      "chapter": 5,
+      "stage": 5,
+      "name": "ประตูแสงสุดท้าย 5",
+      "recommendedPower": 474405,
+      "staminaCost": 6,
+      "enemyTeam": [
+        {
+          "position": "F1",
+          "enemyId": "drone_scout",
+          "name": "โดรนลาดตระเวน",
+          "element": "light",
+          "role": "ranger",
+          "level": 54,
+          "stats": {
+            "hp": 184442,
+            "atk": 30238,
+            "def": 9976,
+            "spd": 112
+          }
+        },
+        {
+          "position": "F2",
+          "enemyId": "hull_guard",
+          "name": "หุ่นเกราะตัวเรือ",
+          "element": "water",
+          "role": "tank",
+          "level": 54,
+          "stats": {
+            "hp": 311245,
+            "atk": 20617,
+            "def": 16626,
+            "spd": 94
+          }
+        },
+        {
+          "position": "B1",
+          "enemyId": "tide_sentry",
+          "name": "หุ่นยามมหาสมุทร",
+          "element": "light",
+          "role": "tank",
+          "level": 54,
+          "stats": {
+            "hp": 311245,
+            "atk": 20617,
+            "def": 16626,
+            "spd": 94
+          }
+        },
+        {
+          "position": "B2",
+          "enemyId": "gale_drone",
+          "name": "โดรนพายุ",
+          "element": "light",
+          "role": "mage",
+          "level": 54,
+          "stats": {
+            "hp": 195969,
+            "atk": 31612,
+            "def": 10641,
+            "spd": 98
+          }
+        },
+        {
+          "position": "B3",
+          "enemyId": "flare_turret",
+          "name": "ป้อมพลาสมา",
+          "element": "light",
+          "role": "ranger",
+          "level": 54,
+          "stats": {
+            "hp": 184442,
+            "atk": 30238,
+            "def": 9976,
+            "spd": 112
+          }
+        },
+        {
+          "position": "B4",
+          "enemyId": "void_acolyte",
+          "name": "ผู้ติดตามสุญญากาศ",
+          "element": "fire",
+          "role": "mage",
+          "level": 54,
+          "stats": {
+            "hp": 195969,
+            "atk": 31612,
+            "def": 10641,
+            "spd": 98
+          }
+        }
+      ],
+      "afkRewardsPerHour": {
+        "gold": 30424,
+        "characterExp": 22180,
+        "playerExp": 3239,
+        "equipmentRollsPerHour": 1.19
+      },
+      "firstClearRewards": {
+        "starGem": 110,
+        "gold": 147213,
+        "characterExp": 117771,
+        "items": [
+          {
+            "itemId": "element_shard_random",
+            "quantity": 7
+          }
+        ]
+      },
+      "repeatRewards": {
+        "gold": 20610,
+        "characterExp": 14918
+      }
+    },
+    {
+      "id": "story-5-6",
+      "chapter": 5,
+      "stage": 6,
+      "name": "ประตูแสงสุดท้าย 6",
+      "recommendedPower": 517102,
+      "staminaCost": 6,
+      "enemyTeam": [
+        {
+          "position": "F1",
+          "enemyId": "drone_scout",
+          "name": "โดรนลาดตระเวน",
+          "element": "light",
+          "role": "ranger",
+          "level": 55,
+          "stats": {
+            "hp": 201042,
+            "atk": 32959,
+            "def": 10874,
+            "spd": 112
+          }
+        },
+        {
+          "position": "F2",
+          "enemyId": "hull_guard",
+          "name": "หุ่นเกราะตัวเรือ",
+          "element": "water",
+          "role": "tank",
+          "level": 55,
+          "stats": {
+            "hp": 339258,
+            "atk": 22472,
+            "def": 18123,
+            "spd": 94
+          }
+        },
+        {
+          "position": "B1",
+          "enemyId": "tide_sentry",
+          "name": "หุ่นยามมหาสมุทร",
+          "element": "light",
+          "role": "tank",
+          "level": 55,
+          "stats": {
+            "hp": 339258,
+            "atk": 22472,
+            "def": 18123,
+            "spd": 94
+          }
+        },
+        {
+          "position": "B2",
+          "enemyId": "gale_drone",
+          "name": "โดรนพายุ",
+          "element": "light",
+          "role": "mage",
+          "level": 55,
+          "stats": {
+            "hp": 213607,
+            "atk": 34457,
+            "def": 11599,
+            "spd": 98
+          }
+        },
+        {
+          "position": "B3",
+          "enemyId": "flare_turret",
+          "name": "ป้อมพลาสมา",
+          "element": "light",
+          "role": "ranger",
+          "level": 55,
+          "stats": {
+            "hp": 201042,
+            "atk": 32959,
+            "def": 10874,
+            "spd": 112
+          }
+        },
+        {
+          "position": "B4",
+          "enemyId": "void_acolyte",
+          "name": "ผู้ติดตามสุญญากาศ",
+          "element": "fire",
+          "role": "mage",
+          "level": 55,
+          "stats": {
+            "hp": 213607,
+            "atk": 34457,
+            "def": 11599,
+            "spd": 98
+          }
+        }
+      ],
+      "afkRewardsPerHour": {
+        "gold": 32554,
+        "characterExp": 23733,
+        "playerExp": 3465,
+        "equipmentRollsPerHour": 1.2
+      },
+      "firstClearRewards": {
+        "starGem": 110,
+        "gold": 157518,
+        "characterExp": 126015,
+        "items": [
+          {
+            "itemId": "element_shard_random",
+            "quantity": 7
+          }
+        ]
+      },
+      "repeatRewards": {
+        "gold": 22053,
+        "characterExp": 15962
+      }
+    },
+    {
+      "id": "story-5-7",
+      "chapter": 5,
+      "stage": 7,
+      "name": "ประตูแสงสุดท้าย 7",
+      "recommendedPower": 563641,
+      "staminaCost": 6,
+      "enemyTeam": [
+        {
+          "position": "F1",
+          "enemyId": "drone_scout",
+          "name": "โดรนลาดตระเวน",
+          "element": "light",
+          "role": "ranger",
+          "level": 56,
+          "stats": {
+            "hp": 219135,
+            "atk": 35926,
+            "def": 11852,
+            "spd": 112
+          }
+        },
+        {
+          "position": "F2",
+          "enemyId": "hull_guard",
+          "name": "หุ่นเกราะตัวเรือ",
+          "element": "water",
+          "role": "tank",
+          "level": 56,
+          "stats": {
+            "hp": 369791,
+            "atk": 24495,
+            "def": 19754,
+            "spd": 94
+          }
+        },
+        {
+          "position": "B1",
+          "enemyId": "tide_sentry",
+          "name": "หุ่นยามมหาสมุทร",
+          "element": "light",
+          "role": "tank",
+          "level": 56,
+          "stats": {
+            "hp": 369791,
+            "atk": 24495,
+            "def": 19754,
+            "spd": 94
+          }
+        },
+        {
+          "position": "B2",
+          "enemyId": "gale_drone",
+          "name": "โดรนพายุ",
+          "element": "light",
+          "role": "mage",
+          "level": 56,
+          "stats": {
+            "hp": 232831,
+            "atk": 37559,
+            "def": 12642,
+            "spd": 98
+          }
+        },
+        {
+          "position": "B3",
+          "enemyId": "flare_turret",
+          "name": "ป้อมพลาสมา",
+          "element": "light",
+          "role": "ranger",
+          "level": 56,
+          "stats": {
+            "hp": 219135,
+            "atk": 35926,
+            "def": 11852,
+            "spd": 112
+          }
+        },
+        {
+          "position": "B4",
+          "enemyId": "void_acolyte",
+          "name": "ผู้ติดตามสุญญากาศ",
+          "element": "fire",
+          "role": "mage",
+          "level": 56,
+          "stats": {
+            "hp": 232831,
+            "atk": 37559,
+            "def": 12642,
+            "spd": 98
+          }
+        }
+      ],
+      "afkRewardsPerHour": {
+        "gold": 34833,
+        "characterExp": 25394,
+        "playerExp": 3708,
+        "equipmentRollsPerHour": 1.22
+      },
+      "firstClearRewards": {
+        "starGem": 110,
+        "gold": 168545,
+        "characterExp": 134836,
+        "items": [
+          {
+            "itemId": "element_shard_random",
+            "quantity": 7
+          }
+        ]
+      },
+      "repeatRewards": {
+        "gold": 23596,
+        "characterExp": 17079
+      }
+    },
+    {
+      "id": "story-5-8",
+      "chapter": 5,
+      "stage": 8,
+      "name": "ประตูแสงสุดท้าย 8",
+      "recommendedPower": 614369,
+      "staminaCost": 6,
+      "enemyTeam": [
+        {
+          "position": "F1",
+          "enemyId": "drone_scout",
+          "name": "โดรนลาดตระเวน",
+          "element": "light",
+          "role": "ranger",
+          "level": 57,
+          "stats": {
+            "hp": 238857,
+            "atk": 39159,
+            "def": 12919,
+            "spd": 112
+          }
+        },
+        {
+          "position": "F2",
+          "enemyId": "hull_guard",
+          "name": "หุ่นเกราะตัวเรือ",
+          "element": "water",
+          "role": "tank",
+          "level": 57,
+          "stats": {
+            "hp": 403072,
+            "atk": 26699,
+            "def": 21532,
+            "spd": 94
+          }
+        },
+        {
+          "position": "B1",
+          "enemyId": "tide_sentry",
+          "name": "หุ่นยามมหาสมุทร",
+          "element": "light",
+          "role": "tank",
+          "level": 57,
+          "stats": {
+            "hp": 403072,
+            "atk": 26699,
+            "def": 21532,
+            "spd": 94
+          }
+        },
+        {
+          "position": "B2",
+          "enemyId": "gale_drone",
+          "name": "โดรนพายุ",
+          "element": "light",
+          "role": "mage",
+          "level": 57,
+          "stats": {
+            "hp": 253786,
+            "atk": 40939,
+            "def": 13780,
+            "spd": 98
+          }
+        },
+        {
+          "position": "B3",
+          "enemyId": "flare_turret",
+          "name": "ป้อมพลาสมา",
+          "element": "light",
+          "role": "ranger",
+          "level": 57,
+          "stats": {
+            "hp": 238857,
+            "atk": 39159,
+            "def": 12919,
+            "spd": 112
+          }
+        },
+        {
+          "position": "B4",
+          "enemyId": "void_acolyte",
+          "name": "ผู้ติดตามสุญญากาศ",
+          "element": "fire",
+          "role": "mage",
+          "level": 57,
+          "stats": {
+            "hp": 253786,
+            "atk": 40939,
+            "def": 13780,
+            "spd": 98
+          }
+        }
+      ],
+      "afkRewardsPerHour": {
+        "gold": 37271,
+        "characterExp": 27172,
+        "playerExp": 3968,
+        "equipmentRollsPerHour": 1.24
+      },
+      "firstClearRewards": {
+        "starGem": 110,
+        "gold": 180343,
+        "characterExp": 144274,
+        "items": [
+          {
+            "itemId": "element_shard_random",
+            "quantity": 7
+          }
+        ]
+      },
+      "repeatRewards": {
+        "gold": 25248,
+        "characterExp": 18275
+      }
+    },
+    {
+      "id": "story-5-9",
+      "chapter": 5,
+      "stage": 9,
+      "name": "ประตูแสงสุดท้าย 9",
+      "recommendedPower": 669662,
+      "staminaCost": 6,
+      "enemyTeam": [
+        {
+          "position": "F1",
+          "enemyId": "drone_scout",
+          "name": "โดรนลาดตระเวน",
+          "element": "light",
+          "role": "ranger",
+          "level": 58,
+          "stats": {
+            "hp": 260355,
+            "atk": 42683,
+            "def": 14082,
+            "spd": 112
+          }
+        },
+        {
+          "position": "F2",
+          "enemyId": "hull_guard",
+          "name": "หุ่นเกราะตัวเรือ",
+          "element": "water",
+          "role": "tank",
+          "level": 58,
+          "stats": {
+            "hp": 439348,
+            "atk": 29102,
+            "def": 23469,
+            "spd": 94
+          }
+        },
+        {
+          "position": "B1",
+          "enemyId": "tide_sentry",
+          "name": "หุ่นยามมหาสมุทร",
+          "element": "light",
+          "role": "tank",
+          "level": 58,
+          "stats": {
+            "hp": 439348,
+            "atk": 29102,
+            "def": 23469,
+            "spd": 94
+          }
+        },
+        {
+          "position": "B2",
+          "enemyId": "gale_drone",
+          "name": "โดรนพายุ",
+          "element": "light",
+          "role": "mage",
+          "level": 58,
+          "stats": {
+            "hp": 276627,
+            "atk": 44623,
+            "def": 15020,
+            "spd": 98
+          }
+        },
+        {
+          "position": "B3",
+          "enemyId": "flare_turret",
+          "name": "ป้อมพลาสมา",
+          "element": "light",
+          "role": "ranger",
+          "level": 58,
+          "stats": {
+            "hp": 260355,
+            "atk": 42683,
+            "def": 14082,
+            "spd": 112
+          }
+        },
+        {
+          "position": "B4",
+          "enemyId": "void_acolyte",
+          "name": "ผู้ติดตามสุญญากาศ",
+          "element": "fire",
+          "role": "mage",
+          "level": 58,
+          "stats": {
+            "hp": 276627,
+            "atk": 44623,
+            "def": 15020,
+            "spd": 98
+          }
+        }
+      ],
+      "afkRewardsPerHour": {
+        "gold": 39880,
+        "characterExp": 29074,
+        "playerExp": 4245,
+        "equipmentRollsPerHour": 1.26
+      },
+      "firstClearRewards": {
+        "starGem": 110,
+        "gold": 192967,
+        "characterExp": 154373,
+        "items": [
+          {
+            "itemId": "element_shard_random",
+            "quantity": 7
+          }
+        ]
+      },
+      "repeatRewards": {
+        "gold": 27015,
+        "characterExp": 19554
+      }
+    },
+    {
+      "id": "story-5-10",
+      "chapter": 5,
+      "stage": 10,
+      "name": "ประตูแสงสุดท้าย 10",
+      "recommendedPower": 729932,
+      "staminaCost": 6,
+      "enemyTeam": [
+        {
+          "position": "F1",
+          "enemyId": "eclipse_commander",
+          "name": "ผู้บัญชาการคราส",
+          "element": "light",
+          "role": "ranger",
+          "level": 59,
+          "stats": {
+            "hp": 510816,
+            "atk": 60482,
+            "def": 15349,
+            "spd": 112
+          }
+        },
+        {
+          "position": "F2",
+          "enemyId": "hull_guard",
+          "name": "หุ่นเกราะตัวเรือ",
+          "element": "water",
+          "role": "tank",
+          "level": 59,
+          "stats": {
+            "hp": 478890,
+            "atk": 31721,
+            "def": 25582,
+            "spd": 94
+          }
+        },
+        {
+          "position": "B1",
+          "enemyId": "tide_sentry",
+          "name": "หุ่นยามมหาสมุทร",
+          "element": "light",
+          "role": "tank",
+          "level": 59,
+          "stats": {
+            "hp": 478890,
+            "atk": 31721,
+            "def": 25582,
+            "spd": 94
+          }
+        },
+        {
+          "position": "B2",
+          "enemyId": "gale_drone",
+          "name": "โดรนพายุ",
+          "element": "light",
+          "role": "mage",
+          "level": 59,
+          "stats": {
+            "hp": 301523,
+            "atk": 48639,
+            "def": 16372,
+            "spd": 98
+          }
+        },
+        {
+          "position": "B3",
+          "enemyId": "flare_turret",
+          "name": "ป้อมพลาสมา",
+          "element": "light",
+          "role": "ranger",
+          "level": 59,
+          "stats": {
+            "hp": 283786,
+            "atk": 46525,
+            "def": 15349,
+            "spd": 112
+          }
+        },
+        {
+          "position": "B4",
+          "enemyId": "void_acolyte",
+          "name": "ผู้ติดตามสุญญากาศ",
+          "element": "fire",
+          "role": "mage",
+          "level": 59,
+          "stats": {
+            "hp": 301523,
+            "atk": 48639,
+            "def": 16372,
+            "spd": 98
+          }
+        }
+      ],
+      "afkRewardsPerHour": {
+        "gold": 42671,
+        "characterExp": 31109,
+        "playerExp": 4542,
+        "equipmentRollsPerHour": 1.27
+      },
+      "firstClearRewards": {
+        "starGem": 110,
+        "gold": 206474,
+        "characterExp": 165180,
+        "items": [
+          {
+            "itemId": "element_shard_random",
+            "quantity": 7
+          }
+        ]
+      },
+      "repeatRewards": {
+        "gold": 28906,
+        "characterExp": 20923
+      }
+    }
+  ]
+}
