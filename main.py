@@ -43,12 +43,21 @@ load_dotenv()
 
 BASE_DIR = Path(__file__).resolve().parent
 DATA_DIR = Path(os.environ.get("GAME_DATA_DIR", BASE_DIR / "data"))
+if not (DATA_DIR / "characters.json").exists() and (BASE_DIR / "characters.json").exists():
+    DATA_DIR = BASE_DIR  # flat upload layout (GitHub web upload)
 DATABASE_URL = os.environ.get(
     "DATABASE_URL",
     # Local development fallback; production must set PostgreSQL in .env,
     # e.g. DATABASE_URL=postgresql+psycopg://user:pass@host:5432/astral
     f"sqlite:///{BASE_DIR / 'game.db'}",
 )
+# Railway/Render hand out postgresql:// (or postgres://) URLs; SQLAlchemy
+# would pick the psycopg2 dialect, but only psycopg v3 is installed.
+if DATABASE_URL.startswith("postgres://"):
+    DATABASE_URL = "postgresql+psycopg://" + DATABASE_URL[len("postgres://"):]
+elif DATABASE_URL.startswith("postgresql://"):
+    DATABASE_URL = "postgresql+psycopg://" + DATABASE_URL[len("postgresql://"):]
+
 ENVIRONMENT = os.environ.get("ENVIRONMENT", "development")
 JWT_SECRET = os.environ.get(
     "JWT_SECRET_KEY", os.environ.get("JWT_SECRET", "dev-only-change-me"))
@@ -1584,8 +1593,12 @@ PUBLIC_PATHS = {"/health", "/auth/device-login", "/docs", "/openapi.json", "/red
 
 @app.middleware("http")
 async def jwt_middleware(request: Request, call_next):
+    # /admin/* and /telemetry/summary authenticate with the Admin API key
+    # inside the endpoint, so they must not require a player JWT first.
     if (request.url.path in PUBLIC_PATHS
             or request.url.path.startswith("/system/data/")
+            or request.url.path.startswith("/admin/")
+            or request.url.path == "/telemetry/summary"
             or request.method == "OPTIONS"):
         return await call_next(request)
     auth = request.headers.get("Authorization", "")
@@ -2336,7 +2349,7 @@ def save_pull(request: Request) -> dict:
             "WHERE player_id = ?", (player_id,)).fetchone()
     if not row:
         return {"save": None}
-    return {"save": json.loads(row[0]), "updated_at": row[1]}
+    return {"save": json.loads(row["save_json"]), "updated_at": row["updated_at"]}
 
 if __name__ == "__main__":
     import uvicorn
